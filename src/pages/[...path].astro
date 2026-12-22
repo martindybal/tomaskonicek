@@ -1,0 +1,8 @@
+---
+import Page from '../components/Page.astro'
+import pages from '../data/pages.json'
+export function getStaticPaths(){
+ return pages.filter(p=>p.path!=='/404').map(page=>({params:{path:page.path.slice(1)||undefined},props:{page}}))
+}
+---
+<Page page={Astro.props.page} />

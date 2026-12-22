@@ -1,0 +1,304 @@
+﻿index,source,http,final,target,redirect,note
+0,/,200,/,/,,přeneseno
+1,/clanky-a-novinky,200,/clanky-a-novinky,/clanky-a-novinky,,přeneseno
+2,/clanky-a-novinky?visualPaginator-page=2,200,/clanky-a-novinky?visualPaginator-page=2,/clanky-a-novinky/strana/2,,přeneseno
+3,/clanky-a-novinky?visualPaginator-page=3,200,/clanky-a-novinky?visualPaginator-page=3,/clanky-a-novinky/strana/3,,přeneseno
+4,/clanky-a-novinky?visualPaginator-page=4,200,/clanky-a-novinky?visualPaginator-page=4,/clanky-a-novinky/strana/4,,přeneseno
+5,/klimatizace-modely,200,/klimatizace-modely,/klimatizace-modely,,přeneseno
+6,/klimatizace-modely?paginatorKlimatizace-page=2,200,/klimatizace-modely?paginatorKlimatizace-page=2,/klimatizace-modely/strana/2,,přeneseno
+7,/klimatizace-modely?paginatorKlimatizace-page=3,200,/klimatizace-modely?paginatorKlimatizace-page=3,/klimatizace-modely/strana/3,,přeneseno
+8,/klimatizace-modely?paginatorKlimatizace-page=4,200,/klimatizace-modely?paginatorKlimatizace-page=4,/klimatizace-modely/strana/4,,přeneseno
+9,/klimatizace-modely?paginatorKlimatizace-page=5,200,/klimatizace-modely?paginatorKlimatizace-page=5,/klimatizace-modely/strana/5,,přeneseno
+10,/recenze,200,/recenze,/recenze,,přeneseno
+11,/recenze?visualPaginator-page=2,200,/recenze?visualPaginator-page=2,/recenze/strana/2,,přeneseno
+12,/recenze?visualPaginator-page=3,200,/recenze?visualPaginator-page=3,/recenze/strana/3,,přeneseno
+13,/recenze?visualPaginator-page=4,200,/recenze?visualPaginator-page=4,/recenze/strana/4,,přeneseno
+14,/recenze?visualPaginator-page=5,200,/recenze?visualPaginator-page=5,/recenze/strana/5,,přeneseno
+15,/recenze?visualPaginator-page=6,200,/recenze?visualPaginator-page=6,/recenze/strana/6,,přeneseno
+16,/recenze?visualPaginator-page=7,200,/recenze?visualPaginator-page=7,/recenze/strana/7,,přeneseno
+17,/recenze?visualPaginator-page=8,200,/recenze?visualPaginator-page=8,/recenze/strana/8,,přeneseno
+18,/recenze?visualPaginator-page=9,200,/recenze?visualPaginator-page=9,/recenze/strana/9,,přeneseno
+19,/recenze?visualPaginator-page=10,200,/recenze?visualPaginator-page=10,/recenze/strana/10,,přeneseno
+20,/recenze?visualPaginator-page=11,200,/recenze?visualPaginator-page=11,/recenze/strana/11,,přeneseno
+21,/recenze?visualPaginator-page=12,200,/recenze?visualPaginator-page=12,/recenze/strana/12,,přeneseno
+22,/recenze?visualPaginator-page=13,200,/recenze?visualPaginator-page=13,/recenze/strana/13,,přeneseno
+23,/recenze?visualPaginator-page=14,200,/recenze?visualPaginator-page=14,/recenze/strana/14,,přeneseno
+24,/recenze?visualPaginator-page=15,200,/recenze?visualPaginator-page=15,/recenze/strana/15,,přeneseno
+25,/recenze?visualPaginator-page=16,200,/recenze?visualPaginator-page=16,/recenze/strana/16,,přeneseno
+26,/recenze?visualPaginator-page=17,200,/recenze?visualPaginator-page=17,/recenze/strana/17,,přeneseno
+27,/recenze?visualPaginator-page=18,200,/recenze?visualPaginator-page=18,/recenze/strana/18,,přeneseno
+28,/recenze?visualPaginator-page=19,200,/recenze?visualPaginator-page=19,/recenze/strana/19,,přeneseno
+29,/recenze?visualPaginator-page=20,200,/recenze?visualPaginator-page=20,/recenze/strana/20,,přeneseno
+30,/recenze?visualPaginator-page=21,200,/recenze?visualPaginator-page=21,/recenze/strana/21,,přeneseno
+31,/recenze?visualPaginator-page=22,200,/recenze?visualPaginator-page=22,/recenze/strana/22,,přeneseno
+32,/recenze?visualPaginator-page=23,200,/recenze?visualPaginator-page=23,/recenze/strana/23,,přeneseno
+33,/recenze?visualPaginator-page=24,200,/recenze?visualPaginator-page=24,/recenze/strana/24,,přeneseno
+34,/recenze?visualPaginator-page=25,200,/recenze?visualPaginator-page=25,/recenze/strana/25,,přeneseno
+35,/recenze?visualPaginator-page=26,200,/recenze?visualPaginator-page=26,/recenze/strana/26,,přeneseno
+36,/recenze?visualPaginator-page=27,200,/recenze?visualPaginator-page=27,/recenze/strana/27,,přeneseno
+37,/recenze?visualPaginator-page=28,200,/recenze?visualPaginator-page=28,/recenze/strana/28,,přeneseno
+38,/recenze?visualPaginator-page=29,200,/recenze?visualPaginator-page=29,/recenze/strana/29,,přeneseno
+39,/recenze?visualPaginator-page=30,200,/recenze?visualPaginator-page=30,/recenze/strana/30,,přeneseno
+40,/recenze?visualPaginator-page=31,200,/recenze?visualPaginator-page=31,/recenze/strana/31,,přeneseno
+41,/recenze?visualPaginator-page=32,200,/recenze?visualPaginator-page=32,/recenze/strana/32,,přeneseno
+42,/recenze?visualPaginator-page=33,200,/recenze?visualPaginator-page=33,/recenze/strana/33,,přeneseno
+43,/recenze?visualPaginator-page=34,200,/recenze?visualPaginator-page=34,/recenze/strana/34,,přeneseno
+44,/recenze?visualPaginator-page=35,200,/recenze?visualPaginator-page=35,/recenze/strana/35,,přeneseno
+45,/recenze?visualPaginator-page=36,200,/recenze?visualPaginator-page=36,/recenze/strana/36,,přeneseno
+46,/recenze?visualPaginator-page=37,200,/recenze?visualPaginator-page=37,/recenze/strana/37,,přeneseno
+47,/recenze?visualPaginator-page=38,200,/recenze?visualPaginator-page=38,/recenze/strana/38,,přeneseno
+48,/recenze?visualPaginator-page=39,200,/recenze?visualPaginator-page=39,/recenze/strana/39,,přeneseno
+49,/ukazky-realizaci,200,/ukazky-realizaci,/ukazky-realizaci,,přeneseno
+50,/ukazky-realizaci?visualPaginator-page=2,200,/ukazky-realizaci?visualPaginator-page=2,/ukazky-realizaci/strana/2,,přeneseno
+51,/ukazky-realizaci?visualPaginator-page=3,200,/ukazky-realizaci?visualPaginator-page=3,/ukazky-realizaci/strana/3,,přeneseno
+52,/ukazky-realizaci?visualPaginator-page=4,200,/ukazky-realizaci?visualPaginator-page=4,/ukazky-realizaci/strana/4,,přeneseno
+53,/ukazky-realizaci?visualPaginator-page=5,200,/ukazky-realizaci?visualPaginator-page=5,/ukazky-realizaci/strana/5,,přeneseno
+54,/ukazky-realizaci?visualPaginator-page=6,200,/ukazky-realizaci?visualPaginator-page=6,/ukazky-realizaci/strana/6,,přeneseno
+55,/ukazky-realizaci?visualPaginator-page=7,200,/ukazky-realizaci?visualPaginator-page=7,/ukazky-realizaci/strana/7,,přeneseno
+56,/caste-dotazy,200,/caste-dotazy,/caste-dotazy,,přeneseno
+57,/clanky-a-novinky/kamerove-systemy,200,/clanky-a-novinky/kamerove-systemy,/clanky-a-novinky/kamerove-systemy,,přeneseno
+58,/clanky-a-novinky/klimatizace,200,/clanky-a-novinky/klimatizace,/clanky-a-novinky/klimatizace,,přeneseno
+59,/clanky-a-novinky/rekuperace,200,/clanky-a-novinky/rekuperace,/clanky-a-novinky/rekuperace,,přeneseno
+60,/clanky-a-novinky/zabezpecovaci-systemy,200,/clanky-a-novinky/zabezpecovaci-systemy,/clanky-a-novinky/zabezpecovaci-systemy,,přeneseno
+61,/cookies,200,/cookies,/cookies,,přeneseno
+62,/dalsi-nase-sluzby,200,/dalsi-nase-sluzby,/dalsi-nase-sluzby,,přeneseno
+63,/kamerove-systemy,200,/kamerove-systemy,/kamerove-systemy,,přeneseno
+64,/kariera,200,/kariera,/kariera,,přeneseno
+65,/klimatizace,200,/klimatizace,/klimatizace,,přeneseno
+66,/kontakt,200,/kontakt,/kontakt,,přeneseno
+67,/o-firme,200,/o-firme,/o-firme,,přeneseno
+68,/ochrana-osobnich-udaju,200,/ochrana-osobnich-udaju,/ochrana-osobnich-udaju,,přeneseno
+69,/porovnavac,200,/porovnavac,/porovnavac,,přeneseno
+70,/pruvodce,200,/pruvodce,/pruvodce,,přeneseno
+71,/pruvodce-start,200,/pruvodce-start,/pruvodce-start,,přeneseno
+72,/rekuperace,200,/rekuperace,/rekuperace,,přeneseno
+73,/servis-klimatizace,200,/servis-klimatizace,/servis-klimatizace,,přeneseno
+74,/showroom,200,/showroom,/showroom,,přeneseno
+75,/ukazky-realizaci/klimatizace,200,/ukazky-realizaci/klimatizace,/ukazky-realizaci/klimatizace,,přeneseno
+76,/ukazky-realizaci/rekuperace,200,/ukazky-realizaci/rekuperace,/ukazky-realizaci/rekuperace,,přeneseno
+77,/zabezpecovaci-systemy,200,/zabezpecovaci-systemy,/zabezpecovaci-systemy,,přeneseno
+78,/znacky,200,/znacky,/znacky,,přeneseno
+79,/znacky/klimatizace-daikin,200,/znacky/klimatizace-daikin,/znacky/klimatizace-daikin,,přeneseno
+80,/znacky/klimatizace-hisense,200,/znacky/klimatizace-hisense,/znacky/klimatizace-hisense,,přeneseno
+81,/znacky/klimatizace-lg,200,/znacky/klimatizace-lg,/znacky/klimatizace-lg,,přeneseno
+82,/znacky/klimatizace-samsung,200,/znacky/klimatizace-samsung,/znacky/klimatizace-samsung,,přeneseno
+83,/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,200,/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,/clanky-a-novinky/kamerové systémy/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,,přeneseno
+84,/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my/plne-barevna-kamera-v-nocnim-rezimu,200,/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my/plne-barevna-kamera-v-nocnim-rezimu,/clanky-a-novinky/kamerové systémy/plne-barevna-kamera-v-nocnim-rezimu,,přeneseno
+85,/clanky-a-novinky/klimatizace/7-pravidel-jak-spravne-pouzivat-klimatizaci,200,/clanky-a-novinky/klimatizace/7-pravidel-jak-spravne-pouzivat-klimatizaci,/clanky-a-novinky/klimatizace/7-pravidel-jak-spravne-pouzivat-klimatizaci,,přeneseno
+86,/clanky-a-novinky/klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati,200,/clanky-a-novinky/klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati,/clanky-a-novinky/klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati,,přeneseno
+87,/clanky-a-novinky/klimatizace/aplikace-pro-ovladani-klimatizaci-telefonem,200,/clanky-a-novinky/klimatizace/aplikace-pro-ovladani-klimatizaci-telefonem,/clanky-a-novinky/klimatizace/aplikace-pro-ovladani-klimatizaci-telefonem,,přeneseno
+88,/clanky-a-novinky/klimatizace/chlazeni-a-vytapeni-rodinneho-domu-s-nasim-oblibenym-kouskem-od-samsungu,200,/clanky-a-novinky/klimatizace/chlazeni-a-vytapeni-rodinneho-domu-s-nasim-oblibenym-kouskem-od-samsungu,/clanky-a-novinky/klimatizace/chlazeni-a-vytapeni-rodinneho-domu-s-nasim-oblibenym-kouskem-od-samsungu,,přeneseno
+89,/clanky-a-novinky/klimatizace/cisteni-klimatizace-zaklad-zvladnete-klidne-sami,200,/clanky-a-novinky/klimatizace/cisteni-klimatizace-zaklad-zvladnete-klidne-sami,/clanky-a-novinky/klimatizace/cisteni-klimatizace-zaklad-zvladnete-klidne-sami,,přeneseno
+90,/clanky-a-novinky/klimatizace/covid-omezeni-se-nas-netykaji-jsme-tu-stale-pro-vas,200,/clanky-a-novinky/klimatizace/covid-omezeni-se-nas-netykaji-jsme-tu-stale-pro-vas,/clanky-a-novinky/klimatizace/covid-omezeni-se-nas-netykaji-jsme-tu-stale-pro-vas,,přeneseno
+91,/clanky-a-novinky/klimatizace/hisense-bestseller-mezi-klimatizacemi,200,/clanky-a-novinky/klimatizace/hisense-bestseller-mezi-klimatizacemi,/clanky-a-novinky/klimatizace/hisense-bestseller-mezi-klimatizacemi,,přeneseno
+92,/clanky-a-novinky/klimatizace/hisense-nova-znacka-klimatizaci-v-nasi-nabidce,200,/clanky-a-novinky/klimatizace/hisense-nova-znacka-klimatizaci-v-nasi-nabidce,/clanky-a-novinky/klimatizace/hisense-nova-znacka-klimatizaci-v-nasi-nabidce,,přeneseno
+93,/clanky-a-novinky/klimatizace/hlucnost-klimatizace-obavy-hodte-za-hlavu,200,/clanky-a-novinky/klimatizace/hlucnost-klimatizace-obavy-hodte-za-hlavu,/clanky-a-novinky/klimatizace/hlucnost-klimatizace-obavy-hodte-za-hlavu,,přeneseno
+94,/clanky-a-novinky/klimatizace/jak-funguje-klimatizace,200,/clanky-a-novinky/klimatizace/jak-funguje-klimatizace,/clanky-a-novinky/klimatizace/jak-funguje-klimatizace,,přeneseno
+95,/clanky-a-novinky/klimatizace/jak-na-klimatizaci-v-panelaku-vse-co-potrebujete-vedet,200,/clanky-a-novinky/klimatizace/jak-na-klimatizaci-v-panelaku-vse-co-potrebujete-vedet,/clanky-a-novinky/klimatizace/jak-na-klimatizaci-v-panelaku-vse-co-potrebujete-vedet,,přeneseno
+96,/clanky-a-novinky/klimatizace/jak-probiha-montaz-klimatizace-s-profiky,200,/clanky-a-novinky/klimatizace/jak-probiha-montaz-klimatizace-s-profiky,/clanky-a-novinky/klimatizace/jak-probiha-montaz-klimatizace-s-profiky,,přeneseno
+97,/clanky-a-novinky/klimatizace/jak-vybrat-klimatizaci,200,/clanky-a-novinky/klimatizace/jak-vybrat-klimatizaci,/clanky-a-novinky/klimatizace/jak-vybrat-klimatizaci,,přeneseno
+98,/clanky-a-novinky/klimatizace/jak-vycistit-klimatizaci,200,/clanky-a-novinky/klimatizace/jak-vycistit-klimatizaci,/clanky-a-novinky/klimatizace/jak-vycistit-klimatizaci,,přeneseno
+99,/clanky-a-novinky/klimatizace/jsme-jednickou-v-klimatizacich-hisense-v-cr,200,/clanky-a-novinky/klimatizace/jsme-jednickou-v-klimatizacich-hisense-v-cr,/clanky-a-novinky/klimatizace/jsme-jednickou-v-klimatizacich-hisense-v-cr,,přeneseno
+100,/clanky-a-novinky/klimatizace/klimatizace-fakta-myty,200,/clanky-a-novinky/klimatizace/klimatizace-fakta-myty,/clanky-a-novinky/klimatizace/klimatizace-fakta-myty,,přeneseno
+101,/clanky-a-novinky/klimatizace/klimatizace-lg-v-panelovem-dome,200,/clanky-a-novinky/klimatizace/klimatizace-lg-v-panelovem-dome,/clanky-a-novinky/klimatizace/klimatizace-lg-v-panelovem-dome,,přeneseno
+102,/clanky-a-novinky/klimatizace/klimatizace-s-cistenim-vzduchu,200,/clanky-a-novinky/klimatizace/klimatizace-s-cistenim-vzduchu,/clanky-a-novinky/klimatizace/klimatizace-s-cistenim-vzduchu,,přeneseno
+103,/clanky-a-novinky/klimatizace/klimatizace-v-panelovem-dome-neni-problem,200,/clanky-a-novinky/klimatizace/klimatizace-v-panelovem-dome-neni-problem,/clanky-a-novinky/klimatizace/klimatizace-v-panelovem-dome-neni-problem,,přeneseno
+104,/clanky-a-novinky/klimatizace/kolik-stoji-klimatizace,200,/clanky-a-novinky/klimatizace/kolik-stoji-klimatizace,/clanky-a-novinky/klimatizace/kolik-stoji-klimatizace,,přeneseno
+105,/clanky-a-novinky/klimatizace/lg-v-super-cene-ktere-vyhreje-podkrovi-behem-okamziku,200,/clanky-a-novinky/klimatizace/lg-v-super-cene-ktere-vyhreje-podkrovi-behem-okamziku,/clanky-a-novinky/klimatizace/lg-v-super-cene-ktere-vyhreje-podkrovi-behem-okamziku,,přeneseno
+106,/clanky-a-novinky/klimatizace/montaz-klimatizace-svepomoci,200,/clanky-a-novinky/klimatizace/montaz-klimatizace-svepomoci,/clanky-a-novinky/klimatizace/montaz-klimatizace-svepomoci,,přeneseno
+107,/clanky-a-novinky/klimatizace/multisplitove-zapojeni-od-lg,200,/clanky-a-novinky/klimatizace/multisplitove-zapojeni-od-lg,/clanky-a-novinky/klimatizace/multisplitove-zapojeni-od-lg,,přeneseno
+108,/clanky-a-novinky/klimatizace/multisplitove-zapojeni-v-podkrovi,200,/clanky-a-novinky/klimatizace/multisplitove-zapojeni-v-podkrovi,/clanky-a-novinky/klimatizace/multisplitove-zapojeni-v-podkrovi,,přeneseno
+109,/clanky-a-novinky/klimatizace/nastenne-klimatizace-do-bytu,200,/clanky-a-novinky/klimatizace/nastenne-klimatizace-do-bytu,/clanky-a-novinky/klimatizace/nastenne-klimatizace-do-bytu,,přeneseno
+110,/clanky-a-novinky/klimatizace/nejlepsi-firma-na-klimatizace-a-dalsi-systemy,200,/clanky-a-novinky/klimatizace/nejlepsi-firma-na-klimatizace-a-dalsi-systemy,/clanky-a-novinky/klimatizace/nejlepsi-firma-na-klimatizace-a-dalsi-systemy,,přeneseno
+111,/clanky-a-novinky/klimatizace/opatreni-v-souvislosti-s-koronavirem,200,/clanky-a-novinky/klimatizace/opatreni-v-souvislosti-s-koronavirem,/clanky-a-novinky/klimatizace/opatreni-v-souvislosti-s-koronavirem,,přeneseno
+112,/clanky-a-novinky/klimatizace/peklo-ve-zlinskem-kraji,200,/clanky-a-novinky/klimatizace/peklo-ve-zlinskem-kraji,/clanky-a-novinky/klimatizace/peklo-ve-zlinskem-kraji,,přeneseno
+113,/clanky-a-novinky/klimatizace/pomahat-se-musi,200,/clanky-a-novinky/klimatizace/pomahat-se-musi,/clanky-a-novinky/klimatizace/pomahat-se-musi,,přeneseno
+114,/clanky-a-novinky/klimatizace/prace-servisni-technik-klimatizace,200,/clanky-a-novinky/klimatizace/prace-servisni-technik-klimatizace,/clanky-a-novinky/klimatizace/prace-servisni-technik-klimatizace,,přeneseno
+115,/clanky-a-novinky/klimatizace/pravidelny-servis-vyssi-zivotnost-klimatizace,200,/clanky-a-novinky/klimatizace/pravidelny-servis-vyssi-zivotnost-klimatizace,/clanky-a-novinky/klimatizace/pravidelny-servis-vyssi-zivotnost-klimatizace,,přeneseno
+116,/clanky-a-novinky/klimatizace/prebytky-z-fotovoltaiky-muzete-efektivne-vyuzit-ke-chlazeni,200,/clanky-a-novinky/klimatizace/prebytky-z-fotovoltaiky-muzete-efektivne-vyuzit-ke-chlazeni,/clanky-a-novinky/klimatizace/prebytky-z-fotovoltaiky-muzete-efektivne-vyuzit-ke-chlazeni,,přeneseno
+117,/clanky-a-novinky/klimatizace/realna-ukazka-spotreby-pri-vytapeni-klimatizaci,200,/clanky-a-novinky/klimatizace/realna-ukazka-spotreby-pri-vytapeni-klimatizaci,/clanky-a-novinky/klimatizace/realna-ukazka-spotreby-pri-vytapeni-klimatizaci,,přeneseno
+118,/clanky-a-novinky/klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50,200,/clanky-a-novinky/klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50,/clanky-a-novinky/klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50,,přeneseno
+119,/clanky-a-novinky/klimatizace/s-klimatizaci-vytopite-svou-chalupu-raz-dva-i-z-domova,200,/clanky-a-novinky/klimatizace/s-klimatizaci-vytopite-svou-chalupu-raz-dva-i-z-domova,/clanky-a-novinky/klimatizace/s-klimatizaci-vytopite-svou-chalupu-raz-dva-i-z-domova,,přeneseno
+120,/clanky-a-novinky/klimatizace/samsung-windfree-chladi-bez-pruvanu,200,/clanky-a-novinky/klimatizace/samsung-windfree-chladi-bez-pruvanu,/clanky-a-novinky/klimatizace/samsung-windfree-chladi-bez-pruvanu,,přeneseno
+121,/clanky-a-novinky/klimatizace/servis-klimatizace-je-alfou-a-omegou-spravneho-chlazeni-topeni,200,/clanky-a-novinky/klimatizace/servis-klimatizace-je-alfou-a-omegou-spravneho-chlazeni-topeni,/clanky-a-novinky/klimatizace/servis-klimatizace-je-alfou-a-omegou-spravneho-chlazeni-topeni,,přeneseno
+122,/clanky-a-novinky/klimatizace/spotreba-klimatizace-za-den,200,/clanky-a-novinky/klimatizace/spotreba-klimatizace-za-den,/clanky-a-novinky/klimatizace/spotreba-klimatizace-za-den,,přeneseno
+123,/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,200,/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,,přeneseno
+124,/clanky-a-novinky/klimatizace/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace,200,/clanky-a-novinky/klimatizace/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace,/clanky-a-novinky/klimatizace/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace,,přeneseno
+125,/clanky-a-novinky/rekuperace/jak-vybrat-rekuperaci-vzduchu,200,/clanky-a-novinky/rekuperace/jak-vybrat-rekuperaci-vzduchu,/clanky-a-novinky/rekuperace/jak-vybrat-rekuperaci-vzduchu,,přeneseno
+126,/clanky-a-novinky/rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome,200,/clanky-a-novinky/rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome,/clanky-a-novinky/rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome,,přeneseno
+127,/clanky-a-novinky/rekuperace/rekuperace-v-novostavbe,200,/clanky-a-novinky/rekuperace/rekuperace-v-novostavbe,/clanky-a-novinky/rekuperace/rekuperace-v-novostavbe,,přeneseno
+128,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,200,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,/clanky-a-novinky/zabezpečovací systémy/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,,přeneseno
+129,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/pult-centralni-ochrany,200,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/pult-centralni-ochrany,/clanky-a-novinky/zabezpečovací systémy/pult-centralni-ochrany,,přeneseno
+130,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/zabezpeceni-objektu,200,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/zabezpeceni-objektu,/clanky-a-novinky/zabezpečovací systémy/zabezpeceni-objektu,,přeneseno
+131,/klimatizace-modely/daikin-perfera-ftxm25a-rxm25a,200,/klimatizace-modely/daikin-perfera-ftxm25a-rxm25a,/klimatizace-modely/daikin-perfera-ftxm25a-rxm25a,,přeneseno
+132,/klimatizace-modely/daikin-perfera-ftxm35a-rxm35a,200,/klimatizace-modely/daikin-perfera-ftxm35a-rxm35a,/klimatizace-modely/daikin-perfera-ftxm35a-rxm35a,,přeneseno
+133,/klimatizace-modely/daikin-sensira-ftxc25e%2Brxc25e,200,/klimatizace-modely/daikin-sensira-ftxc25e%2Brxc25e,/klimatizace-modely/daikin-sensira-ftxc25e+rxc25e,,přeneseno
+134,/klimatizace-modely/daikin-sensira-ftxc35e%2Brxc35e,200,/klimatizace-modely/daikin-sensira-ftxc35e%2Brxc35e,/klimatizace-modely/daikin-sensira-ftxc35e+rxc35e,,přeneseno
+135,/klimatizace-modely/hisense-air-master-qk25-black,200,/klimatizace-modely/hisense-air-master-qk25-black,/klimatizace-modely/hisense-air-master-qk25-black,,přeneseno
+136,/klimatizace-modely/hisense-air-master-qk25-white,200,/klimatizace-modely/hisense-air-master-qk25-white,/klimatizace-modely/hisense-air-master-qk25-white,,přeneseno
+137,/klimatizace-modely/hisense-air-master-qk35-black,200,/klimatizace-modely/hisense-air-master-qk35-black,/klimatizace-modely/hisense-air-master-qk35-black,,přeneseno
+138,/klimatizace-modely/hisense-air-master-qk35-white,200,/klimatizace-modely/hisense-air-master-qk35-white,/klimatizace-modely/hisense-air-master-qk35-white,,přeneseno
+139,/klimatizace-modely/hisense-air-master-qk50-black,200,/klimatizace-modely/hisense-air-master-qk50-black,/klimatizace-modely/hisense-air-master-qk50-black,,přeneseno
+140,/klimatizace-modely/hisense-air-master-qk50-white,200,/klimatizace-modely/hisense-air-master-qk50-white,/klimatizace-modely/hisense-air-master-qk50-white,,přeneseno
+141,/klimatizace-modely/hisense-easy-CF25,200,/klimatizace-modely/hisense-easy-CF25,/klimatizace-modely/hisense-easy-CF25,,přeneseno
+142,/klimatizace-modely/hisense-easy-CF35,200,/klimatizace-modely/hisense-easy-CF35,/klimatizace-modely/hisense-easy-CF35,,přeneseno
+143,/klimatizace-modely/hisense-konzolova-AKT26UR4RK8-AUW26U4RS8,200,/klimatizace-modely/hisense-konzolova-AKT26UR4RK8-AUW26U4RS8,/klimatizace-modely/hisense-konzolova-AKT26UR4RK8-AUW26U4RS8,,přeneseno
+144,/klimatizace-modely/hisense-konzolova-AKT35UR4RK8-AUW35U4RS8,200,/klimatizace-modely/hisense-konzolova-AKT35UR4RK8-AUW35U4RS8,/klimatizace-modely/hisense-konzolova-AKT35UR4RK8-AUW35U4RS8,,přeneseno
+145,/klimatizace-modely/hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8,200,/klimatizace-modely/hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8,/klimatizace-modely/hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8,,přeneseno
+146,/klimatizace-modely/hisense-max-comfort-hc25,200,/klimatizace-modely/hisense-max-comfort-hc25,/klimatizace-modely/hisense-max-comfort-hc25,,přeneseno
+147,/klimatizace-modely/hisense-max-comfort-hc35,200,/klimatizace-modely/hisense-max-comfort-hc35,/klimatizace-modely/hisense-max-comfort-hc35,,přeneseno
+148,/klimatizace-modely/hisense-max-comfort-hc50,200,/klimatizace-modely/hisense-max-comfort-hc50,/klimatizace-modely/hisense-max-comfort-hc50,,přeneseno
+149,/klimatizace-modely/hisense-multisplit-2AMW40-dj20,200,/klimatizace-modely/hisense-multisplit-2AMW40-dj20,/klimatizace-modely/hisense-multisplit-2AMW40-dj20,,přeneseno
+150,/klimatizace-modely/hisense-multisplit-2AMW52-dj25,200,/klimatizace-modely/hisense-multisplit-2AMW52-dj25,/klimatizace-modely/hisense-multisplit-2AMW52-dj25,,přeneseno
+151,/klimatizace-modely/hisense-multisplit-3AMW62-dj25,200,/klimatizace-modely/hisense-multisplit-3AMW62-dj25,/klimatizace-modely/hisense-multisplit-3AMW62-dj25,,přeneseno
+152,/klimatizace-modely/hisense-multisplit-4AMW81-dj25,200,/klimatizace-modely/hisense-multisplit-4AMW81-dj25,/klimatizace-modely/hisense-multisplit-4AMW81-dj25,,přeneseno
+153,/klimatizace-modely/hisense-multisplit-5amw125-dj25,200,/klimatizace-modely/hisense-multisplit-5amw125-dj25,/klimatizace-modely/hisense-multisplit-5amw125-dj25,,přeneseno
+154,/klimatizace-modely/hisense-unipure-hb25xu0ag-as25xu0ew,200,/klimatizace-modely/hisense-unipure-hb25xu0ag-as25xu0ew,/klimatizace-modely/hisense-unipure-hb25xu0ag-as25xu0ew,,přeneseno
+155,/klimatizace-modely/hisense-unipure-hb35xu0ag-as35xu0ew,200,/klimatizace-modely/hisense-unipure-hb35xu0ag-as35xu0ew,/klimatizace-modely/hisense-unipure-hb35xu0ag-as35xu0ew,,přeneseno
+156,/klimatizace-modely/hisense-unipure-hb50xu0ag-as50xu0ew,200,/klimatizace-modely/hisense-unipure-hb50xu0ag-as50xu0ew,/klimatizace-modely/hisense-unipure-hb50xu0ag-as50xu0ew,,přeneseno
+157,/klimatizace-modely/hisense-unipure-hb70xu0ag-as70xu0ew,200,/klimatizace-modely/hisense-unipure-hb70xu0ag-as70xu0ew,/klimatizace-modely/hisense-unipure-hb70xu0ag-as70xu0ew,,přeneseno
+158,/klimatizace-modely/samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN,200,/klimatizace-modely/samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN,/klimatizace-modely/samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN,,přeneseno
+159,/klimatizace-modely/samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN,200,/klimatizace-modely/samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN,/klimatizace-modely/samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN,,přeneseno
+160,/klimatizace-modely/samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN,200,/klimatizace-modely/samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN,/klimatizace-modely/samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN,,přeneseno
+161,/klimatizace-modely/samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN,200,/klimatizace-modely/samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN,/klimatizace-modely/samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN,,přeneseno
+162,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f07c1aw,200,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f07c1aw,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f07c1aw,,přeneseno
+163,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f09c1aw,200,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f09c1aw,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f09c1aw,,přeneseno
+164,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f12c1aw,200,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f12c1aw,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f12c1aw,,přeneseno
+165,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f15c1aw,200,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f15c1aw,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f15c1aw,,přeneseno
+166,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f18c1aw,200,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f18c1aw,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f18c1aw,,přeneseno
+167,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f24c1aw,200,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f24c1aw,/klimatizace-modely/samsung-wind-free-avant-s2-ar70f24c1aw,,přeneseno
+168,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f09c1aw,200,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f09c1aw,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f09c1aw,,přeneseno
+169,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f12c1aw,200,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f12c1aw,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f12c1aw,,přeneseno
+170,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f18c1aw,200,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f18c1aw,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f18c1aw,,přeneseno
+171,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f24c1aw,200,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f24c1aw,/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f24c1aw,,přeneseno
+172,/klimatizace-modely/samsung-wind-free-elite-s2-AR70F09CAAW,200,/klimatizace-modely/samsung-wind-free-elite-s2-AR70F09CAAW,/klimatizace-modely/samsung-wind-free-elite-s2-AR70F09CAAW,,přeneseno
+173,/klimatizace-modely/samsung-wind-free-elite-s2-AR70F12CAAW,200,/klimatizace-modely/samsung-wind-free-elite-s2-AR70F12CAAW,/klimatizace-modely/samsung-wind-free-elite-s2-AR70F12CAAW,,přeneseno
+174,/klimatizace-modely/samsung-windfree-avant-s2-r70f07c1ab-black,200,/klimatizace-modely/samsung-windfree-avant-s2-r70f07c1ab-black,/klimatizace-modely/samsung-windfree-avant-s2-r70f07c1ab-black,,přeneseno
+175,/klimatizace-modely/samsung-windfree-avant-s2-r70f09c1ab-black1,200,/klimatizace-modely/samsung-windfree-avant-s2-r70f09c1ab-black1,/klimatizace-modely/samsung-windfree-avant-s2-r70f09c1ab-black1,,přeneseno
+176,/klimatizace-modely/samsung-windfree-avant-s2-r70f12c1ab-black,200,/klimatizace-modely/samsung-windfree-avant-s2-r70f12c1ab-black,/klimatizace-modely/samsung-windfree-avant-s2-r70f12c1ab-black,,přeneseno
+177,/klimatizace-modely/sinclair-marvin-09bim,200,/klimatizace-modely/sinclair-marvin-09bim,/klimatizace-modely/sinclair-marvin-09bim,,přeneseno
+178,/klimatizace-modely/sinclair-marvin-12bim,200,/klimatizace-modely/sinclair-marvin-12bim,/klimatizace-modely/sinclair-marvin-12bim,,přeneseno
+179,/klimatizace-modely/sinclair-marvin-18bim,200,/klimatizace-modely/sinclair-marvin-18bim,/klimatizace-modely/sinclair-marvin-18bim,,přeneseno
+180,/klimatizace-modely/sinclair-marvin-24bim,200,/klimatizace-modely/sinclair-marvin-24bim,/klimatizace-modely/sinclair-marvin-24bim,,přeneseno
+181,/klimatizace-modely/sinclair-ray-12bir3,200,/klimatizace-modely/sinclair-ray-12bir3,/klimatizace-modely/sinclair-ray-12bir3,,přeneseno
+182,/klimatizace-modely/sinclair-ray-18bir,200,/klimatizace-modely/sinclair-ray-18bir,/klimatizace-modely/sinclair-ray-18bir,,přeneseno
+183,/klimatizace-modely/sinclair-ray-24bir,200,/klimatizace-modely/sinclair-ray-24bir,/klimatizace-modely/sinclair-ray-24bir,,přeneseno
+184,/ukazky-realizaci/klimatizace/klimatizace-do-bytoveho-domu-zlin,200,/ukazky-realizaci/klimatizace/klimatizace-do-bytoveho-domu-zlin,/ukazky-realizaci/klimatizace/klimatizace-do-bytoveho-domu-zlin,,přeneseno
+185,/ukazky-realizaci/klimatizace/klimatizace-do-bytovky-bilovice,200,/ukazky-realizaci/klimatizace/klimatizace-do-bytovky-bilovice,/ukazky-realizaci/klimatizace/klimatizace-do-bytovky-bilovice,,přeneseno
+186,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-jarosov,200,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-jarosov,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-jarosov,,přeneseno
+187,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod,200,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod,,přeneseno
+188,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod-1,200,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod-1,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod-1,,přeneseno
+189,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-zlin,200,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-zlin,/ukazky-realizaci/klimatizace/klimatizace-do-bytu-zlin,,přeneseno
+190,/ukazky-realizaci/klimatizace/klimatizace-do-chaty-otrokovice,200,/ukazky-realizaci/klimatizace/klimatizace-do-chaty-otrokovice,/ukazky-realizaci/klimatizace/klimatizace-do-chaty-otrokovice,,přeneseno
+191,/ukazky-realizaci/klimatizace/klimatizace-do-domu-sumice,200,/ukazky-realizaci/klimatizace/klimatizace-do-domu-sumice,/ukazky-realizaci/klimatizace/klimatizace-do-domu-sumice,,přeneseno
+192,/ukazky-realizaci/klimatizace/klimatizace-do-domu-zahorovice,200,/ukazky-realizaci/klimatizace/klimatizace-do-domu-zahorovice,/ukazky-realizaci/klimatizace/klimatizace-do-domu-zahorovice,,přeneseno
+193,/ukazky-realizaci/klimatizace/klimatizace-do-firmy-uhersky-brod,200,/ukazky-realizaci/klimatizace/klimatizace-do-firmy-uhersky-brod,/ukazky-realizaci/klimatizace/klimatizace-do-firmy-uhersky-brod,,přeneseno
+194,/ukazky-realizaci/klimatizace/klimatizace-do-garaze-uhersky-brod,200,/ukazky-realizaci/klimatizace/klimatizace-do-garaze-uhersky-brod,/ukazky-realizaci/klimatizace/klimatizace-do-garaze-uhersky-brod,,přeneseno
+195,/ukazky-realizaci/klimatizace/klimatizace-do-knihovny-doubravy,200,/ukazky-realizaci/klimatizace/klimatizace-do-knihovny-doubravy,/ukazky-realizaci/klimatizace/klimatizace-do-knihovny-doubravy,,přeneseno
+196,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-moravska-nova-ves,200,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-moravska-nova-ves,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-moravska-nova-ves,,přeneseno
+197,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-sumice,200,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-sumice,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-sumice,,přeneseno
+198,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-zelesice,200,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-zelesice,/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-zelesice,,přeneseno
+199,/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-hradcovice,200,/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-hradcovice,/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-hradcovice,,přeneseno
+200,/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-uherske-hradiste,200,/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-uherske-hradiste,/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-uherske-hradiste,,přeneseno
+201,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-hulin,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-hulin,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-hulin,,přeneseno
+202,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-nitkovice,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-nitkovice,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-nitkovice,,přeneseno
+203,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-otrokovice,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-otrokovice,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-otrokovice,,přeneseno
+204,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-prerov,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-prerov,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-prerov,,přeneseno
+205,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-stare-mesto,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-stare-mesto,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-stare-mesto,,přeneseno
+206,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-sumice,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-sumice,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-sumice,,přeneseno
+207,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-tesnovice,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-tesnovice,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-tesnovice,,přeneseno
+208,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-ujezd-u-brna,200,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-ujezd-u-brna,/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-ujezd-u-brna,,přeneseno
+209,/ukazky-realizaci/klimatizace/klimatizace-do-skolky-uhersky-brod,200,/ukazky-realizaci/klimatizace/klimatizace-do-skolky-uhersky-brod,/ukazky-realizaci/klimatizace/klimatizace-do-skolky-uhersky-brod,,přeneseno
+210,/ukazky-realizaci/klimatizace/klimatizace-na-balkon-bytu-luhacovice,200,/ukazky-realizaci/klimatizace/klimatizace-na-balkon-bytu-luhacovice,/ukazky-realizaci/klimatizace/klimatizace-na-balkon-bytu-luhacovice,,přeneseno
+211,/ukazky-realizaci/klimatizace/klimatizace-na-strechu-rodinneho-domu-napajedla,200,/ukazky-realizaci/klimatizace/klimatizace-na-strechu-rodinneho-domu-napajedla,/ukazky-realizaci/klimatizace/klimatizace-na-strechu-rodinneho-domu-napajedla,,přeneseno
+212,/ukazky-realizaci/klimatizace/stropni-klimatizace-do-kancelare-uherske-hradiste,200,/ukazky-realizaci/klimatizace/stropni-klimatizace-do-kancelare-uherske-hradiste,/ukazky-realizaci/klimatizace/stropni-klimatizace-do-kancelare-uherske-hradiste,,přeneseno
+213,/ukazky-realizaci/rekuperace/centralni-rekuperace-brink,200,/ukazky-realizaci/rekuperace/centralni-rekuperace-brink,/ukazky-realizaci/rekuperace/centralni-rekuperace-brink,,přeneseno
+214,/ukazky-realizaci/rekuperace/centralni-rekuperace-do-domu-pozlovice,200,/ukazky-realizaci/rekuperace/centralni-rekuperace-do-domu-pozlovice,/ukazky-realizaci/rekuperace/centralni-rekuperace-do-domu-pozlovice,,přeneseno
+215,/ukazky-realizaci/rekuperace/centralni-rekuperace-do-novostavby-pozlovice,200,/ukazky-realizaci/rekuperace/centralni-rekuperace-do-novostavby-pozlovice,/ukazky-realizaci/rekuperace/centralni-rekuperace-do-novostavby-pozlovice,,přeneseno
+216,/ukazky-realizaci/rekuperace/rekuperace-brink-do-rodinneho-domu-pozlovice,200,/ukazky-realizaci/rekuperace/rekuperace-brink-do-rodinneho-domu-pozlovice,/ukazky-realizaci/rekuperace/rekuperace-brink-do-rodinneho-domu-pozlovice,,přeneseno
+217,/ukazky-realizaci/rekuperace/rekuperace-do-drevostavby-potec,200,/ukazky-realizaci/rekuperace/rekuperace-do-drevostavby-potec,/ukazky-realizaci/rekuperace/rekuperace-do-drevostavby-potec,,přeneseno
+218,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice,200,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice,,přeneseno
+219,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice-tomas-konicek,200,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice-tomas-konicek,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice-tomas-konicek,,přeneseno
+220,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-holesov,200,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-holesov,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-holesov,,přeneseno
+221,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-janova,200,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-janova,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-janova,,přeneseno
+222,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-brod,200,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-brod,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-brod,,přeneseno
+223,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-ostroh,200,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-ostroh,/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-ostroh,,přeneseno
+224,/clanek/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,404,/clanek/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,301,"404, oprava odkazu dle shodného názvu a obsahu"
+225,/clanek/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace,404,/clanek/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace,/clanky-a-novinky/klimatizace/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace,301,"404, oprava odkazu dle shodného názvu a obsahu"
+226,/clanky-a-novinky/Kamerov%C3%A9%20syst%C3%A9my/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,200,/clanky-a-novinky/Kamerov%C3%A9%20syst%C3%A9my/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,/clanky-a-novinky/kamerové systémy/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,301,varianta adresy
+227,/clanky-a-novinky/Kamerov%C3%A9%20syst%C3%A9my/plne-barevna-kamera-v-nocnim-rezimu,200,/clanky-a-novinky/Kamerov%C3%A9%20syst%C3%A9my/plne-barevna-kamera-v-nocnim-rezimu,/clanky-a-novinky/kamerové systémy/plne-barevna-kamera-v-nocnim-rezimu,301,varianta adresy
+228,/clanky-a-novinky/Klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati,200,/clanky-a-novinky/Klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati,/clanky-a-novinky/klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati,301,varianta adresy
+229,/clanky-a-novinky/Klimatizace/prace-servisni-technik-klimatizace,200,/clanky-a-novinky/Klimatizace/prace-servisni-technik-klimatizace,/clanky-a-novinky/klimatizace/prace-servisni-technik-klimatizace,301,varianta adresy
+230,/clanky-a-novinky/Klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50,200,/clanky-a-novinky/Klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50,/clanky-a-novinky/klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50,301,varianta adresy
+231,/clanky-a-novinky/Rekuperace/jak-vybrat-rekuperaci-vzduchu,200,/clanky-a-novinky/Rekuperace/jak-vybrat-rekuperaci-vzduchu,/clanky-a-novinky/rekuperace/jak-vybrat-rekuperaci-vzduchu,301,varianta adresy
+232,/clanky-a-novinky/Rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome,200,/clanky-a-novinky/Rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome,/clanky-a-novinky/rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome,301,varianta adresy
+233,/clanky-a-novinky/Rekuperace/rekuperace-v-novostavbe,200,/clanky-a-novinky/Rekuperace/rekuperace-v-novostavbe,/clanky-a-novinky/rekuperace/rekuperace-v-novostavbe,301,varianta adresy
+234,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,200,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,/clanky-a-novinky/zabezpečovací systémy/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,301,varianta adresy
+235,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/pult-centralni-ochrany,200,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/pult-centralni-ochrany,/clanky-a-novinky/zabezpečovací systémy/pult-centralni-ochrany,301,varianta adresy
+236,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/zabezpeceni-objektu,200,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/zabezpeceni-objektu,/clanky-a-novinky/zabezpečovací systémy/zabezpeceni-objektu,301,varianta adresy
+237,/clanky-a-novinky/klimatizace%20,200,/clanky-a-novinky/klimatizace%20,/clanky-a-novinky/klimatizace,,varianta adresy
+238,/servis-klimatizaci,301,/servis-klimatizace,/servis-klimatizace,301,přesměrování zdroje
+241,/collections/all,404,/collections/all,/404,,vlastní 404
+242,/pages/contact,404,/pages/contact,/404,,"404, bez odpovídajícího obsahu"
+243,/cart,404,/cart,/404,,"404, bez odpovídajícího obsahu"
+244,/products/rare-skin,404,/products/rare-skin,/404,,"404, bez odpovídajícího obsahu"
+245,/Klimatizace/,404,/Klimatizace/,/404,,"404, bez odpovídajícího obsahu"
+246,/klimatizace/,301,/klimatizace,/klimatizace,,přesměrování zdroje
+247,/clanky-a-novinky?visualPaginator-page=1,200,/clanky-a-novinky?visualPaginator-page=1,/clanky-a-novinky,,varianta adresy
+248,/klimatizace-modely?paginatorKlimatizace-page=1,200,/klimatizace-modely?paginatorKlimatizace-page=1,/klimatizace-modely,,varianta adresy
+249,/recenze?visualPaginator-page=1,200,/recenze?visualPaginator-page=1,/recenze,,varianta adresy
+250,/ukazky-realizaci?visualPaginator-page=1,200,/ukazky-realizaci?visualPaginator-page=1,/ukazky-realizaci,,varianta adresy
+251,/clanky-a-novinky/klimatizace?visualPaginator-page=1,200,/clanky-a-novinky/klimatizace?visualPaginator-page=1,/clanky-a-novinky/klimatizace,,varianta adresy
+252,/clanky-a-novinky/klimatizace?visualPaginator-page=2,200,/clanky-a-novinky/klimatizace?visualPaginator-page=2,/clanky-a-novinky/klimatizace/strana/2,,přeneseno
+253,/clanky-a-novinky/klimatizace?visualPaginator-page=3,200,/clanky-a-novinky/klimatizace?visualPaginator-page=3,/clanky-a-novinky/klimatizace/strana/3,,přeneseno
+254,/clanky-a-novinky/klimatizace?visualPaginator-page=4,200,/clanky-a-novinky/klimatizace?visualPaginator-page=4,/clanky-a-novinky/klimatizace/strana/4,,přeneseno
+255,/ukazky-realizaci/klimatizace?visualPaginator-page=1,200,/ukazky-realizaci/klimatizace?visualPaginator-page=1,/ukazky-realizaci/klimatizace,,varianta adresy
+256,/ukazky-realizaci/klimatizace?visualPaginator-page=2,200,/ukazky-realizaci/klimatizace?visualPaginator-page=2,/ukazky-realizaci/klimatizace/strana/2,,přeneseno
+257,/ukazky-realizaci/klimatizace?visualPaginator-page=3,200,/ukazky-realizaci/klimatizace?visualPaginator-page=3,/ukazky-realizaci/klimatizace/strana/3,,přeneseno
+258,/ukazky-realizaci/klimatizace?visualPaginator-page=4,200,/ukazky-realizaci/klimatizace?visualPaginator-page=4,/ukazky-realizaci/klimatizace/strana/4,,přeneseno
+259,/ukazky-realizaci/klimatizace?visualPaginator-page=5,200,/ukazky-realizaci/klimatizace?visualPaginator-page=5,/ukazky-realizaci/klimatizace/strana/5,,přeneseno
+260,/ukazky-realizaci/rekuperace?visualPaginator-page=1,200,/ukazky-realizaci/rekuperace?visualPaginator-page=1,/ukazky-realizaci/rekuperace,,varianta adresy
+261,/ukazky-realizaci/rekuperace?visualPaginator-page=2,200,/ukazky-realizaci/rekuperace?visualPaginator-page=2,/ukazky-realizaci/rekuperace/strana/2,,přeneseno
+262,/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my,200,/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my,/clanky-a-novinky/kamerove-systemy,301,"prázdná varianta názvu rubriky, oprava dle menu"
+263,/clanky-a-novinky/zabezpecovaci-systemy/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,200,/clanky-a-novinky/zabezpecovaci-systemy/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,/clanky-a-novinky/zabezpečovací systémy/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni,301,"varianta rubriky, stejný článek"
+264,/spotreba-klimatizaci,200,/spotreba-klimatizaci,/spotreba-klimatizaci,,přeneseno
+265,/clanky/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,301,/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla,301,přesměrování zdroje
+266,/clanky/pravidelny-servis-vyssi-zivotnost-klimatizace,301,/clanky-a-novinky/klimatizace/pravidelny-servis-vyssi-zivotnost-klimatizace,/clanky-a-novinky/klimatizace/pravidelny-servis-vyssi-zivotnost-klimatizace,301,přesměrování zdroje
+267,/znacky-klimatizaci,301,/znacky,/znacky,301,přesměrování zdroje
+268,/clanky-a-novinky/zabezpecovaci-systemy/zabezpeceni-objektu,200,/clanky-a-novinky/zabezpecovaci-systemy/zabezpeceni-objektu,/clanky-a-novinky/zabezpečovací systémy/zabezpeceni-objektu,301,"varianta rubriky, stejný článek"
+269,/clanky-a-novinky/kamerove-systemy/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,200,/clanky-a-novinky/kamerove-systemy/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,/clanky-a-novinky/kamerové systémy/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu,301,"varianta rubriky, stejný článek"
+270,/clanky/jak-probiha-montaz-klimatizace-s-profiky,301,/clanky-a-novinky/klimatizace/jak-probiha-montaz-klimatizace-s-profiky,/clanky-a-novinky/klimatizace/jak-probiha-montaz-klimatizace-s-profiky,301,přesměrování zdroje
+271,/klimatizace-hisense,200,/klimatizace-hisense,/klimatizace-hisense,,přeneseno
+272,/clanky-a-novinky/kamerove-systemy/plne-barevna-kamera-v-nocnim-rezimu,200,/clanky-a-novinky/kamerove-systemy/plne-barevna-kamera-v-nocnim-rezimu,/clanky-a-novinky/kamerové systémy/plne-barevna-kamera-v-nocnim-rezimu,301,"varianta rubriky, stejný článek"
+273,/klimatizace/samsung-wind-free-comfort-ar18txfcawkneu,200,/klimatizace/samsung-wind-free-comfort-ar18txfcawkneu,/klimatizace-modely,301,"prázdná šablona HTTP 200, návrh odkázat na výpis bez domýšlení následníka"
+274,/clanky-a-novinky/zabezpecovaci-systemy/pult-centralni-ochrany,200,/clanky-a-novinky/zabezpecovaci-systemy/pult-centralni-ochrany,/clanky-a-novinky/zabezpečovací systémy/pult-centralni-ochrany,301,"varianta rubriky, stejný článek"
+275,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my,200,/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my,/clanky-a-novinky/zabezpecovaci-systemy,301,"prázdná varianta názvu rubriky, oprava dle menu"
+276,/klimatizace-modely/hisense-comfort-DJ25,200,/klimatizace-modely/hisense-comfort-DJ25,/klimatizace-modely/hisense-comfort-DJ25,,přeneseno
+277,/ukazky-realizaci/kamerove-systemy,200,/ukazky-realizaci/kamerove-systemy,/ukazky-realizaci/kamerove-systemy,,prázdná rubrika jako na zdroji
+278,/ukazky-realizaci/zabezpecovaci-systemy,200,/ukazky-realizaci/zabezpecovaci-systemy,/ukazky-realizaci/zabezpecovaci-systemy,,prázdná rubrika jako na zdroji
+279,/klimatizace-modely/hisense-energy-pro-plus-QG35,200,/klimatizace-modely/hisense-energy-pro-plus-QG35,/klimatizace-modely/hisense-energy-pro-plus-QG35,,přeneseno
+280,/klimatizace-modely/samsung-wind-free-avant-AR12TXEAAWKNEU,200,/klimatizace-modely/samsung-wind-free-avant-AR12TXEAAWKNEU,/klimatizace-modely/samsung-wind-free-avant-AR12TXEAAWKNEU,,přeneseno
+281,/klimatizace-modely/hisense-comfort-DJ35,200,/klimatizace-modely/hisense-comfort-DJ35,/klimatizace-modely/hisense-comfort-DJ35,,přeneseno
+282,/klimatizace-modely/hisense-new-energy-KA50,200,/klimatizace-modely/hisense-new-energy-KA50,/klimatizace-modely/hisense-new-energy-KA50,,přeneseno
+283,/klimatizace-modely/samsung-wind-free-standard-ar18nxwxcwk-eu-wifi,200,/klimatizace-modely/samsung-wind-free-standard-ar18nxwxcwk-eu-wifi,/klimatizace-modely/samsung-wind-free-standard-ar18nxwxcwk-eu-wifi,,přeneseno
+284,/klimatizace-modely/hisense-comfort-DJ50,200,/klimatizace-modely/hisense-comfort-DJ50,/klimatizace-modely/hisense-comfort-DJ50,,přeneseno
+285,/klimatizace-modely/samsung-wind-free-standard-ar12nxwxcwk-eu-wifi,200,/klimatizace-modely/samsung-wind-free-standard-ar12nxwxcwk-eu-wifi,/klimatizace-modely/samsung-wind-free-standard-ar12nxwxcwk-eu-wifi,,přeneseno
+286,/klimatizace-modely/samsung-wind-free-comfort-ar18txfcawkneu,200,/klimatizace-modely/samsung-wind-free-comfort-ar18txfcawkneu,/klimatizace-modely/samsung-wind-free-comfort-ar18txfcawkneu,,přeneseno
+287,/clanky-a-novinky/Kamerov%C3%A9%20syst%C3%A9my,200,/clanky-a-novinky/Kamerov%C3%A9%20syst%C3%A9my,/clanky-a-novinky/kamerove-systemy,301,"prázdná varianta názvu rubriky, oprava dle menu"
+288,/clanky-a-novinky/Klimatizace,200,/clanky-a-novinky/Klimatizace,/clanky-a-novinky/klimatizace,301,varianta adresy
+289,/clanky-a-novinky/Rekuperace,200,/clanky-a-novinky/Rekuperace,/clanky-a-novinky/rekuperace,301,varianta adresy
+290,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my,200,/clanky-a-novinky/Zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my,/clanky-a-novinky/zabezpecovaci-systemy,301,"prázdná varianta názvu rubriky, oprava dle menu"
+291,/clanky-a-novinky/klimatizace%20?visualPaginator-page=1,200,/clanky-a-novinky/klimatizace%20?visualPaginator-page=1,/clanky-a-novinky/klimatizace,,varianta adresy
+292,/clanky-a-novinky/klimatizace%20?visualPaginator-page=2,200,/clanky-a-novinky/klimatizace%20?visualPaginator-page=2,/clanky-a-novinky/klimatizace/strana/2,,varianta adresy
+293,/clanky-a-novinky/klimatizace%20?visualPaginator-page=3,200,/clanky-a-novinky/klimatizace%20?visualPaginator-page=3,/clanky-a-novinky/klimatizace/strana/3,,varianta adresy
+294,/clanky-a-novinky/klimatizace%20?visualPaginator-page=4,200,/clanky-a-novinky/klimatizace%20?visualPaginator-page=4,/clanky-a-novinky/klimatizace/strana/4,,varianta adresy
+295,/klimatizace/hisense-CA25,200,/klimatizace/hisense-CA25,/klimatizace-modely,301,"prázdná šablona HTTP 200, návrh odkázat na výpis bez domýšlení následníka"
+296,/klimatizace/hisense-DJ25,200,/klimatizace/hisense-DJ25,/klimatizace-modely,301,"prázdná šablona HTTP 200, návrh odkázat na výpis bez domýšlení následníka"
+297,/klimatizace/hisense-KA50,200,/klimatizace/hisense-KA50,/klimatizace-modely,301,"prázdná šablona HTTP 200, návrh odkázat na výpis bez domýšlení následníka"
+298,/klimatizace/hisense-QE25,200,/klimatizace/hisense-QE25,/klimatizace-modely,301,"prázdná šablona HTTP 200, návrh odkázat na výpis bez domýšlení následníka"
+299,/clanky-a-novinky/Klimatizace?visualPaginator-page=1,200,/clanky-a-novinky/Klimatizace?visualPaginator-page=1,/clanky-a-novinky/klimatizace,301,varianta adresy
+300,/clanky-a-novinky/Klimatizace?visualPaginator-page=2,200,/clanky-a-novinky/Klimatizace?visualPaginator-page=2,/clanky-a-novinky/klimatizace/strana/2,301,varianta adresy
+301,/clanky-a-novinky/Klimatizace?visualPaginator-page=3,200,/clanky-a-novinky/Klimatizace?visualPaginator-page=3,/clanky-a-novinky/klimatizace/strana/3,301,varianta adresy
+302,/clanky-a-novinky/Klimatizace?visualPaginator-page=4,200,/clanky-a-novinky/Klimatizace?visualPaginator-page=4,/clanky-a-novinky/klimatizace/strana/4,301,varianta adresy
+303,/pruvodce-kontakt?where=61&room_quantity=63&heat=68&aesthetics=70,200,/pruvodce-kontakt?where=61&room_quantity=63&heat=68&aesthetics=70,/pruvodce-kontakt,,přeneseno
+304,/realizace?category=klimatizace,301,/ukazky-realizaci,/ukazky-realizaci,301,přesměrování zdroje

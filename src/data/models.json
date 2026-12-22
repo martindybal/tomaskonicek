@@ -1,0 +1,3427 @@
+[
+  {
+    "id": "94",
+    "slug": "hisense-easy-CF25",
+    "name": "Hisense Easy 25",
+    "available": true,
+    "price": 29990,
+    "before": 33589,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "Akce",
+    "image": "/files/product/small/rychle-a-levne-chlazeni-a-topeni-ca35-1148.png",
+    "photo": "/files/product/large/rychle-a-levne-chlazeni-a-topeni-ca35-1148.png",
+    "tags": [
+      "Nejlepší cena",
+      "Nízká hlučnost",
+      "Malé rozměry",
+      "Wi-Fi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "2,6 kW",
+      "heatingOutput": "2,6 kW",
+      "heatingInput": "0,7 kW",
+      "coolingInput": "0,85 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "790×255×200 mm",
+      "outdoorSize": "660×483×240 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 27,
+    "files": [
+      {
+        "title": "Návod",
+        "href": "/files/product/additionalFiles/hisense-eays-navod-czsk.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-easy-katalogovy-list.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      }
+    ],
+    "recommendations": [
+      "95",
+      "167"
+    ],
+    "highlights": [
+      "noise coolingClass heatingClass indoorSize wifi",
+      "space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "95",
+    "slug": "hisense-easy-CF35",
+    "name": "Hisense Easy 35",
+    "available": true,
+    "price": 32490,
+    "before": 37990,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "Akce",
+    "image": "/files/product/small/hisense-easy-2187.png",
+    "photo": "/files/product/large/hisense-easy-2187.png",
+    "tags": [
+      "Vhodná i na topení",
+      "Nízká hlučnost",
+      "Malé rozměry",
+      "Wi-Fi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,2 kW",
+      "heatingOutput": "3,65 kW",
+      "heatingInput": "1,07 kW",
+      "coolingInput": null,
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "790×255×200 mm",
+      "outdoorSize": "660 × 483 × 240 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 28,
+    "files": [
+      {
+        "title": "Návod",
+        "href": "/files/product/additionalFiles/hisense-eays-navod-czsk.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-easy-katalogovy-list.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      }
+    ],
+    "recommendations": [
+      "167"
+    ],
+    "highlights": [
+      "space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize wifi",
+      "warranty noise heatingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "167",
+    "slug": "hisense-max-comfort-hc25",
+    "name": "Hisense Max 25",
+    "available": true,
+    "price": 34490,
+    "before": 41990,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "Akce",
+    "image": "/files/product/small/hisense-maxcomfort-web-8456-3802.png",
+    "photo": "/files/product/large/hisense-maxcomfort-web-8456-3802.png",
+    "tags": [
+      "Bestseller",
+      "Wi-Fi",
+      "Tichý chod",
+      "8let záruka"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "2,5 kW",
+      "heatingOutput": "2,6 kW",
+      "heatingInput": "0,65 kW",
+      "coolingInput": "0,76 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "812x270x204 mm",
+      "outdoorSize": "660x483x240 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 47,
+    "files": [
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/max-comfort.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-unipure-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "138",
+      "166"
+    ],
+    "highlights": [
+      "warranty noise heatingInput indoorSize outdoorSize heatingMinimum wifi",
+      "warranty noise coolingInput coolingClass heatingClass heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "166",
+    "slug": "hisense-max-comfort-hc35",
+    "name": "Hisense Max 35",
+    "available": true,
+    "price": 37490,
+    "before": 44990,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "Akce",
+    "image": "/files/product/small/hisense-maxcomfort-web-8456.png",
+    "photo": "/files/product/large/hisense-maxcomfort-web-8456.png",
+    "tags": [
+      "Bestseller",
+      "Wi-Fi",
+      "Tichý chod",
+      "8let záruka"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "3,8 kW",
+      "heatingInput": "1,0 kW",
+      "coolingInput": "1,05 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "859x291x203 mm",
+      "outdoorSize": "785x540x260 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 46,
+    "files": [
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/max-comfort.pdf"
+      }
+    ],
+    "recommendations": [
+      "138",
+      "139"
+    ],
+    "highlights": [
+      "warranty space noise coolingOutput outdoorSize heatingMinimum wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass indoorSize heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "119",
+    "slug": "samsung-wind-free-comfort-s2-ar60f09c1aw",
+    "name": "Samsung Comfort S2 AR60F09C1AW",
+    "available": true,
+    "price": 39990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-comfort-s2-ar60f09c1awneu-ar60f09c1awxeu.png",
+    "photo": "/files/product/large/samsung-windfree-comfort-s2-ar60f09c1awneu-ar60f09c1awxeu.png",
+    "tags": [
+      "WindFree",
+      "wifi",
+      "WindFree"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "70 m3",
+      "noise": "16 dB",
+      "coolingOutput": "2,5 kW",
+      "heatingOutput": "3,2 kW",
+      "heatingInput": "0,77 kW",
+      "coolingInput": "0,62 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "710 x 540 x 220 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 26,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      },
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-comfort-s2-datasheet-eng.pdf"
+      }
+    ],
+    "recommendations": [
+      "139",
+      "161"
+    ],
+    "highlights": [
+      "noise coolingInput heatingClass outdoorSize",
+      "warranty space coolingOutput heatingOutput coolingClass heatingClass heatingMinimum",
+      "heatingInput heatingClass indoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "165",
+    "slug": "hisense-max-comfort-hc50",
+    "name": "Hisense Max 50",
+    "available": true,
+    "price": 46990,
+    "before": 50389,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "Akce",
+    "image": "/files/product/small/hisense-maxcomfort-web.png",
+    "photo": "/files/product/large/hisense-maxcomfort-web.png",
+    "tags": [
+      "Bestseller",
+      "Tichý chod",
+      "8let záruka",
+      "Wi-Fi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "150 m3",
+      "noise": "19 dB",
+      "coolingOutput": "5,0 kW",
+      "heatingOutput": "5,6 kW",
+      "heatingInput": "1,47 kW",
+      "coolingInput": "1,47 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "972×300×227 mm",
+      "outdoorSize": "815x585x280 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 45,
+    "files": [
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/max-comfort.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-unipure-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "162",
+      "170"
+    ],
+    "highlights": [
+      "warranty space coolingOutput heatingOutput wifi",
+      "indoorSize wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "123",
+    "slug": "samsung-wind-free-comfort-s2-ar60f12c1aw",
+    "name": "Samsung Comfort S2 AR60F12C1AW",
+    "available": true,
+    "price": 41990,
+    "before": 44990,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "Akce",
+    "image": "/files/product/small/samsung-windfree-comfort-s2-ar60f12c1awneu-ar60f12c1awxeu.png",
+    "photo": "/files/product/large/samsung-windfree-comfort-s2-ar60f12c1awneu-ar60f12c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "16 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4 kW",
+      "heatingInput": "1 kW",
+      "coolingInput": "0,99 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "710 x 540 x 220 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 25,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-comfort-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "noise coolingClass heatingClass outdoorSize",
+      "heatingInput coolingInput coolingClass heatingClass indoorSize wifi",
+      "warranty space coolingOutput heatingOutput coolingClass heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "138",
+    "slug": "hisense-unipure-hb25xu0ag-as25xu0ew",
+    "name": "Hisense Unipure 25",
+    "available": true,
+    "price": 38990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-unipure-hb25xu0ag-as25xu0ew-4410.png",
+    "photo": "/files/product/large/hisense-unipure-hb25xu0ag-as25xu0ew-4410.png",
+    "tags": [
+      "Náš tip",
+      "Wi-Fi",
+      "Nízká hlučnost",
+      "Profesionál"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "2,6 kW",
+      "heatingOutput": "3 kW",
+      "heatingInput": "0,69 kW",
+      "coolingInput": "0,65 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "850 x 293 x 204 mm",
+      "outdoorSize": "810 x 585 x 385 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 8,
+    "files": [
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-unipure-katalog.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-unipure-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "139",
+      "161"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingClass heatingClass heatingMinimum",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass heatingMinimum",
+      "coolingInput heatingClass indoorSize outdoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "139",
+    "slug": "hisense-unipure-hb35xu0ag-as35xu0ew",
+    "name": "Hisense Unipure 35",
+    "available": true,
+    "price": 41990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-unipure-hb35xu0ag-as35xu0ew-1450.png",
+    "photo": "/files/product/large/hisense-unipure-hb35xu0ag-as35xu0ew-1450.png",
+    "tags": [
+      "Náš tip",
+      "Wi-Fi",
+      "Nízká hlučnost",
+      "Profesionál"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "3,9 kW",
+      "heatingInput": "0,93 kW",
+      "coolingInput": "0,93 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "850 x 293 x 204 mm",
+      "outdoorSize": "810 x 585 x 385 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 7,
+    "files": [
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-unipure-katalog.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-unipure-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "warranty noise coolingClass heatingClass heatingMinimum",
+      "heatingInput coolingInput heatingClass indoorSize outdoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "140",
+    "slug": "hisense-unipure-hb50xu0ag-as50xu0ew",
+    "name": "Hisense Unipure 50",
+    "available": true,
+    "price": 49990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-unipure-hb50xu0ag-as50xu0ew-5306.png",
+    "photo": "/files/product/large/hisense-unipure-hb50xu0ag-as50xu0ew-5306.png",
+    "tags": [
+      "Náš tip",
+      "Wi-Fi",
+      "Nízká hlučnost",
+      "Profesionál"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "150 m3",
+      "noise": "19 dB",
+      "coolingOutput": "5,0 kW",
+      "heatingOutput": "5,4 kW",
+      "heatingInput": "1,38 kW",
+      "coolingInput": "1,12 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "973 x 303 x 227 mm",
+      "outdoorSize": "860 × 667 × 310 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 5,
+    "files": [
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-unipure-katalog.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-unipure-cz.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      }
+    ],
+    "recommendations": [
+      "163"
+    ],
+    "highlights": [
+      "warranty space noise coolingOutput heatingOutput coolingInput coolingClass heatingClass heatingMinimum wifi",
+      "space heatingInput indoorSize outdoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "168",
+    "slug": "hisense-unipure-hb70xu0ag-as70xu0ew",
+    "name": "Hisense Unipure 70",
+    "available": true,
+    "price": 59990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-unipure-hb50xu0ag-as50xu0ew-5306-4198.png",
+    "photo": "/files/product/large/hisense-unipure-hb50xu0ag-as50xu0ew-5306-4198.png",
+    "tags": [
+      "Náš tip",
+      "Wi-Fi",
+      "Tichý chod",
+      "8let záruka",
+      "Profesionál"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "200 m3",
+      "noise": "19 dB",
+      "coolingOutput": "7,0 kW",
+      "heatingOutput": "6,7 kW",
+      "heatingInput": "1,8 kW",
+      "coolingInput": "2,0 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A++",
+      "indoorSize": "1070x322x232 mm",
+      "outdoorSize": "900x750x340 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": "Ano"
+    },
+    "room": 200,
+    "newest": 6,
+    "files": [
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-unipure-katalog.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-unipure-cz.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      }
+    ],
+    "recommendations": [
+      "113",
+      "164"
+    ],
+    "highlights": [
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize heatingMinimum wifi",
+      "noise coolingClass wifi",
+      "noise heatingInput coolingInput coolingClass outdoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "126",
+    "slug": "samsung-wind-free-avant-s2-ar70f07c1aw",
+    "name": "Samsung Avant S2 AR70F07C1AW",
+    "available": true,
+    "price": 41990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/windfree-windfree-avant-s2-ar70f07c1awneu-ar70f07c1awxeu.png",
+    "photo": "/files/product/large/windfree-windfree-avant-s2-ar70f07c1awneu-ar70f07c1awxeu.png",
+    "tags": [
+      "Wind-free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "50 m3",
+      "noise": "16 dB",
+      "coolingOutput": "2 kW",
+      "heatingOutput": "2,2 kW",
+      "heatingInput": "0,46 kW",
+      "coolingInput": "0,43 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 22,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      },
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "noise heatingInput coolingInput coolingClass heatingClass outdoorSize",
+      "heatingClass indoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "169",
+    "slug": "hisense-air-master-qk25-white",
+    "name": "Hisense Air Master 25 bílá",
+    "available": true,
+    "price": 46990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-airmaster-white-web.png",
+    "photo": "/files/product/large/hisense-airmaster-white-web.png",
+    "tags": [
+      "Vlajková loď",
+      "Wi-Fi",
+      "Tichý chod",
+      "8let záruka"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "70 m3",
+      "noise": "18 dB",
+      "coolingOutput": "2,6 kW",
+      "heatingOutput": "3,2 kW",
+      "heatingInput": "0,79 kW",
+      "coolingInput": "0,54 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "830x310x215 mm",
+      "outdoorSize": "785x540x260 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 48,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-energyprox.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/hisense-air-master-tech-list.pdf"
+      }
+    ],
+    "recommendations": [
+      "162",
+      "170"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi",
+      "space coolingOutput heatingOutput indoorSize wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "157",
+    "slug": "daikin-sensira-ftxc25e%2Brxc25e",
+    "name": "DAIKIN Sensira FTXC25E",
+    "available": true,
+    "price": 32990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/daikin-sensira-c-ftxc35e-rxc35e-3958.png",
+    "photo": "/files/product/large/daikin-sensira-c-ftxc35e-rxc35e-3958.png",
+    "tags": [
+      "Základní model",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "70 m3",
+      "noise": "21 dB",
+      "coolingOutput": "2,5 kW",
+      "heatingOutput": "2,8 kW",
+      "heatingInput": "0,75 kW",
+      "coolingInput": "0,76 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "770 x 288 x 234 mm",
+      "outdoorSize": "658 x 550 x 273 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 40,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/daikin-ftxc-e-czech.pdf"
+      }
+    ],
+    "recommendations": [
+      "166",
+      "167"
+    ],
+    "highlights": [
+      "coolingInput coolingClass heatingClass indoorSize outdoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass heatingMinimum wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "170",
+    "slug": "hisense-air-master-qk25-black",
+    "name": "Hisense Air Master 25 černá",
+    "available": true,
+    "price": 47990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-airmaster-black-web.png",
+    "photo": "/files/product/large/hisense-airmaster-black-web.png",
+    "tags": [
+      "Vlajková loď",
+      "Wi-Fi",
+      "Tichý chod",
+      "8let záruka"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "70 m3",
+      "noise": "18 dB",
+      "coolingOutput": "2,6 kW",
+      "heatingOutput": "3,2 kW",
+      "heatingInput": "0,79 kW",
+      "coolingInput": "0,54 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "830x310x215 mm",
+      "outdoorSize": "785x540x260 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 49,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-energyprox.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/hisense-air-master-tech-list.pdf"
+      }
+    ],
+    "recommendations": [
+      "171",
+      "172"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "158",
+    "slug": "daikin-sensira-ftxc35e%2Brxc35e",
+    "name": "DAIKIN Sensira FTXC35E",
+    "available": true,
+    "price": 33990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/daikin-sensira-c-ftxc35e-rxc35e-3958-4184.png",
+    "photo": "/files/product/large/daikin-sensira-c-ftxc35e-rxc35e-3958-4184.png",
+    "tags": [
+      "Základní model"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "21 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4 kW",
+      "heatingInput": "1,07 kW",
+      "coolingInput": "1,05 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "770 x 288 x 234 mm",
+      "outdoorSize": "658 x 550 x 273 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 41,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/daikin-ftxc-e-czech.pdf"
+      }
+    ],
+    "recommendations": [
+      "166",
+      "167"
+    ],
+    "highlights": [
+      "space coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize wifi",
+      "warranty space noise coolingOutput coolingClass heatingClass heatingMinimum wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "171",
+    "slug": "hisense-air-master-qk35-white",
+    "name": "Hisense Air Master 35 bílá",
+    "available": true,
+    "price": 49900,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-airmaster-white-web-5753.png",
+    "photo": "/files/product/large/hisense-airmaster-white-web-5753.png",
+    "tags": [
+      "Vlajková loď",
+      "Wi-Fi",
+      "Tichý chod",
+      "8let záruka"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "100 m3",
+      "noise": "18 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4,0 kW",
+      "heatingInput": "0,95 kW",
+      "coolingInput": "0,85 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "830x310x215 mm",
+      "outdoorSize": "785x540x260 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 50,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-energyprox.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/hisense-air-master-tech-list.pdf"
+      }
+    ],
+    "recommendations": [
+      "140",
+      "163"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi",
+      "warranty space coolingOutput heatingOutput coolingClass wifi",
+      "space indoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "159",
+    "slug": "daikin-perfera-ftxm25a-rxm25a",
+    "name": "DAIKIN Perfera FTXM25A",
+    "available": true,
+    "price": 49989,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/daikin-perfera-ftxm35a-rxm35a.png",
+    "photo": "/files/product/large/daikin-perfera-ftxm35a-rxm35a.png",
+    "tags": [
+      "Vysoká učinnost",
+      "wifi",
+      "celoroční provoz"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "2,5 kW",
+      "heatingOutput": "2,8 kW",
+      "heatingInput": "0,56 kW",
+      "coolingInput": "0,56 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "811 x 294 x 272 mm",
+      "outdoorSize": "765 x 550 x 285 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 42,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/daikin-ftxm-a-czech.pdf"
+      },
+      {
+        "title": "Katalog DAIKIN klimatizace 2025",
+        "href": "/files/product/additionalFiles/daikin-katalog-split-2025pdf.pdf"
+      }
+    ],
+    "recommendations": [
+      "140",
+      "163"
+    ],
+    "highlights": [
+      "noise heatingInput coolingInput coolingClass heatingClass outdoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingMinimum wifi",
+      "space indoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "172",
+    "slug": "hisense-air-master-qk35-black",
+    "name": "Hisense Air Master 35 černá",
+    "available": true,
+    "price": 49900,
+    "before": 54990,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "Akce",
+    "image": "/files/product/small/hisense-airmaster-black-web-5257.png",
+    "photo": "/files/product/large/hisense-airmaster-black-web-5257.png",
+    "tags": [
+      "Vlajková loď"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "100 m3",
+      "noise": "18 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4,0 kW",
+      "heatingInput": "0,95 kW",
+      "coolingInput": "0,85 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "830x310x215 mm",
+      "outdoorSize": "785x540x260 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 51,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-energyprox.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/hisense-air-master-tech-list.pdf"
+      }
+    ],
+    "recommendations": [
+      "140",
+      "163"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi",
+      "warranty space coolingOutput heatingOutput coolingClass wifi",
+      "space indoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "173",
+    "slug": "hisense-air-master-qk50-white",
+    "name": "Hisense Air Master 50 bílá",
+    "available": true,
+    "price": 55990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-airmaster-white-web-5753-8557.png",
+    "photo": "/files/product/large/hisense-airmaster-white-web-5753-8557.png",
+    "tags": [
+      "Vlajková loď",
+      "Wi-Fi",
+      "Tichý chod",
+      "8let záruka"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "150 m3",
+      "noise": "18 dB",
+      "coolingOutput": "5,0 kW",
+      "heatingOutput": "5,4 kW",
+      "heatingInput": "0,95 kW",
+      "coolingInput": "1,3 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "830x310x215 mm",
+      "outdoorSize": "860x640x310 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 52,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-energyprox.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/hisense-air-master-tech-list.pdf"
+      }
+    ],
+    "recommendations": [
+      "164",
+      "168"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingClass heatingClass heatingMinimum wifi",
+      "heatingInput coolingInput outdoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingClass indoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "174",
+    "slug": "hisense-air-master-qk50-black",
+    "name": "Hisense Air Master 50 černá",
+    "available": true,
+    "price": 55990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-airmaster-black-web-1817.png",
+    "photo": "/files/product/large/hisense-airmaster-black-web-1817.png",
+    "tags": [
+      "Vlajková loď"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "8",
+      "space": "150 m3",
+      "noise": "18 dB",
+      "coolingOutput": "5,0 kW",
+      "heatingOutput": "5,4 kW",
+      "heatingInput": "0,95 kW",
+      "coolingInput": "1,3 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "830x310x215 mm",
+      "outdoorSize": "860x640x310 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 53,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/hisense-energyprox.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/hisense-air-master-tech-list.pdf"
+      }
+    ],
+    "recommendations": [
+      "164",
+      "168"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingClass heatingClass heatingMinimum wifi",
+      "heatingInput coolingInput outdoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingClass indoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "127",
+    "slug": "samsung-wind-free-avant-s2-ar70f09c1aw",
+    "name": "Samsung Avant S2 AR70F09C1AW",
+    "available": true,
+    "price": 44968,
+    "before": null,
+    "comparisonPrice": 44969,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/windfree-windfree-avant-s2-ar70f09c1awneu-ar70f09c1awxeu.png",
+    "photo": "/files/product/large/windfree-windfree-avant-s2-ar70f09c1awneu-ar70f09c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "70 m3",
+      "noise": "16 dB",
+      "coolingOutput": "2,5 kW",
+      "heatingOutput": "3,2 kW",
+      "heatingInput": "0,76 kW",
+      "coolingInput": "0,57 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 19,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      },
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "noise coolingInput coolingClass heatingClass outdoorSize",
+      "heatingInput heatingClass indoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "161",
+    "slug": "hisense-konzolova-AKT26UR4RK8-AUW26U4RS8",
+    "name": "Hisense konzolová AKT26",
+    "available": true,
+    "price": 45990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-konzolova.png",
+    "photo": "/files/product/large/hisense-konzolova.png",
+    "tags": [
+      "Atypické provedení"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "70 m3",
+      "noise": "33 dB",
+      "coolingOutput": "2,6 kW",
+      "heatingOutput": "3,2 kW",
+      "heatingInput": "0,72 kW",
+      "coolingInput": "0,63 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A++",
+      "indoorSize": "700 x 630 x 220 mm",
+      "outdoorSize": "810 x 580 x 280 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Volitelné"
+    },
+    "room": 70,
+    "newest": 9,
+    "files": [
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/konzolova-kat-list-short-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "165",
+      "169"
+    ],
+    "highlights": [
+      "heatingInput indoorSize wifi",
+      "warranty space coolingOutput heatingOutput",
+      "warranty noise coolingInput coolingClass heatingClass outdoorSize heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "162",
+    "slug": "hisense-konzolova-AKT35UR4RK8-AUW35U4RS8",
+    "name": "Hisense konzolová AKT35",
+    "available": true,
+    "price": 47990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-konzolova-9025.png",
+    "photo": "/files/product/large/hisense-konzolova-9025.png",
+    "tags": [
+      "Atypické provedení"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "100 m3",
+      "noise": "33 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4 kW",
+      "heatingInput": "0,96 kW",
+      "coolingInput": "0,95 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "700 x 630 x 220 mm",
+      "outdoorSize": "810 x 580 x 280 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 10,
+    "files": [
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/konzolova-kat-list-short-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "171",
+      "172"
+    ],
+    "highlights": [
+      "space coolingOutput indoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "160",
+    "slug": "daikin-perfera-ftxm35a-rxm35a",
+    "name": "DAIKIN Perfera FTXM35A",
+    "available": true,
+    "price": 53990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/daikin-perfera-ftxm35a-rxm35a-3037.png",
+    "photo": "/files/product/large/daikin-perfera-ftxm35a-rxm35a-3037.png",
+    "tags": [
+      "Vysoká učinnost"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,4 kW",
+      "heatingOutput": "4 kW",
+      "heatingInput": "0,99 kW",
+      "coolingInput": "0,8 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "811 x 294 x 272 mm",
+      "outdoorSize": "765 x 550 x 285 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 43,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/daikin-ftxm-a-czech.pdf"
+      },
+      {
+        "title": "Katalog DAIKIN klimatizace 2025",
+        "href": "/files/product/additionalFiles/daikin-katalog-split-2025pdf.pdf"
+      }
+    ],
+    "recommendations": [
+      "173",
+      "174"
+    ],
+    "highlights": [
+      "coolingInput coolingClass heatingClass indoorSize outdoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput heatingInput coolingClass heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput heatingInput coolingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "163",
+    "slug": "hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8",
+    "name": "Hisense konzolová AKT52",
+    "available": true,
+    "price": 52990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-konzolova-9025-2673.png",
+    "photo": "/files/product/large/hisense-konzolova-9025-2673.png",
+    "tags": [
+      "Atypické provedení"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "150 m3",
+      "noise": "35 dB",
+      "coolingOutput": "4,9 kW",
+      "heatingOutput": "4,1 kW",
+      "heatingInput": "1,25 kW",
+      "coolingInput": "1,3 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "700 x 630 x 220 mm",
+      "outdoorSize": "860 x 670 x 310 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 11,
+    "files": [
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/konzolova-kat-list-short-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "173",
+      "174"
+    ],
+    "highlights": [
+      "space coolingInput indoorSize outdoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "128",
+    "slug": "samsung-wind-free-avant-s2-ar70f12c1aw",
+    "name": "Samsung Avant S2 AR70F12C1AW",
+    "available": true,
+    "price": 51968,
+    "before": null,
+    "comparisonPrice": 51969,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/windfree-windfree-avant-s2-ar70f12c1awneu-ar70f12c1awxeu.png",
+    "photo": "/files/product/large/windfree-windfree-avant-s2-ar70f12c1awneu-ar70f12c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "16 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4 kW",
+      "heatingInput": "1 kW",
+      "coolingInput": "0,91 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 18,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "163",
+      "173"
+    ],
+    "highlights": [
+      "noise coolingInput coolingClass heatingClass outdoorSize wifi",
+      "space indoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "129",
+    "slug": "samsung-wind-free-avant-s2-ar70f15c1aw",
+    "name": "Samsung Avant S2 AR70F15C1AW",
+    "available": true,
+    "price": 58800,
+    "before": null,
+    "comparisonPrice": 58801,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/windfree-windfree-avant-s2-ar70f15c1awneu-ar70f15c1awxeu.png",
+    "photo": "/files/product/large/windfree-windfree-avant-s2-ar70f15c1awneu-ar70f15c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "125 m3",
+      "noise": "25 dB",
+      "coolingOutput": "4,3 kW",
+      "heatingOutput": "4,7 kW",
+      "heatingInput": "1,26 kW",
+      "coolingInput": "1,18 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 17,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "164",
+      "168"
+    ],
+    "highlights": [
+      "coolingClass heatingClass wifi",
+      "noise heatingInput coolingInput coolingClass outdoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "164",
+    "slug": "hisense-multisplit-2AMW40-dj20",
+    "name": "HISENSE multisplit 1x 2AMW40 2x DJ20",
+    "available": true,
+    "price": 66990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-multisplit-2-9691.png",
+    "photo": "/files/product/large/hisense-multisplit-2-9691.png",
+    "tags": [
+      "multi-split"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "2 x 50 m3",
+      "noise": "19 dB",
+      "coolingOutput": "4,1 kW",
+      "heatingOutput": "4,5 kW",
+      "heatingInput": "0,95 kW",
+      "coolingInput": "0,92 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "745 × 270 × 212 mm",
+      "outdoorSize": "715 x 540 x 240 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": 44,
+    "files": [
+      {
+        "title": "Hisense katalog Multisplit 2023",
+        "href": "/files/product/additionalFiles/hisense-katalog-multisplit.pdf"
+      }
+    ],
+    "recommendations": [
+      "112",
+      "113"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize heatingMinimum wifi",
+      "warranty noise coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "113",
+    "slug": "hisense-multisplit-2AMW52-dj25",
+    "name": "HISENSE multisplit 1x 2AMW52 2x DJ25",
+    "available": true,
+    "price": 72990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-multisplit-2.png",
+    "photo": "/files/product/large/hisense-multisplit-2.png",
+    "tags": [
+      "multi-split",
+      "wifi",
+      "Nízká hlučnost",
+      "multisplit"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "2 x 70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "5 kW",
+      "heatingOutput": "6 kW",
+      "heatingInput": "1,3 kW",
+      "coolingInput": "1,24 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "815 x 275 x 210 mm",
+      "outdoorSize": "810 x 580 x 280 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": 32,
+    "files": [
+      {
+        "title": "Hisense katalog Multisplit 2023",
+        "href": "/files/product/additionalFiles/hisense-katalog-multisplit.pdf"
+      }
+    ],
+    "recommendations": [
+      "111",
+      "112"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize heatingMinimum wifi",
+      "warranty noise coolingClass heatingClass indoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "112",
+    "slug": "hisense-multisplit-3AMW62-dj25",
+    "name": "HISENSE multisplit 1x 3AMW62 3x DJ25",
+    "available": true,
+    "price": 106990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-multisplit-3.png",
+    "photo": "/files/product/large/hisense-multisplit-3.png",
+    "tags": [
+      "Multisplit"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "3 x 70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "6,3 kW",
+      "heatingOutput": "7,2 kW",
+      "heatingInput": "1,47 kW",
+      "coolingInput": "1,47 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "745 × 270 × 212 mm",
+      "outdoorSize": "860 × 670 × 310 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": 31,
+    "files": [
+      {
+        "title": "Hisense katalog Multisplit 2023",
+        "href": "/files/product/additionalFiles/hisense-katalog-multisplit.pdf"
+      }
+    ],
+    "recommendations": [
+      "110",
+      "111"
+    ],
+    "highlights": [
+      "warranty noise heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+      "warranty space noise coolingClass heatingClass indoorSize wifi",
+      "warranty noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "132",
+    "slug": "samsung-windfree-avant-s2-r70f07c1ab-black",
+    "name": "Samsung Avant S2 R70F07C1AB Black",
+    "available": true,
+    "price": 41990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-avant-black-s2-ar70f07c1abneu-ar70f07c1awxeu.png",
+    "photo": "/files/product/large/samsung-windfree-avant-black-s2-ar70f07c1abneu-ar70f07c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "Wi-Fi",
+      "Stylový černý design"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "50 m3",
+      "noise": "16 dB",
+      "coolingOutput": "2 kW",
+      "heatingOutput": "2,2 kW",
+      "heatingInput": "0,46 kW",
+      "coolingInput": "0,43 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 12,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "noise heatingInput coolingInput coolingClass heatingClass outdoorSize",
+      "heatingClass indoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "111",
+    "slug": "hisense-multisplit-4AMW81-dj25",
+    "name": "HISENSE multisplit 1x 4AMW81 4x DJ25",
+    "available": true,
+    "price": 134389,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-multisplit-4.png",
+    "photo": "/files/product/large/hisense-multisplit-4.png",
+    "tags": [
+      "Multisplist"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "4 x 70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "8 kW",
+      "heatingOutput": "9 kW",
+      "heatingInput": "2,14 kW",
+      "coolingInput": "2,2 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "745 × 270 × 212 mm",
+      "outdoorSize": "860 × 670 × 310 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": 30,
+    "files": [
+      {
+        "title": "Hisense katalog Multisplit 2023",
+        "href": "/files/product/additionalFiles/hisense-katalog-multisplit.pdf"
+      }
+    ],
+    "recommendations": [
+      "110"
+    ],
+    "highlights": [
+      "warranty noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+      "warranty space noise coolingClass heatingClass indoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "110",
+    "slug": "hisense-multisplit-5amw125-dj25",
+    "name": "HISENSE multisplit 1x 5AMW125 5x DJ25",
+    "available": true,
+    "price": 156789,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-multisplit-5.png",
+    "photo": "/files/product/large/hisense-multisplit-5.png",
+    "tags": [
+      "Multisplit"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "5 x 70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "12,5 kW",
+      "heatingOutput": "13,5 kW",
+      "heatingInput": "3,6 kW",
+      "coolingInput": "3,61 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "745 × 270 × 212 mm",
+      "outdoorSize": "950 × 1050 × 340 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": 29,
+    "files": [
+      {
+        "title": "Hisense katalog Multisplit 2023",
+        "href": "/files/product/additionalFiles/hisense-katalog-multisplit.pdf"
+      }
+    ],
+    "recommendations": [],
+    "highlights": [],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "141",
+    "slug": "samsung-windfree-avant-s2-r70f09c1ab-black1",
+    "name": "Samsung Avant S2 R70F09C1AB Black",
+    "available": true,
+    "price": 44990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-avant-black-s2-ar70f07c1abneu-ar70f07c1awxeu-4766.png",
+    "photo": "/files/product/large/samsung-windfree-avant-black-s2-ar70f07c1abneu-ar70f07c1awxeu-4766.png",
+    "tags": [
+      "Wind-Free",
+      "Wi-Fi",
+      "WindFree",
+      "black"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "70 m3",
+      "noise": "16 dB",
+      "coolingOutput": "2,5 kW",
+      "heatingOutput": "3,2 kW",
+      "heatingInput": "0,760 kW",
+      "coolingInput": "0,57 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 13,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "noise coolingInput coolingClass heatingClass outdoorSize",
+      "heatingInput heatingClass indoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "142",
+    "slug": "samsung-windfree-avant-s2-r70f12c1ab-black",
+    "name": "Samsung Avant S2 R70F12C1AB Black",
+    "available": true,
+    "price": 51968,
+    "before": null,
+    "comparisonPrice": 51969,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-avant-black-s2-ar70f07c1abneu-ar70f07c1awxeu-4766-7384.png",
+    "photo": "/files/product/large/samsung-windfree-avant-black-s2-ar70f07c1abneu-ar70f07c1awxeu-4766-7384.png",
+    "tags": [
+      "Wind-Free",
+      "Wi-Fi",
+      "WindFree"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "16 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4,0 kW",
+      "heatingInput": "1,07 kW",
+      "coolingInput": "0,91 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 14,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "163",
+      "173"
+    ],
+    "highlights": [
+      "noise coolingInput coolingClass heatingClass outdoorSize wifi",
+      "space indoorSize wifi",
+      "warranty space coolingOutput heatingOutput heatingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "143",
+    "slug": "samsung-wind-free-elite-s2-AR70F09CAAW",
+    "name": "Samsung Elite S2 AR70F09CAAW",
+    "available": true,
+    "price": 48944,
+    "before": null,
+    "comparisonPrice": 48945,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-elite-s2-ar70f09caawneu-ar70f09caawxeu.png",
+    "photo": "/files/product/large/samsung-windfree-elite-s2-ar70f09caawneu-ar70f09caawxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi",
+      "WindFree"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "70 m3",
+      "noise": "16 dB",
+      "coolingOutput": "2,5 kW",
+      "heatingOutput": "3,2 kW",
+      "heatingInput": "0,675 kW",
+      "coolingInput": "0,535 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 20,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-windfree-elite-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-windfree-elite-s2-navod-cze.pdf"
+      }
+    ],
+    "recommendations": [
+      "171",
+      "172"
+    ],
+    "highlights": [
+      "noise heatingInput coolingInput coolingClass heatingClass wifi",
+      "warranty space coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+      "warranty space coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "144",
+    "slug": "samsung-wind-free-elite-s2-AR70F12CAAW",
+    "name": "Samsung Elite S2 AR70F12CAAW",
+    "available": true,
+    "price": 54989,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-elite-s2-ar70f12caawneu-ar70f12caawxeu.png",
+    "photo": "/files/product/large/samsung-windfree-elite-s2-ar70f12caawneu-ar70f12caawxeu.png",
+    "tags": [
+      "Wind-Free",
+      "Wi-Fi",
+      "WindFree",
+      "Tichý chod",
+      "Vlajková loď"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "16 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4,0 kW",
+      "heatingInput": "0,94 kW",
+      "coolingInput": "0,86 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 21,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-windfree-elite-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-windfree-elite-s2-navod-cze.pdf"
+      }
+    ],
+    "recommendations": [
+      "173",
+      "174"
+    ],
+    "highlights": [
+      "noise heatingInput coolingInput coolingClass heatingClass outdoorSize wifi",
+      "warranty space coolingOutput heatingOutput coolingClass indoorSize heatingMinimum wifi",
+      "warranty space coolingOutput heatingOutput coolingClass indoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "124",
+    "slug": "samsung-wind-free-comfort-s2-ar60f18c1aw",
+    "name": "Samsung Comfort S2 AR60F18C1AW",
+    "available": true,
+    "price": 54320,
+    "before": null,
+    "comparisonPrice": 54321,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-comfort-s2-ar60f18c1awneu-ar60f18c1awxeu.png",
+    "photo": "/files/product/large/samsung-windfree-comfort-s2-ar60f18c1awneu-ar60f18c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "150 m3",
+      "noise": "25 dB",
+      "coolingOutput": "5 kW",
+      "heatingOutput": "6 kW",
+      "heatingInput": "1,6 kW",
+      "coolingInput": "1,39 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "1055 x 299 x 215 mm",
+      "outdoorSize": "880 x 638 x 318 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": null
+    },
+    "room": 150,
+    "newest": 24,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-comfort-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "173",
+      "174"
+    ],
+    "highlights": [
+      "space heatingOutput indoorSize",
+      "warranty space noise coolingOutput heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum",
+      "warranty space noise coolingOutput heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "125",
+    "slug": "samsung-wind-free-comfort-s2-ar60f24c1aw",
+    "name": "Samsung Comfort S2 AR60F24C1AW",
+    "available": true,
+    "price": 66954,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-comfort-s2-ar60f24c1awneu-ar60f24c1awxeu.png",
+    "photo": "/files/product/large/samsung-windfree-comfort-s2-ar60f24c1awneu-ar60f24c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "200 m3",
+      "noise": "25 dB",
+      "coolingOutput": "6,5 kW",
+      "heatingOutput": "7,4 kW",
+      "heatingInput": "2,2 kW",
+      "coolingInput": "1,95 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "1055 x 299 x 215 mm",
+      "outdoorSize": "880 x 638 x 310 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 200,
+    "newest": 23,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-comfort-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "113",
+      "164"
+    ],
+    "highlights": [
+      "space coolingOutput heatingOutput coolingClass heatingClass indoorSize wifi",
+      "warranty noise coolingClass heatingClass heatingMinimum wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "130",
+    "slug": "samsung-wind-free-avant-s2-ar70f18c1aw",
+    "name": "Samsung Avant S2 AR70F18C1AW",
+    "available": true,
+    "price": 65968,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/windfree-windfree-avant-s2-ar70f18c1awneu-ar70f18c1awxeu.png",
+    "photo": "/files/product/large/windfree-windfree-avant-s2-ar70f18c1awneu-ar70f18c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "150 m3",
+      "noise": "25 dB",
+      "coolingOutput": "5 kW",
+      "heatingOutput": "6 kW",
+      "heatingInput": "1,61 kW",
+      "coolingInput": "1,39 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "1055 x 299 x 215 mm",
+      "outdoorSize": "880 x 638 x 310 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 16,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "113",
+      "164"
+    ],
+    "highlights": [
+      "coolingOutput heatingOutput coolingClass heatingClass indoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass heatingMinimum wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "131",
+    "slug": "samsung-wind-free-avant-s2-ar70f24c1aw",
+    "name": "Samsung Avant S2 AR70F24C1AW",
+    "available": true,
+    "price": 76944,
+    "before": null,
+    "comparisonPrice": 76945,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/windfree-windfree-avant-s2-ar70f24c1awneu-ar70f24c1awxeu.png",
+    "photo": "/files/product/large/windfree-windfree-avant-s2-ar70f24c1awneu-ar70f24c1awxeu.png",
+    "tags": [
+      "Wind-Free",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "200 m3",
+      "noise": "27 dB",
+      "coolingOutput": "6,5 kW",
+      "heatingOutput": "7,4 kW",
+      "heatingInput": "2,2 kW",
+      "coolingInput": "1,95 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "1055 x 299 x 215 mm",
+      "outdoorSize": "880 x 638 x 310 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 200,
+    "newest": 15,
+    "files": [
+      {
+        "title": "Technická specifikace",
+        "href": "/files/product/additionalFiles/samsung-avant-s2-datasheet-eng.pdf"
+      },
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-avant-s2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "111",
+      "112"
+    ],
+    "highlights": [
+      "coolingClass heatingClass indoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass outdoorSize heatingMinimum wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "154",
+    "slug": "sinclair-ray-12bir3",
+    "name": "Sinclair Ray 12BIR3",
+    "available": true,
+    "price": 29990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/sinclair-ray-sih-soh09bir2-3125.png",
+    "photo": "/files/product/large/sinclair-ray-sih-soh09bir2-3125.png",
+    "tags": [
+      "Základní model"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3 roky",
+      "space": "100 m3",
+      "noise": "23 dB",
+      "coolingOutput": "3,2 kW",
+      "heatingOutput": "3,4 kW",
+      "heatingInput": "0,87 kW",
+      "coolingInput": "0,99 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "849 x 289 x 215 mm",
+      "outdoorSize": "732 × 555 × 330 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Volitelné"
+    },
+    "room": 100,
+    "newest": 2,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/sinclair-um-ray-09-24bir-09-12bir2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "95",
+      "167"
+    ],
+    "highlights": [
+      "space coolingOutput coolingClass heatingClass wifi",
+      "space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "155",
+    "slug": "sinclair-ray-18bir",
+    "name": "Sinclair Ray 18BIR",
+    "available": true,
+    "price": 37990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/sinclair-ray-sih-soh09bir2-3125-4423.png",
+    "photo": "/files/product/large/sinclair-ray-sih-soh09bir2-3125-4423.png",
+    "tags": [
+      "Základní model"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3 roky",
+      "space": "130 m3",
+      "noise": "41 dB",
+      "coolingOutput": "4,6 kW",
+      "heatingOutput": "5,2 kW",
+      "heatingInput": "1,34 kW",
+      "coolingInput": "1,36 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "970 × 300 × 225 mm",
+      "outdoorSize": "732 × 555 × 330 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Volitelné"
+    },
+    "room": 150,
+    "newest": 3,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/sinclair-um-ray-09-24bir-09-12bir2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "138",
+      "139"
+    ],
+    "highlights": [
+      "space coolingOutput heatingOutput outdoorSize wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass indoorSize heatingMinimum",
+      "warranty noise coolingClass heatingClass indoorSize heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "156",
+    "slug": "sinclair-ray-24bir",
+    "name": "Sinclair Ray 24BIR",
+    "available": true,
+    "price": 43990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/sinclair-ray-sih-soh09bir2-3125-4423-9630.png",
+    "photo": "/files/product/large/sinclair-ray-sih-soh09bir2-3125-4423-9630.png",
+    "tags": [
+      "Základní model"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3 roky",
+      "space": "180 m3",
+      "noise": "40 dB",
+      "coolingOutput": "6,2 kW",
+      "heatingOutput": "6,5 kW",
+      "heatingInput": "1,91 kW",
+      "coolingInput": "1,83 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "970 × 300 × 225 mm",
+      "outdoorSize": "873 x 555 x 376 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Volitelné"
+    },
+    "room": 200,
+    "newest": 4,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/sinclair-um-ray-09-24bir-09-12bir2-cz.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "space coolingOutput heatingOutput coolingClass wifi",
+      "heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize wifi",
+      "warranty noise coolingClass heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "149",
+    "slug": "sinclair-marvin-09bim",
+    "name": "Sinclair Marvin 09BIM",
+    "available": true,
+    "price": 33900,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/sinclair-marvin-sih-soh09bim.png",
+    "photo": "/files/product/large/sinclair-marvin-sih-soh09bim.png",
+    "tags": [
+      "Barevné varianty",
+      "wifi",
+      "Barevné varianty"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3 roky",
+      "space": "70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "2,7 kW",
+      "heatingOutput": "3 kW",
+      "heatingInput": "0,68 kW",
+      "coolingInput": "0,67 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "837 × 293 × 200 mm",
+      "outdoorSize": "732 × 555 × 330 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 1,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/sinclair-um-marvin-sih-soh-xxbim-cz-v02.pdf"
+      }
+    ],
+    "recommendations": [
+      "166",
+      "167"
+    ],
+    "highlights": [
+      "noise coolingInput coolingClass heatingClass heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput wifi",
+      "warranty noise heatingInput indoorSize outdoorSize wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "150",
+    "slug": "sinclair-marvin-12bim",
+    "name": "Sinclair Marvin 12BIM",
+    "available": true,
+    "price": 36900,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/sinclair-marvin-sih-soh09bim-6888.png",
+    "photo": "/files/product/large/sinclair-marvin-sih-soh09bim-6888.png",
+    "tags": [
+      "Barevné varianty",
+      "wifi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3 roky",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "3,8 kW",
+      "heatingInput": "0,98 kW",
+      "coolingInput": "0,99 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "837 × 293 × 200 mm",
+      "outdoorSize": "732 × 555 × 330 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 100,
+    "newest": 37,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/sinclair-um-marvin-sih-soh-xxbim-cz-v02.pdf"
+      }
+    ],
+    "recommendations": [
+      "138",
+      "166"
+    ],
+    "highlights": [
+      "space noise coolingOutput heatingOutput indoorSize outdoorSize heatingMinimum wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass wifi",
+      "warranty space noise coolingOutput heatingOutput wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "151",
+    "slug": "sinclair-marvin-18bim",
+    "name": "Sinclair Marvin 18BIM",
+    "available": true,
+    "price": 45900,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/sinclair-marvin-sih-soh09bim-6888-1837.png",
+    "photo": "/files/product/large/sinclair-marvin-sih-soh09bim-6888-1837.png",
+    "tags": [
+      "Barevné varianty"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3 roky",
+      "space": "150 m3",
+      "noise": "23 dB",
+      "coolingOutput": "5,3 kW",
+      "heatingOutput": "5,4 kW",
+      "heatingInput": "1,39 kW",
+      "coolingInput": "1,53 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "993 × 311 × 222 mm",
+      "outdoorSize": "802 × 555 × 350 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 150,
+    "newest": 38,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/sinclair-um-marvin-sih-soh-xxbim-cz-v02.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "space coolingOutput coolingClass outdoorSize heatingMinimum",
+      "heatingInput coolingInput coolingClass heatingClass indoorSize wifi",
+      "warranty space noise heatingOutput coolingClass"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "152",
+    "slug": "sinclair-marvin-24bim",
+    "name": "Sinclair Marvin 24BIM",
+    "available": true,
+    "price": 51900,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/sinclair-marvin-sih-soh09bim-6888-1837-7302.png",
+    "photo": "/files/product/large/sinclair-marvin-sih-soh09bim-6888-1837-7302.png",
+    "tags": [
+      "Barevné varianty"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3 roky",
+      "space": "200 m3",
+      "noise": "27 dB",
+      "coolingOutput": "7,1 kW",
+      "heatingOutput": "7,3 kW",
+      "heatingInput": "1,87 kW",
+      "coolingInput": "2,03 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "993 × 311 × 222 mm",
+      "outdoorSize": "958 × 660 × 402 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": "Ano"
+    },
+    "room": 200,
+    "newest": 39,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/sinclair-um-marvin-sih-soh-xxbim-cz-v02.pdf"
+      }
+    ],
+    "recommendations": [
+      "163",
+      "173"
+    ],
+    "highlights": [
+      "space coolingOutput heatingOutput heatingMinimum wifi",
+      "coolingInput indoorSize outdoorSize wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "145",
+    "slug": "samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN",
+    "name": "SAMSUNG multisplit 1x AJ040 2x AR60F07",
+    "available": true,
+    "price": 81990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-multisplit-windfree-comfort-2-1.png",
+    "photo": "/files/product/large/samsung-multisplit-windfree-comfort-2-1.png",
+    "tags": [
+      "multi-split",
+      "Wi-Fi",
+      "WindFree",
+      "Tichý chod"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "2 x 50 m3",
+      "noise": "16 dB",
+      "coolingOutput": "4 kW",
+      "heatingOutput": "4,2 kW",
+      "heatingInput": "0,9 kW",
+      "coolingInput": "0,9 kW",
+      "coolingClass": "A+++",
+      "heatingClass": "A++",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "790 x 548 x 285 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 33,
+    "files": [],
+    "recommendations": [
+      "111",
+      "112"
+    ],
+    "highlights": [
+      "noise heatingInput coolingInput coolingClass heatingClass outdoorSize wifi",
+      "warranty space coolingOutput heatingOutput indoorSize heatingMinimum wifi",
+      "warranty indoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "146",
+    "slug": "samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN",
+    "name": "SAMSUNG multisplit 1x AJ068 3x AR60F09",
+    "available": true,
+    "price": 119991,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-multisplit-windfree-comfort-3-1.png",
+    "photo": "/files/product/large/samsung-multisplit-windfree-comfort-3-1.png",
+    "tags": [
+      "Multisplit",
+      "Wi-Fi",
+      "WindFree",
+      "Tichý chod"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "3 x 70 m3",
+      "noise": "16 dB",
+      "coolingOutput": "6,8 kW",
+      "heatingOutput": "8,0 kW",
+      "heatingInput": "1,81 kW",
+      "coolingInput": "1,8 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "880 x 798 x 310 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 34,
+    "files": [],
+    "recommendations": [
+      "110",
+      "111"
+    ],
+    "highlights": [
+      "noise heatingInput coolingInput coolingClass heatingClass wifi",
+      "warranty space coolingClass heatingClass indoorSize wifi",
+      "warranty coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "147",
+    "slug": "samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN",
+    "name": "SAMSUNG multisplit 1x AJ080 4x AR60F09",
+    "available": true,
+    "price": 157990,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-multisplit-windfree-comfort-4-1.png",
+    "photo": "/files/product/large/samsung-multisplit-windfree-comfort-4-1.png",
+    "tags": [
+      "Multisplit",
+      "Wi-Fi",
+      "WindFree",
+      "Tichý chod"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "4 x 70 m3",
+      "noise": "16 dB",
+      "coolingOutput": "8,0 kW",
+      "heatingOutput": "9,3 kW",
+      "heatingInput": "2,13 kW",
+      "coolingInput": "1,97 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "880 x 798 x 310 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 35,
+    "files": [],
+    "recommendations": [],
+    "highlights": [],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "148",
+    "slug": "samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN",
+    "name": "SAMSUNG multisplit 1x AJ0100 5x AR60F09",
+    "available": true,
+    "price": 191590,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-multisplit-windfree-comfort-5-1.png",
+    "photo": "/files/product/large/samsung-multisplit-windfree-comfort-5-1.png",
+    "tags": [
+      "Multisplit"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "5 x 70 m3",
+      "noise": "16 dB",
+      "coolingOutput": "10 kW",
+      "heatingOutput": "12 kW",
+      "heatingInput": "2,82 kW",
+      "coolingInput": "2,75 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "889 x 299 x 215 mm",
+      "outdoorSize": "940 x 998 x 330 mm",
+      "heatingMinimum": "-15 C°",
+      "wifi": "Ano"
+    },
+    "room": 70,
+    "newest": 36,
+    "files": [],
+    "recommendations": [],
+    "highlights": [],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "96",
+    "slug": "hisense-comfort-DJ25",
+    "name": "Hisense Comfort DJ25",
+    "available": false,
+    "price": 38069,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-comfort-1971.png",
+    "photo": "/files/product/large/hisense-comfort-1971.png",
+    "tags": [
+      "Bestseller",
+      "Wi-Fi",
+      "Tichý chod"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "70 m3",
+      "noise": "19 dB",
+      "coolingOutput": "2,6 kW",
+      "heatingOutput": "2,8 kW",
+      "heatingInput": "0,7 kW",
+      "coolingInput": "0,735 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "815x270x212 mm",
+      "outdoorSize": "715x240x482 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Návod k obsluze",
+        "href": "/files/product/additionalFiles/hisense-comfort-navod.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-comfort-katalogovy-list.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      }
+    ],
+    "recommendations": [
+      "138",
+      "139"
+    ],
+    "highlights": [
+      "noise indoorSize outdoorSize wifi",
+      "warranty noise heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "93",
+    "slug": "hisense-energy-pro-plus-QG35",
+    "name": "Hisense Energy Pro Plus QG35",
+    "available": false,
+    "price": 49269,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-energyproplus-6606.png",
+    "photo": "/files/product/large/hisense-energyproplus-6606.png",
+    "tags": [
+      "Wi-Fi"
+    ],
+    "firstTagBold": false,
+    "specs": {
+      "warranty": "5",
+      "space": "100 m3",
+      "noise": "18 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4,2 kW",
+      "heatingInput": "0,79 kW",
+      "coolingInput": null,
+      "coolingClass": "A+++",
+      "heatingClass": "A+++",
+      "indoorSize": "883 x 305 x 198 mm",
+      "outdoorSize": "810 x 585 x 280 mm",
+      "heatingMinimum": "-25 C°",
+      "wifi": null
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Návod k obsluze",
+        "href": "/files/product/additionalFiles/hisense-energypro-navod.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-energyproplus-2023.pdf"
+      }
+    ],
+    "recommendations": [
+      "171",
+      "172"
+    ],
+    "highlights": [
+      "space noise coolingOutput heatingOutput heatingInput coolingClass heatingClass heatingMinimum",
+      "warranty space noise coolingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum",
+      "warranty space noise coolingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "55",
+    "slug": "samsung-wind-free-avant-AR12TXEAAWKNEU",
+    "name": "SAMSUNG Avant AR12TXEA",
+    "available": false,
+    "price": 49269,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/windfreeavantelite3kw-4017.png",
+    "photo": "/files/product/large/windfreeavantelite3kw-4017.png",
+    "tags": [
+      "Wind-Free™",
+      "Wi-Fi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4 kW",
+      "heatingInput": "0,93 kW",
+      "coolingInput": null,
+      "coolingClass": "A++",
+      "heatingClass": "A++",
+      "indoorSize": "889x299x215 mm",
+      "outdoorSize": "790x548x285 mm",
+      "heatingMinimum": null,
+      "wifi": null
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-avant-cz.pdf"
+      },
+      {
+        "title": "Technický list ENG",
+        "href": "/files/product/additionalFiles/samsung-avant-09-12.pdf"
+      }
+    ],
+    "recommendations": [
+      "171",
+      "172"
+    ],
+    "highlights": [
+      "space coolingOutput heatingInput",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize"
+    ],
+    "imageWidth": 197,
+    "imageHeight": 200
+  },
+  {
+    "id": "97",
+    "slug": "hisense-comfort-DJ35",
+    "name": "Hisense Comfort DJ35",
+    "available": false,
+    "price": 42549,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-comfort-9723.png",
+    "photo": "/files/product/large/hisense-comfort-9723.png",
+    "tags": [
+      "Bestseller",
+      "Wi-Fi",
+      "Tichý chod"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "4,0 kW",
+      "heatingInput": "1,0 kW",
+      "coolingInput": "1,025 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "815x270x212 mm",
+      "outdoorSize": "660x483x240 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Návod k obsluze",
+        "href": "/files/product/additionalFiles/hisense-comfort-navod.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-comfort-katalogovy-list.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "noise coolingClass outdoorSize",
+      "heatingInput coolingInput coolingClass heatingClass indoorSize wifi",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "99",
+    "slug": "hisense-new-energy-KA50",
+    "name": "Hisense New Energy KA50",
+    "available": false,
+    "price": 58229,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-newenergy.png",
+    "photo": "/files/product/large/hisense-newenergy.png",
+    "tags": [
+      "Wi-Fi"
+    ],
+    "firstTagBold": false,
+    "specs": {
+      "warranty": "5",
+      "space": "150 m3",
+      "noise": "19 dB",
+      "coolingOutput": "5,0 kW",
+      "heatingOutput": "5,6 kW",
+      "heatingInput": "1,38 kW",
+      "coolingInput": "1,2 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A++",
+      "indoorSize": "896 x 300 x 214 mm",
+      "outdoorSize": "860 x 667 x 310 mm",
+      "heatingMinimum": "-22 C°",
+      "wifi": null
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Návod k obsluze",
+        "href": "/files/product/additionalFiles/hisense-comfort-navod.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-newenergy-katalog-2023.pdf"
+      }
+    ],
+    "recommendations": [
+      "164",
+      "168"
+    ],
+    "highlights": [
+      "noise coolingClass heatingClass heatingMinimum",
+      "noise heatingInput coolingInput coolingClass outdoorSize",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize heatingMinimum"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "29",
+    "slug": "samsung-wind-free-standard-ar18nxwxcwk-eu-wifi",
+    "name": "SAMSUNG Wind-Free™ Standard AR18NSWXCWK/EU WiFi R32",
+    "available": false,
+    "price": 42549,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-wind-free-standard-ar9500-ar09nxwxcwkneu-1-4931.jpg",
+    "photo": "/files/product/large/samsung-wind-free-standard-ar9500-ar09nxwxcwkneu-1-4931.jpg",
+    "tags": [],
+    "firstTagBold": false,
+    "specs": {
+      "warranty": "3",
+      "space": "140 m3",
+      "noise": "25 dB",
+      "coolingOutput": "5,0 kW",
+      "heatingOutput": "6,0 kW",
+      "heatingInput": "- kW",
+      "coolingInput": null,
+      "coolingClass": "A++",
+      "heatingClass": null,
+      "indoorSize": "1065*301*311 mm",
+      "outdoorSize": "880*638*310 mm",
+      "heatingMinimum": null,
+      "wifi": null
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/windfree-standart.png"
+      }
+    ],
+    "recommendations": [
+      "161",
+      "165"
+    ],
+    "highlights": [
+      "coolingOutput heatingOutput heatingInput coolingClass indoorSize",
+      "coolingClass outdoorSize",
+      "warranty space noise coolingOutput coolingClass"
+    ],
+    "imageWidth": 250,
+    "imageHeight": 167
+  },
+  {
+    "id": "98",
+    "slug": "hisense-comfort-DJ50",
+    "name": "Hisense Comfort DJ50",
+    "available": false,
+    "price": 50389,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/hisense-comfort-3324.png",
+    "photo": "/files/product/large/hisense-comfort-3324.png",
+    "tags": [
+      "Bestseller",
+      "Wi-Fi",
+      "Tichý chod"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "5",
+      "space": "150 m3",
+      "noise": "21 dB",
+      "coolingOutput": "5,0 kW",
+      "heatingOutput": "5,6 kW",
+      "heatingInput": "1,5 kW",
+      "coolingInput": "1,55 kW",
+      "coolingClass": "A++",
+      "heatingClass": "A+",
+      "indoorSize": "915×315×235 mm",
+      "outdoorSize": "810×585×280 mm",
+      "heatingMinimum": "-20 C°",
+      "wifi": "Ano"
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Návod k obsluze",
+        "href": "/files/product/additionalFiles/hisense-comfort-navod.pdf"
+      },
+      {
+        "title": "Produktový a technický list",
+        "href": "/files/product/additionalFiles/hisense-comfort-katalog-2023.pdf"
+      },
+      {
+        "title": "Hisense přehled modelů",
+        "href": "/files/product/additionalFiles/hisense-katalog-2025-tomaskonicek.pdf"
+      }
+    ],
+    "recommendations": [
+      "163",
+      "173"
+    ],
+    "highlights": [
+      "space coolingOutput heatingOutput outdoorSize wifi",
+      "space coolingInput indoorSize wifi",
+      "warranty space noise coolingOutput heatingInput coolingInput coolingClass heatingClass heatingMinimum wifi"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  },
+  {
+    "id": "28",
+    "slug": "samsung-wind-free-standard-ar12nxwxcwk-eu-wifi",
+    "name": "SAMSUNG Wind-Free™ Standard AR12NXWXCWK/EU WiFi R32",
+    "available": false,
+    "price": 38069,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-wind-free-standard-ar9500-ar09nxwxcwkneu-1-3817.jpg",
+    "photo": "/files/product/large/samsung-wind-free-standard-ar9500-ar09nxwxcwkneu-1-3817.jpg",
+    "tags": [],
+    "firstTagBold": false,
+    "specs": {
+      "warranty": "3",
+      "space": "100 m3",
+      "noise": "19 dB",
+      "coolingOutput": "3,5 kW",
+      "heatingOutput": "3,5 kW",
+      "heatingInput": "- kW",
+      "coolingInput": null,
+      "coolingClass": "A++",
+      "heatingClass": null,
+      "indoorSize": "828 x 267 x 265 mm",
+      "outdoorSize": "660 x 475 x 242 mm",
+      "heatingMinimum": null,
+      "wifi": null
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Technický list",
+        "href": "/files/product/additionalFiles/windfree-standart.png"
+      }
+    ],
+    "recommendations": [
+      "138",
+      "139"
+    ],
+    "highlights": [
+      "space noise coolingOutput heatingInput indoorSize outdoorSize",
+      "warranty noise coolingClass",
+      "warranty space noise coolingOutput heatingOutput coolingClass"
+    ],
+    "imageWidth": 250,
+    "imageHeight": 167
+  },
+  {
+    "id": "52",
+    "slug": "samsung-wind-free-comfort-ar18txfcawkneu",
+    "name": "SAMSUNG Comfort AR18TXFC",
+    "available": false,
+    "price": 61589,
+    "before": null,
+    "comparisonPrice": null,
+    "vat": 12,
+    "sale": "",
+    "image": "/files/product/small/samsung-windfree-comfort-2951.png",
+    "photo": "/files/product/large/samsung-windfree-comfort-2951.png",
+    "tags": [
+      "Wind-Free™",
+      "Wi-Fi"
+    ],
+    "firstTagBold": true,
+    "specs": {
+      "warranty": "3",
+      "space": "140 m3",
+      "noise": "25 dB",
+      "coolingOutput": "5 kW",
+      "heatingOutput": "6 kW",
+      "heatingInput": "1,39 kW",
+      "coolingInput": null,
+      "coolingClass": "A++",
+      "heatingClass": "A",
+      "indoorSize": "1055x299x215 mm",
+      "outdoorSize": "880x638x310 mm",
+      "heatingMinimum": null,
+      "wifi": null
+    },
+    "room": null,
+    "newest": null,
+    "files": [
+      {
+        "title": "Návod CZ",
+        "href": "/files/product/additionalFiles/samsung-comfort-cz.pdf"
+      },
+      {
+        "title": "Technický list ENG",
+        "href": "/files/product/additionalFiles/samsung-comfort-18-24.pdf"
+      }
+    ],
+    "recommendations": [
+      "113",
+      "164"
+    ],
+    "highlights": [
+      "coolingOutput heatingOutput coolingClass indoorSize",
+      "warranty space noise coolingOutput heatingOutput coolingClass heatingClass",
+      "warranty noise heatingInput coolingClass heatingClass outdoorSize"
+    ],
+    "imageWidth": 200,
+    "imageHeight": 200
+  }
+]

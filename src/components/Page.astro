@@ -1,0 +1,56 @@
+---
+import {ClientRouter} from 'astro:transitions'
+import Requests from './Requests.astro'
+import pages from '../data/pages.json'
+import {render} from '../render'
+import '../style.css'
+interface Props {page:(typeof pages)[number]}
+const {page}=Astro.props
+const base=import.meta.env.BASE_URL.replace(/\/?$/,'/')
+const canonical='https://www.tomaskonicek.cz'+page.url
+const meta=page.meta as Record<string,string>
+const body=render(page.file)
+const image=body.match(/<img[^>]*src="([^"]*(?:files|thumb)[^"]*)"/)?.[1]
+const home=page.path==='/'
+---
+<!doctype html>
+<html lang="cs" transition:animate="none">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>{page.title}</title>
+{meta.description && <meta name="description" content={meta.description} />}
+{meta.keywords && <meta name="keywords" content={meta.keywords} />}
+{page.path!=='/404' && <link rel="canonical" href={canonical} />}
+<meta property="og:title" content={meta['og:title']||page.title} />
+<meta property="og:type" content={page.file.startsWith('clanky/')?'article':'website'} />
+<meta property="og:url" content={canonical} />
+<meta property="og:description" content={meta['og:description']||meta.description} />
+{image && <meta property="og:image" content={new URL(image,Astro.site).href} />}
+<link rel="icon" type="image/png" href={base+'images/favicons/favicon-32x32.png'} />
+<link rel="apple-touch-icon" href={base+'images/favicons/apple-touch-icon-152x152.png'} />
+{['ITC_Avant700.otf','open-latin.woff2','open-ext.woff2'].map(f=><link rel="preload" href={base+'bundle/assets/'+f} as="font" type={'font/'+f.split('.').pop()} crossorigin="anonymous" />)}
+{home && <link rel="preload" as="image" media="(max-width: 767px)" href={base+'bundle/assets/bg-mobil-summer.png.webp'} />}
+{home && <link rel="preload" as="image" media="(min-width: 992px)" href={base+'bundle/assets/klima-leto.png.webp'} />}
+<link rel="stylesheet" href={base+'bundle/theme.css'} />
+<script is:inline data-cfasync="false">
+ // WebKit na Windows při nativním přechodu padá. Astro má pro tuto variantu vlastní výměnu obsahu.
+ if (/Win/.test(navigator.platform) && /AppleWebKit/.test(navigator.userAgent) && !/Chrom|Edg/.test(navigator.userAgent)) {
+   Object.defineProperty(Document.prototype,'startViewTransition',{value:undefined,configurable:true})
+ }
+</script>
+<ClientRouter fallback="swap" />
+</head>
+<body>
+<Fragment set:html={render('header.html')} />
+<Fragment set:html={body} />
+{page.footer && <Fragment set:html={render('footer.html')} />}
+<Requests />
+<Fragment set:html={render('consent.html')} />
+<dialog id="galerie" aria-label="Fotogalerie"><button aria-label="Zavřít" data-close>×</button><button aria-label="Předchozí" data-prev>‹</button><img alt="" /><button aria-label="Další" data-forward>›</button></dialog>
+<script>import '../client/main'</script>
+</body>
+</html>
+

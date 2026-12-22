@@ -1,0 +1,121 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const fields = [
+  [{ name: 'name', label: 'Jméno' }, { name: 'surname', label: 'Příjmení' }],
+  [{ name: 'email', label: 'Emailová adresa' }, { name: 'tel', label: 'Telefon' }],
+  [{ name: 'where', label: 'Místo realizace (název obce)' }]
+];
+---
+<dialog id="poptavka" class="anyDialog-backgroundOverlay" aria-labelledby="tk-request-heading" aria-describedby="tk-request-note">
+  <div class="anyDialog-main show">
+    <div class="anyDialog-head">
+      <div class="anyDialog-title"></div>
+      <button type="button" class="anyDialog-btnClose" title="Zavřít" aria-label="Zavřít"></button>
+    </div>
+    <div class="anyDialog-content">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header"></div>
+          <div class="modal-body">
+            <div class="popup-content-yz">
+              <div class="popup-left-yz order-2 order-sm-1">
+                <div class="popleft-top">
+                  <h3 id="tk-request-heading">Poptávka</h3>
+                  <p></p>
+                </div>
+                <form method="dialog" data-preview="offer" autocomplete="off">
+                  <input type="hidden" name="productId" />
+                  <input type="hidden" name="subject" />
+                  <input type="hidden" name="source" />
+                  <div class="form-wrpper">
+                    {fields.map(row => (
+                      <div class="form-row">
+                        {row.map(({name,label}) => (
+                          <div class={row.length === 2 ? 'form-left' : 'form-full'}>
+                            <label for={'request-' + name}>{label}</label>
+                            <input id={'request-' + name} type={name === 'email' || name === 'tel' ? name : 'text'}
+                              pattern={name === 'email' ? undefined : '.*\\S.*'} name={name} required />
+                          </div>
+                        ))}
+                      </div>
+                    ))}
+                    <div class="form-row message-yz">
+                      <div class="form-full">
+                        <label for="request-note">Poznámka</label>
+                        <textarea id="request-note" name="note" required></textarea>
+                        <span>Odesláním souhlasíte se <a href={base + 'ochrana-osobnich-udaju/'}>Zásadami zpracování osobních údajů.</a></span>
+                      </div>
+                    </div>
+                  </div>
+                  <small class="tk-preview" id="tk-request-note" role="status">Náhled bez odesílání. <a href="tel:+420605211134">Volejte +420 605 211 134</a></small>
+                  <div class="submit-button-yz">
+                    <input type="submit" value="Nezávazně poptat" name="send" />
+                  </div>
+                </form>
+              </div>
+              <div class="popup-right-yz order-1 order-sm-2" hidden>
+                <div class="modal-product-conteiner">
+                  <div class="popup-thumb">
+                    <img alt="" />
+                    <div class="popup-thum-btn-yz"><span></span></div>
+                  </div>
+                  <div class="popup-title"><h3></h3></div>
+                  <div class="popup-list"><ul></ul></div>
+                  <div class="pop-price-box">
+                    <h3><span data-price></span>
+                      <div class="product_price_nonaction_box"><del></del><span data-tax></span></div>
+                    </h3>
+                  </div>
+                  <div class="popup-one-bottm">
+                    <div class="pob-left">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <circle cx="10" cy="10" r="10" fill="#1E1E1E"></circle>
+                        <path d="M4.44446 10.5558L7.77779 13.8891L15.5556 6.11133" stroke="#F9F9F9" stroke-width="2"></path>
+                      </svg>
+                      <p>Včetně profi montáže na míru</p>
+                    </div>
+                    <div class="pob-right">
+                      <img src={base + 'images/icons/icon17.svg'} alt="Informace o montáži" data-toggle="tooltip"
+                        title="Odborná montáž je u nás vždy zahrnuta v cenové nabídce. Za nacenění a poradenství neplatíte ani korunu." />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+<noscript><p class="tk-preview">Pro otevření poptávky zapněte JavaScript. Náhled nic neodesílá. <a href="tel:+420605211134">Volejte +420 605 211 134</a></p></noscript>
+<style is:global>
+  html:has(#poptavka[open]) { overflow: hidden }
+  #poptavka:not([open]) { display: none }
+  #poptavka[open] {
+    padding: 0; margin: 0; border: 0; width: 100%; max-width: none; height: 100%;
+    max-height: none; opacity: 1; background: rgba(55,58,71,.6);
+  }
+  #poptavka::backdrop { background: transparent }
+  #poptavka .anyDialog-main { width: min(1000px, 96vw); max-height: 95dvh }
+  #poptavka .anyDialog-content { overscroll-behavior: contain }
+  #poptavka .anyDialog-btnClose { z-index: 3; border: 0 }
+  #poptavka .modal-dialog { pointer-events: auto }
+  #poptavka .product_price_nonaction_box del { display: block }
+  #poptavka .popup-left-yz:only-child,
+  #poptavka .popup-left-yz:has(+ [hidden]) { width: 100% }
+  #poptavka [hidden] { display: none !important }
+  #poptavka :focus-visible, .guider_flex_item:has(input:focus-visible) {
+    outline: 3px solid #841c17; outline-offset: 3px;
+  }
+  .guider_flex_item input[type=radio].guider_flex_item_input {
+    display: block; position: absolute; width: 1px; height: 1px;
+    clip-path: inset(50%); top: 50%; left: 50%; margin: 0;
+  }
+  .tk-preview { display: block; margin: 8px 0; font: 600 14px/1.35 "Open Sans", sans-serif; color: #242424 }
+  .tk-preview a { color: #861b19; font: inherit; text-decoration: underline; white-space: nowrap }
+  .tk-preview:focus { outline: 2px solid currentColor; outline-offset: 3px }
+  .hs_form_card form[data-preview] > h4 { margin-bottom: 0 }
+  .hs_form_card form[data-preview] > .tk-preview { margin: 8px 0 22px }
+  .tk-guide-empty { margin: auto; text-align: center; padding: 8px 16px }
+</style>

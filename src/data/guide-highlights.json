@@ -1,0 +1,41 @@
+{
+  "138-143": [
+    "warranty space coolingOutput coolingClass indoorSize heatingMinimum wifi",
+    "space noise heatingOutput heatingInput coolingInput coolingClass heatingClass outdoorSize wifi"
+  ],
+  "166-119": [
+    "warranty space coolingOutput heatingOutput coolingClass indoorSize heatingMinimum wifi",
+    "noise heatingInput coolingInput coolingClass heatingClass outdoorSize wifi"
+  ],
+  "94-95": [
+    "warranty noise heatingInput coolingInput coolingClass heatingClass indoorSize heatingMinimum wifi",
+    "warranty space noise coolingOutput heatingOutput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi"
+  ],
+  "164-113-145": [
+    "warranty indoorSize outdoorSize heatingMinimum wifi",
+    "warranty space coolingOutput heatingOutput heatingMinimum wifi",
+    "noise heatingInput coolingInput coolingClass heatingClass wifi"
+  ],
+  "112-146": [
+    "warranty space heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+    "space noise coolingOutput heatingOutput coolingClass heatingClass wifi"
+  ],
+  "111-147": [
+    "warranty space coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi",
+    "space noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass wifi"
+  ],
+  "147": [
+    "warranty space noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi"
+  ],
+  "110-148": [
+    "warranty space coolingOutput heatingOutput coolingClass heatingClass indoorSize heatingMinimum wifi",
+    "space noise heatingInput coolingInput coolingClass heatingClass outdoorSize heatingMinimum wifi"
+  ],
+  "113-145": [
+    "warranty space coolingOutput heatingOutput indoorSize heatingMinimum wifi",
+    "noise heatingInput coolingInput coolingClass heatingClass outdoorSize wifi"
+  ],
+  "166": [
+    "warranty space noise coolingOutput heatingOutput heatingInput coolingInput coolingClass heatingClass indoorSize outdoorSize heatingMinimum wifi"
+  ]
+}

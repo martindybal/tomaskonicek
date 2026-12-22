@@ -1,0 +1,2971 @@
+[
+  {
+    "path": "/",
+    "url": "/",
+    "file": "stranky/uvod.html",
+    "title": "Klimatizace a další systémy s profi montáží | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace, zabezpečení objektů a další systémy s profesionální montáží. Uherský Brod, Zlín, Uherské Hradiště a okolí. Cenová nabídka ZDARMA."
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky",
+    "url": "/clanky-a-novinky",
+    "file": "vypisy/clanky-a-novinky.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/strana/2",
+    "url": "/clanky-a-novinky?visualPaginator-page=2",
+    "file": "vypisy/clanky-a-novinky--strana--2.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/strana/3",
+    "url": "/clanky-a-novinky?visualPaginator-page=3",
+    "file": "vypisy/clanky-a-novinky--strana--3.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/strana/4",
+    "url": "/clanky-a-novinky?visualPaginator-page=4",
+    "file": "vypisy/clanky-a-novinky--strana--4.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely",
+    "url": "/klimatizace-modely",
+    "file": "vypisy/klimatizace-modely.html",
+    "title": "Zobrazit více text - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/strana/2",
+    "url": "/klimatizace-modely?paginatorKlimatizace-page=2",
+    "file": "vypisy/klimatizace-modely--strana--2.html",
+    "title": "Zobrazit více text - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/strana/3",
+    "url": "/klimatizace-modely?paginatorKlimatizace-page=3",
+    "file": "vypisy/klimatizace-modely--strana--3.html",
+    "title": "Zobrazit více text - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/strana/4",
+    "url": "/klimatizace-modely?paginatorKlimatizace-page=4",
+    "file": "vypisy/klimatizace-modely--strana--4.html",
+    "title": "Zobrazit více text - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/strana/5",
+    "url": "/klimatizace-modely?paginatorKlimatizace-page=5",
+    "file": "vypisy/klimatizace-modely--strana--5.html",
+    "title": "Zobrazit více text - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze",
+    "url": "/recenze",
+    "file": "vypisy/recenze.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/2",
+    "url": "/recenze?visualPaginator-page=2",
+    "file": "vypisy/recenze--strana--2.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/3",
+    "url": "/recenze?visualPaginator-page=3",
+    "file": "vypisy/recenze--strana--3.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/4",
+    "url": "/recenze?visualPaginator-page=4",
+    "file": "vypisy/recenze--strana--4.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/5",
+    "url": "/recenze?visualPaginator-page=5",
+    "file": "vypisy/recenze--strana--5.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/6",
+    "url": "/recenze?visualPaginator-page=6",
+    "file": "vypisy/recenze--strana--6.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/7",
+    "url": "/recenze?visualPaginator-page=7",
+    "file": "vypisy/recenze--strana--7.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/8",
+    "url": "/recenze?visualPaginator-page=8",
+    "file": "vypisy/recenze--strana--8.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/9",
+    "url": "/recenze?visualPaginator-page=9",
+    "file": "vypisy/recenze--strana--9.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/10",
+    "url": "/recenze?visualPaginator-page=10",
+    "file": "vypisy/recenze--strana--10.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/11",
+    "url": "/recenze?visualPaginator-page=11",
+    "file": "vypisy/recenze--strana--11.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/12",
+    "url": "/recenze?visualPaginator-page=12",
+    "file": "vypisy/recenze--strana--12.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/13",
+    "url": "/recenze?visualPaginator-page=13",
+    "file": "vypisy/recenze--strana--13.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/14",
+    "url": "/recenze?visualPaginator-page=14",
+    "file": "vypisy/recenze--strana--14.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/15",
+    "url": "/recenze?visualPaginator-page=15",
+    "file": "vypisy/recenze--strana--15.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/16",
+    "url": "/recenze?visualPaginator-page=16",
+    "file": "vypisy/recenze--strana--16.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/17",
+    "url": "/recenze?visualPaginator-page=17",
+    "file": "vypisy/recenze--strana--17.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/18",
+    "url": "/recenze?visualPaginator-page=18",
+    "file": "vypisy/recenze--strana--18.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/19",
+    "url": "/recenze?visualPaginator-page=19",
+    "file": "vypisy/recenze--strana--19.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/20",
+    "url": "/recenze?visualPaginator-page=20",
+    "file": "vypisy/recenze--strana--20.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/21",
+    "url": "/recenze?visualPaginator-page=21",
+    "file": "vypisy/recenze--strana--21.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/22",
+    "url": "/recenze?visualPaginator-page=22",
+    "file": "vypisy/recenze--strana--22.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/23",
+    "url": "/recenze?visualPaginator-page=23",
+    "file": "vypisy/recenze--strana--23.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/24",
+    "url": "/recenze?visualPaginator-page=24",
+    "file": "vypisy/recenze--strana--24.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/25",
+    "url": "/recenze?visualPaginator-page=25",
+    "file": "vypisy/recenze--strana--25.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/26",
+    "url": "/recenze?visualPaginator-page=26",
+    "file": "vypisy/recenze--strana--26.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/27",
+    "url": "/recenze?visualPaginator-page=27",
+    "file": "vypisy/recenze--strana--27.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/28",
+    "url": "/recenze?visualPaginator-page=28",
+    "file": "vypisy/recenze--strana--28.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/29",
+    "url": "/recenze?visualPaginator-page=29",
+    "file": "vypisy/recenze--strana--29.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/30",
+    "url": "/recenze?visualPaginator-page=30",
+    "file": "vypisy/recenze--strana--30.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/31",
+    "url": "/recenze?visualPaginator-page=31",
+    "file": "vypisy/recenze--strana--31.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/32",
+    "url": "/recenze?visualPaginator-page=32",
+    "file": "vypisy/recenze--strana--32.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/33",
+    "url": "/recenze?visualPaginator-page=33",
+    "file": "vypisy/recenze--strana--33.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/34",
+    "url": "/recenze?visualPaginator-page=34",
+    "file": "vypisy/recenze--strana--34.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/35",
+    "url": "/recenze?visualPaginator-page=35",
+    "file": "vypisy/recenze--strana--35.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/36",
+    "url": "/recenze?visualPaginator-page=36",
+    "file": "vypisy/recenze--strana--36.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/37",
+    "url": "/recenze?visualPaginator-page=37",
+    "file": "vypisy/recenze--strana--37.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/38",
+    "url": "/recenze?visualPaginator-page=38",
+    "file": "vypisy/recenze--strana--38.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/recenze/strana/39",
+    "url": "/recenze?visualPaginator-page=39",
+    "file": "vypisy/recenze--strana--39.html",
+    "title": "Recenze",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Máme za sebou přes 12 000 realizací ve Zlínském kraji. Podívejte se na recenze, co o nás říkají naši spokojení zákazníci."
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci",
+    "url": "/ukazky-realizaci",
+    "file": "vypisy/ukazky-realizaci.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/strana/2",
+    "url": "/ukazky-realizaci?visualPaginator-page=2",
+    "file": "vypisy/ukazky-realizaci--strana--2.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/strana/3",
+    "url": "/ukazky-realizaci?visualPaginator-page=3",
+    "file": "vypisy/ukazky-realizaci--strana--3.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/strana/4",
+    "url": "/ukazky-realizaci?visualPaginator-page=4",
+    "file": "vypisy/ukazky-realizaci--strana--4.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/strana/5",
+    "url": "/ukazky-realizaci?visualPaginator-page=5",
+    "file": "vypisy/ukazky-realizaci--strana--5.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/strana/6",
+    "url": "/ukazky-realizaci?visualPaginator-page=6",
+    "file": "vypisy/ukazky-realizaci--strana--6.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/strana/7",
+    "url": "/ukazky-realizaci?visualPaginator-page=7",
+    "file": "vypisy/ukazky-realizaci--strana--7.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/caste-dotazy",
+    "url": "/caste-dotazy",
+    "file": "stranky/caste-dotazy.html",
+    "title": "Články",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/kamerove-systemy",
+    "url": "/clanky-a-novinky/kamerove-systemy",
+    "file": "vypisy/clanky-a-novinky--kamerove-systemy.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace",
+    "url": "/clanky-a-novinky/klimatizace",
+    "file": "vypisy/clanky-a-novinky--klimatizace.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/rekuperace",
+    "url": "/clanky-a-novinky/rekuperace",
+    "file": "vypisy/clanky-a-novinky--rekuperace.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/zabezpecovaci-systemy",
+    "url": "/clanky-a-novinky/zabezpecovaci-systemy",
+    "file": "vypisy/clanky-a-novinky--zabezpecovaci-systemy.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/cookies",
+    "url": "/cookies",
+    "file": "stranky/cookies.html",
+    "title": "Cookies - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/dalsi-nase-sluzby",
+    "url": "/dalsi-nase-sluzby",
+    "file": "stranky/dalsi-nase-sluzby.html",
+    "title": "Další naše služby | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Profesionální servis klimatizací Zlín, Uherský Brod, Uherské Hradiště a okolí. Instalace přístupových systémů, videotelefony a další naše služby."
+    },
+    "footer": true
+  },
+  {
+    "path": "/kamerove-systemy",
+    "url": "/kamerove-systemy",
+    "file": "stranky/kamerove-systemy.html",
+    "title": "Kamerové systémy | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Kamerové systémy Zlín, Uherské Hradiště, Uherský Brod a okolí. Mějte vše pod kontrolou 24 hodin denně, 7 dní v týdnu."
+    },
+    "footer": true
+  },
+  {
+    "path": "/kariera",
+    "url": "/kariera",
+    "file": "stranky/kariera.html",
+    "title": "Kariéra | Tomáš Koníček, s.r.o. - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace",
+    "url": "/klimatizace",
+    "file": "stranky/klimatizace.html",
+    "title": "Klimatizace | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace Zlín, Uherské Hradiště, Uherský Brod a okolí. V létě chladí, v zimě topí. Udržuje optimální vlhkost a filtruje vzduchu, který dýcháte."
+    },
+    "footer": true
+  },
+  {
+    "path": "/kontakt",
+    "url": "/kontakt",
+    "file": "stranky/kontakt.html",
+    "title": "Kontakt | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Jsme tu, abychom vám pomohli s výběrem a zodpověděli všechny vaše dotazy. Kontaktujte nás pro více informací nebo si rovnou domluvte schůzku u nás ve firmě."
+    },
+    "footer": true
+  },
+  {
+    "path": "/o-firme",
+    "url": "/o-firme",
+    "file": "stranky/o-firme.html",
+    "title": "O nás | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Specializujeme se na klimatizace a další systémy, které zvýší komfort vašeho domova či firmy ve Zlínském kraji a okolí. Zakládáme si na kvalitě, spolehlivosti a férovém jednání."
+    },
+    "footer": true
+  },
+  {
+    "path": "/ochrana-osobnich-udaju",
+    "url": "/ochrana-osobnich-udaju",
+    "file": "stranky/ochrana-osobnich-udaju.html",
+    "title": "Ochrana osobních údajů - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "ochrana osobních údajů",
+      "description": "Vaše údaje pečlivě chráníme a zacházíme zodpovědně."
+    },
+    "footer": true
+  },
+  {
+    "path": "/porovnavac",
+    "url": "/porovnavac",
+    "file": "stranky/porovnavac.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/pruvodce",
+    "url": "/pruvodce",
+    "file": "stranky/pruvodce.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "og:title": "Porovnávač",
+      "og:description": "Porovnávač pro klimatizace a jejich vhodné použití.",
+      "og:url": " https://www.tomaskonicek.cz/pruvodce",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": false
+  },
+  {
+    "path": "/pruvodce-start",
+    "url": "/pruvodce-start",
+    "file": "stranky/pruvodce-start.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": false
+  },
+  {
+    "path": "/rekuperace",
+    "url": "/rekuperace",
+    "file": "stranky/rekuperace.html",
+    "title": "Rekuperace - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Rekuperace Zlín, Uherské Hradiště, Uherský Brod a okolí. Zdravé a úsporné větrání. A co teprve to ticho."
+    },
+    "footer": true
+  },
+  {
+    "path": "/servis-klimatizace",
+    "url": "/servis-klimatizace",
+    "file": "stranky/servis-klimatizace.html",
+    "title": "Servis klimatizace | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Základním předpokladem dobře fungující klimatizace je starost o tuto jednotku. Proto je nezbytným předpokladem pravidelný servis klimatizace."
+    },
+    "footer": true
+  },
+  {
+    "path": "/showroom",
+    "url": "/showroom",
+    "file": "stranky/showroom.html",
+    "title": "Showroom | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Osobní zážitek je nenahraditelný. Prohlédněte si design, porovnejte hlučnost a intenzitu foukání a vyzkoušejte si ovládání přímo v našem showroomu v Uherském Brodě."
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace",
+    "url": "/ukazky-realizaci/klimatizace",
+    "file": "vypisy/ukazky-realizaci--klimatizace.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace",
+    "url": "/ukazky-realizaci/rekuperace",
+    "file": "vypisy/ukazky-realizaci--rekuperace.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/zabezpecovaci-systemy",
+    "url": "/zabezpecovaci-systemy",
+    "file": "stranky/zabezpecovaci-systemy.html",
+    "title": "Zabezpečovací systémy | Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Zabezpečovací systémy Zlín, Uherské Hradiště, Uherský Brod a okolí. Chytré řešení pro zabezpečení a ochranu."
+    },
+    "footer": true
+  },
+  {
+    "path": "/znacky",
+    "url": "/znacky",
+    "file": "stranky/znacky.html",
+    "title": "Značky klimatizací |Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Nabízíme osvědčené značky klimatizací se záručním i pozáručním servisem. Hisense, Samsung, LG a další."
+    },
+    "footer": true
+  },
+  {
+    "path": "/znacky/klimatizace-daikin",
+    "url": "/znacky/klimatizace-daikin",
+    "file": "znacky/klimatizace-daikin.html",
+    "title": "Daikin",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Prémiová volba s výjimečným výkonem a dlouhou životností pro každou domácnost i firmu."
+    },
+    "footer": true
+  },
+  {
+    "path": "/znacky/klimatizace-hisense",
+    "url": "/znacky/klimatizace-hisense",
+    "file": "znacky/klimatizace-hisense.html",
+    "title": "Hisense",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Bestseller mezi klimatizacemi, který spojuje dostupnou cenu, nízkou hlučnost a moderní technologie."
+    },
+    "footer": true
+  },
+  {
+    "path": "/znacky/klimatizace-lg",
+    "url": "/znacky/klimatizace-lg",
+    "file": "znacky/klimatizace-lg.html",
+    "title": "LG",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Inovativní klimatizace s elegantním vzhledem a vysokou energetickou účinností."
+    },
+    "footer": true
+  },
+  {
+    "path": "/znacky/klimatizace-samsung",
+    "url": "/znacky/klimatizace-samsung",
+    "file": "znacky/klimatizace-samsung.html",
+    "title": "Samsung",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Špičkové technologie a patentovaný Wind-Free design pro maximální komfort a tichý provoz."
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/kamerové systémy/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu",
+    "url": "/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu",
+    "file": "clanky/mejte-vse-pod-kontrolou-24-hodin-denne-7-dni-v-tydnu.html",
+    "title": "Mějte vše pod kontrolou. 24 hodin denně, 7 dní v týdnu",
+    "meta": {
+      "keywords": "Navrhneme vám optimální technické řešení s takovým kamerovým systémem, kterému opravdu nic neunikne.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/kamerové systémy/plne-barevna-kamera-v-nocnim-rezimu",
+    "url": "/clanky-a-novinky/kamerov%C3%A9%20syst%C3%A9my/plne-barevna-kamera-v-nocnim-rezimu",
+    "file": "clanky/plne-barevna-kamera-v-nocnim-rezimu.html",
+    "title": "Plně barevná kamera v nočním režimu.",
+    "meta": {
+      "keywords": "Full HD kompaktní IP kamera s funkcí Full-color Starlight. Díky této funkci jsou kamery schopny velmi spolehlivě rozpoznat barvy i v podmínkách, při kterých běžné kamery přechází do nočního, monochromatického, režimu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/7-pravidel-jak-spravne-pouzivat-klimatizaci",
+    "url": "/clanky-a-novinky/klimatizace/7-pravidel-jak-spravne-pouzivat-klimatizaci",
+    "file": "clanky/7-pravidel-jak-spravne-pouzivat-klimatizaci.html",
+    "title": "7 pravidel, jak správně používat klimatizaci",
+    "meta": {
+      "keywords": "Pravidla, které vám zaručí, že nebudete například nemocní nebo nebudete hnát spotřebu energie zbytečně do vyšších čísel.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati",
+    "url": "/clanky-a-novinky/klimatizace/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati",
+    "file": "clanky/8-let-zaruky-na-klimatizaci-na-ktere-hisense-plati.html",
+    "title": "8 let záruky na klimatizaci. Na které Hisense platí?",
+    "meta": {
+      "keywords": "Na klimatizace Hisense Max, Unipure a Air Master je teď záruka 8 let. Ukážeme, co za ni výrobce chce a proč Hisense doporučujeme nejčastěji.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/aplikace-pro-ovladani-klimatizaci-telefonem",
+    "url": "/clanky-a-novinky/klimatizace/aplikace-pro-ovladani-klimatizaci-telefonem",
+    "file": "clanky/aplikace-pro-ovladani-klimatizaci-telefonem.html",
+    "title": "Aplikace pro ovládání klimatizací telefonem",
+    "meta": {
+      "keywords": "Díky těmto mobilním aplikacím můžete snadno a efektivně ovládat svou klimatizaci odkudkoli.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/chlazeni-a-vytapeni-rodinneho-domu-s-nasim-oblibenym-kouskem-od-samsungu",
+    "url": "/clanky-a-novinky/klimatizace/chlazeni-a-vytapeni-rodinneho-domu-s-nasim-oblibenym-kouskem-od-samsungu",
+    "file": "clanky/chlazeni-a-vytapeni-rodinneho-domu-s-nasim-oblibenym-kouskem-od-samsungu.html",
+    "title": "Chlazení a vytápění rodinného domu s naším oblíbeným kouskem od Samsungu",
+    "meta": {
+      "keywords": "Velmi oblíbená klimatizace Samsung Wind-free chladí a vytápí rodinný dům",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/cisteni-klimatizace-zaklad-zvladnete-klidne-sami",
+    "url": "/clanky-a-novinky/klimatizace/cisteni-klimatizace-zaklad-zvladnete-klidne-sami",
+    "file": "clanky/cisteni-klimatizace-zaklad-zvladnete-klidne-sami.html",
+    "title": "Čištění klimatizace – základ zvládnete klidně sami",
+    "meta": {
+      "keywords": "Pravidelné čištění klimatizace je absolutní základ k tomu, abyste doma dlouhodobě, efektivně a bezpečně chladili nebo topili. Co vše čištění zahrnuje a co z toho zvládnete sami? Článek prozradí. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/covid-omezeni-se-nas-netykaji-jsme-tu-stale-pro-vas",
+    "url": "/clanky-a-novinky/klimatizace/covid-omezeni-se-nas-netykaji-jsme-tu-stale-pro-vas",
+    "file": "clanky/covid-omezeni-se-nas-netykaji-jsme-tu-stale-pro-vas.html",
+    "title": "COVID omezení se nás netýkají - jsme tu stále pro vás",
+    "meta": {
+      "keywords": "Naše firma přistoupila na některá opatření. Montáže klimatizací, kamerových a zabezpečovacích systému stále probíhají. Jsme tu stále pro vás.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/hisense-bestseller-mezi-klimatizacemi",
+    "url": "/clanky-a-novinky/klimatizace/hisense-bestseller-mezi-klimatizacemi",
+    "file": "clanky/hisense-bestseller-mezi-klimatizacemi.html",
+    "title": "Hisense – bestseller mezi klimatizacemi",
+    "meta": {
+      "keywords": "Bestseller mezi klimatizacemi, který spojuje dostupnou cenu, nízkou hlučnost a moderní technologie.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/hisense-nova-znacka-klimatizaci-v-nasi-nabidce",
+    "url": "/clanky-a-novinky/klimatizace/hisense-nova-znacka-klimatizaci-v-nasi-nabidce",
+    "file": "clanky/hisense-nova-znacka-klimatizaci-v-nasi-nabidce.html",
+    "title": "HISENSE – nová značka klimatizací v naší nabídce",
+    "meta": {
+      "keywords": "Spolehlivé klimatizace Hisense pro chlazení i topení, a to jak do bytů, tak i pro obchodní prostory, administrativu nebo např. hotely.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/hlucnost-klimatizace-obavy-hodte-za-hlavu",
+    "url": "/clanky-a-novinky/klimatizace/hlucnost-klimatizace-obavy-hodte-za-hlavu",
+    "file": "clanky/hlucnost-klimatizace-obavy-hodte-za-hlavu.html",
+    "title": "Hlučnost klimatizace – obavy hoďte za hlavu",
+    "meta": {
+      "keywords": "Pokud jste někdy v hotelovém pokoji zažili starou klimatizaci, která vám „zpříjemňovala” celou noc svým rachotem, vůbec se nedivíme tomu, že máte vůči klimatizacím předsudky.\n",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/jak-funguje-klimatizace",
+    "url": "/clanky-a-novinky/klimatizace/jak-funguje-klimatizace",
+    "file": "clanky/jak-funguje-klimatizace.html",
+    "title": "Jak funguje klimatizace",
+    "meta": {
+      "keywords": "Zajímá vás, jak funguje klimatizace? Jaký je princip chlazení a jaký je princip topení klimatizací? Tak v tomto článku dostanete odpověď na vše.  ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/jak-na-klimatizaci-v-panelaku-vse-co-potrebujete-vedet",
+    "url": "/clanky-a-novinky/klimatizace/jak-na-klimatizaci-v-panelaku-vse-co-potrebujete-vedet",
+    "file": "clanky/jak-na-klimatizaci-v-panelaku-vse-co-potrebujete-vedet.html",
+    "title": "Jak na klimatizaci v paneláku. Vše, co potřebujete vědět",
+    "meta": {
+      "keywords": "Příjemný chládek si můžete užívat nejen v domě, kanceláři, obchodě, … ale i v panelovém bytě. Jak na klimatizaci v paneláku? Článek prozradí.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/jak-probiha-montaz-klimatizace-s-profiky",
+    "url": "/clanky-a-novinky/klimatizace/jak-probiha-montaz-klimatizace-s-profiky",
+    "file": "clanky/jak-probiha-montaz-klimatizace-s-profiky.html",
+    "title": "Jak probíhá montáž klimatizace s profíky",
+    "meta": {
+      "keywords": "Abyste mohli hodit veškeré obavy za hlavu, sepsali jsme pro vás praktického průvodce, jak probíhá montáž klimatizace s profíky. A to krok po kroku. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/jak-vybrat-klimatizaci",
+    "url": "/clanky-a-novinky/klimatizace/jak-vybrat-klimatizaci",
+    "file": "clanky/jak-vybrat-klimatizaci.html",
+    "title": "Jak vybrat klimatizaci",
+    "meta": {
+      "keywords": "K čemu všemu klimatizace slouží a jak vybrat tu nejlepší z nich?  Tak na tom vám jednoduše odpoví tento článek.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/jak-vycistit-klimatizaci",
+    "url": "/clanky-a-novinky/klimatizace/jak-vycistit-klimatizaci",
+    "file": "clanky/jak-vycistit-klimatizaci.html",
+    "title": "Jak vyčistit klimatizaci? Nepodceňujte to – jde o zdraví i peníze",
+    "meta": {
+      "keywords": "Zajímá vás, jak vyčistit klimatizaci? Rychle a efektivně? Pak vám postačí jen cca 3 minuty času na přečtení tohoto článku – zjistíte vše, co k tomu potřebujete. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/jsme-jednickou-v-klimatizacich-hisense-v-cr",
+    "url": "/clanky-a-novinky/klimatizace/jsme-jednickou-v-klimatizacich-hisense-v-cr",
+    "file": "clanky/jsme-jednickou-v-klimatizacich-hisense-v-cr.html",
+    "title": "Jsme jedničkou v klimatizacích Hisense v ČR",
+    "meta": {
+      "keywords": "Naše firma získala ocenění za největší instalovaný výkon klimatizací Hisense za rok 2023 v celé ČR.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/klimatizace-fakta-myty",
+    "url": "/clanky-a-novinky/klimatizace/klimatizace-fakta-myty",
+    "file": "clanky/klimatizace-fakta-myty.html",
+    "title": "Co vám neřekli o klimatizaci – 5 mýtů, které už dávno neplatí",
+    "meta": {
+      "keywords": "Myslíte si, že klimatizace je jen na chlazení, žere moc elektřiny a škodí zdraví? Omyl. Odhalíme 5 nejčastějších mýtů o klimatizacích, kterým stále věříte – a přitom už dávno neplatí.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/klimatizace-lg-v-panelovem-dome",
+    "url": "/clanky-a-novinky/klimatizace/klimatizace-lg-v-panelovem-dome",
+    "file": "clanky/klimatizace-lg-v-panelovem-dome.html",
+    "title": "Klimatizace LG v panelovém domě",
+    "meta": {
+      "keywords": "Klimatizace do bytu dávno není žádný přepych, ale pomalu nutnost",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/klimatizace-s-cistenim-vzduchu",
+    "url": "/clanky-a-novinky/klimatizace/klimatizace-s-cistenim-vzduchu",
+    "file": "clanky/klimatizace-s-cistenim-vzduchu.html",
+    "title": "Nástěnná klimatizace s čištěním vzduchu. Luxus? Ne! Standard zdravého domova",
+    "meta": {
+      "keywords": "Trápí vás doma těžký vzduch, únava, podrážděné oči nebo časté bolesti hlavy? Možná dýcháte něco, co byste neměli. Objevte, jak klimatizace dokáže zlepšit vaše zdraví i každodenní pohodu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/klimatizace-v-panelovem-dome-neni-problem",
+    "url": "/clanky-a-novinky/klimatizace/klimatizace-v-panelovem-dome-neni-problem",
+    "file": "clanky/klimatizace-v-panelovem-dome-neni-problem.html",
+    "title": "Klimatizace v panelovém domě? Není problém!",
+    "meta": {
+      "keywords": "Stejně jako v rodinných domech, kancelářích,... i v bytech si díky klimatizaci můžete užívat léto v chládku.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/kolik-stoji-klimatizace",
+    "url": "/clanky-a-novinky/klimatizace/kolik-stoji-klimatizace",
+    "file": "clanky/kolik-stoji-klimatizace.html",
+    "title": "Kolik stojí klimatizace? Přehled cen pro byty i domy",
+    "meta": {
+      "keywords": "Horké noci, přehřátý byt, žádný spánek… nebo naopak drahé a pomalé vytápění? Řešení existuje. Podívejte se, kolik stojí klimatizace do bytu i domu a proč její cena dává smysl.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/lg-v-super-cene-ktere-vyhreje-podkrovi-behem-okamziku",
+    "url": "/clanky-a-novinky/klimatizace/lg-v-super-cene-ktere-vyhreje-podkrovi-behem-okamziku",
+    "file": "clanky/lg-v-super-cene-ktere-vyhreje-podkrovi-behem-okamziku.html",
+    "title": "LG v super ceně, které vyhřeje podkroví během okamžiku",
+    "meta": {
+      "keywords": "3,5kW kousek v super ceně od LG. V podkrovním pokoji si klienti okamžitě přitopí a v létě zase budou mít příjemný chládek.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/montaz-klimatizace-svepomoci",
+    "url": "/clanky-a-novinky/klimatizace/montaz-klimatizace-svepomoci",
+    "file": "clanky/montaz-klimatizace-svepomoci.html",
+    "title": "Montáž klimatizace svépomocí. Zisk, nebo risk?",
+    "meta": {
+      "keywords": "Montáž klimatizace si můžete do určité fáze provést sami. Něco už ale MUSÍTE nechat na odbornících. Co konkrétně a na co si dát pozor – článek prozradí. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/multisplitove-zapojeni-od-lg",
+    "url": "/clanky-a-novinky/klimatizace/multisplitove-zapojeni-od-lg",
+    "file": "clanky/multisplitove-zapojeni-od-lg.html",
+    "title": "Multisplitové zapojení od LG",
+    "meta": {
+      "keywords": "Lidé v podkrovních kancelářích se v letních vedrech už rozhodně potit nebudou",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/multisplitove-zapojeni-v-podkrovi",
+    "url": "/clanky-a-novinky/klimatizace/multisplitove-zapojeni-v-podkrovi",
+    "file": "clanky/multisplitove-zapojeni-v-podkrovi.html",
+    "title": "Multisplitové zapojení v podkroví",
+    "meta": {
+      "keywords": "Klimatizace Sinclair v multisplitovém zapojení zajistí ideální chládek v podkroví. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/nastenne-klimatizace-do-bytu",
+    "url": "/clanky-a-novinky/klimatizace/nastenne-klimatizace-do-bytu",
+    "file": "clanky/nastenne-klimatizace-do-bytu.html",
+    "title": "Léto bez pocení? Nástěnné klimatizace do bytu jsou ideální řešení",
+    "meta": {
+      "keywords": "Vzduch se ani nehne, horko sálá ze zdí a doma je snad ještě větší vedro než venku. Otevřené okno nepomáhá, ventilátor jen honí teplý vzduch dokola… Co s tím? Vsaďte na nástěnné klimatizace do bytu. Článek vysvětlí, proč. \n",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/nejlepsi-firma-na-klimatizace-a-dalsi-systemy",
+    "url": "/clanky-a-novinky/klimatizace/nejlepsi-firma-na-klimatizace-a-dalsi-systemy",
+    "file": "clanky/nejlepsi-firma-na-klimatizace-a-dalsi-systemy.html",
+    "title": "Nejlepší firma na klimatizace a další systémy",
+    "meta": {
+      "keywords": "Na portálu Firmy.cz jsme dosáhli absolutního vrcholu – jsme nejlépe hodnocená firma v celé ČR. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/opatreni-v-souvislosti-s-koronavirem",
+    "url": "/clanky-a-novinky/klimatizace/opatreni-v-souvislosti-s-koronavirem",
+    "file": "clanky/opatreni-v-souvislosti-s-koronavirem.html",
+    "title": "Opatření v souvislosti s Koronavirem",
+    "meta": {
+      "keywords": "I naše firma přistoupila na některá opatření související s koronavirem, které se dotýkají našich zákazníků.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/peklo-ve-zlinskem-kraji",
+    "url": "/clanky-a-novinky/klimatizace/peklo-ve-zlinskem-kraji",
+    "file": "clanky/peklo-ve-zlinskem-kraji.html",
+    "title": "Peklo ve Zlínském kraji? Léto 2025 bude možná ještě horší",
+    "meta": {
+      "keywords": "Minulé léto bylo k nevydržení. Horko v práci a stejně tak i doma – to prostě znovu zažít nechcete. Nejlepší řešení? Nástěnná klimatizace. Důvod? Článek odpoví.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/pomahat-se-musi",
+    "url": "/clanky-a-novinky/klimatizace/pomahat-se-musi",
+    "file": "clanky/pomahat-se-musi.html",
+    "title": "Pomáhat se musí",
+    "meta": {
+      "keywords": "Sponzorský dar pro charitu v Uherském Brodě",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/prace-servisni-technik-klimatizace",
+    "url": "/clanky-a-novinky/klimatizace/prace-servisni-technik-klimatizace",
+    "file": "clanky/prace-servisni-technik-klimatizace.html",
+    "title": "Nabídka práce: Servisní technik klimatizačních zařízení",
+    "meta": {
+      "keywords": "Jsme rodinná firma zabývající se montážemi, opravami a servisem klimatizačních zařízení, rekuperací a bezpečnostních systémů. Spolehliví zaměstnanci, kteří umějí a chtějí pracovat, jsou základem dobré firmy. V současné době hledáme nového kolegu na pozici: Servisní technik klimatizačních zařízení",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/pravidelny-servis-vyssi-zivotnost-klimatizace",
+    "url": "/clanky-a-novinky/klimatizace/pravidelny-servis-vyssi-zivotnost-klimatizace",
+    "file": "clanky/pravidelny-servis-vyssi-zivotnost-klimatizace.html",
+    "title": "Pravidelný servis = vyšší životnost klimatizace",
+    "meta": {
+      "keywords": "Základním předpokladem dobře fungující klimatizace je starost o tuto jednotku = proto je nezbytným předpokladem její pravidelná údržba. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/prebytky-z-fotovoltaiky-muzete-efektivne-vyuzit-ke-chlazeni",
+    "url": "/clanky-a-novinky/klimatizace/prebytky-z-fotovoltaiky-muzete-efektivne-vyuzit-ke-chlazeni",
+    "file": "clanky/prebytky-z-fotovoltaiky-muzete-efektivne-vyuzit-ke-chlazeni.html",
+    "title": "Přebytky z fotovoltaiky můžete efektivně využít ke chlazení",
+    "meta": {
+      "keywords": "Fotovoltaika a klimatizace se v létě stává ideální kombinací, jak si zdarma užívat příjemného chládku. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/realna-ukazka-spotreby-pri-vytapeni-klimatizaci",
+    "url": "/clanky-a-novinky/klimatizace/realna-ukazka-spotreby-pri-vytapeni-klimatizaci",
+    "file": "clanky/realna-ukazka-spotreby-pri-vytapeni-klimatizaci.html",
+    "title": "REÁLNÁ UKÁZKA SPOTŘEBY při vytápění klimatizací",
+    "meta": {
+      "keywords": "Reálná cena spotřeby při vytápění rodinného domu klimatizací během topné sezony.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50",
+    "url": "/clanky-a-novinky/klimatizace/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50",
+    "file": "clanky/realna-zkusenost-z-domu-v-babicich-po-2-letech-klimatizace-s-fotovoltaikou-uspora-temer-50.html",
+    "title": "Reálná zkušenost z domu v Babicích po 2 letech. Klimatizace s fotovoltaikou = úspora téměř 50 %",
+    "meta": {
+      "keywords": "Co se stane, když do rodinného domu, kde se topí plynem, přidáte 3 klimatizace a máte fotovoltaiku? Účet za energie spadne na polovinu. A není to žádná teorie. Pan Milan Kepák z Babic si to po dvou letech sám spočítal a poslal nám konkrétní čísla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/s-klimatizaci-vytopite-svou-chalupu-raz-dva-i-z-domova",
+    "url": "/clanky-a-novinky/klimatizace/s-klimatizaci-vytopite-svou-chalupu-raz-dva-i-z-domova",
+    "file": "clanky/s-klimatizaci-vytopite-svou-chalupu-raz-dva-i-z-domova.html",
+    "title": "S klimatizací vytopíte svou chalupu RAZ DVA. I z domova",
+    "meta": {
+      "keywords": "Co si tak prodloužit chatařskou či chalupářskou sezonu do pozdního podzimu nebo dokonce přes celou zimu?",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/samsung-windfree-chladi-bez-pruvanu",
+    "url": "/clanky-a-novinky/klimatizace/samsung-windfree-chladi-bez-pruvanu",
+    "file": "clanky/samsung-windfree-chladi-bez-pruvanu.html",
+    "title": "Samsung WindFree™ chladí bez průvanu",
+    "meta": {
+      "keywords": "Klimatizace Samsung WindFree™ zaujmou nejen elegantním designem, ale i bezprůvanovou technologií a dalšími jedinečnými funkcemi. Přinášíme vám aktuální přehled těch nejzajímavějších.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/servis-klimatizace-je-alfou-a-omegou-spravneho-chlazeni-topeni",
+    "url": "/clanky-a-novinky/klimatizace/servis-klimatizace-je-alfou-a-omegou-spravneho-chlazeni-topeni",
+    "file": "clanky/servis-klimatizace-je-alfou-a-omegou-spravneho-chlazeni-topeni.html",
+    "title": "Servis klimatizace je alfou a omegou správného chlazení/topení",
+    "meta": {
+      "keywords": "Pravidelný servis klimatizace je naprostou nutností, abyste dlouhodobě, efektivně a bezpečně chladili nebo topili. Do detailu vám vše prozradí tento článek. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/spotreba-klimatizace-za-den",
+    "url": "/clanky-a-novinky/klimatizace/spotreba-klimatizace-za-den",
+    "file": "clanky/spotreba-klimatizace-za-den.html",
+    "title": "Spotřeba klimatizace v létě: Zruinuje vás to… nebo ne?",
+    "meta": {
+      "keywords": "Nejste sami. Strašák jménem spotřeba klimatizace visí ve vzduchu každé léto. Ale co když vám řekneme, že to není žádná bestie na elektřinu? A že chladit se dá efektivně a levně? Tak jdeme na to.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla",
+    "url": "/clanky-a-novinky/klimatizace/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla",
+    "file": "clanky/topeni-s-klimatizaci-levna-a-ucinna-alternativa-tepelneho-cerpadla.html",
+    "title": "Topení s klimatizací – levná a účinná alternativa tepelného čerpadla",
+    "meta": {
+      "keywords": "Klimatizace jsou primárně spojované s chlazením domů, bytů, kanceláří, obchodů,... Ale víte, že dokáží i velmi efektivně topit? Fungují totiž na principu tepelného čerpadla vzduch-vzduch.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace",
+    "url": "/clanky-a-novinky/klimatizace/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace",
+    "file": "clanky/vykon-klimatizace-neni-to-same-jako-prikon-spotreba-klimatizace.html",
+    "title": "Výkon klimatizace není to samé jako příkon (spotřeba) klimatizace",
+    "meta": {
+      "keywords": "Ať se vám to neplete a přesně víte, který parametr vám například odpoví na otázku ohledně spotřeby klimatizace. Tak vzhůru do čtení. \n",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/rekuperace/jak-vybrat-rekuperaci-vzduchu",
+    "url": "/clanky-a-novinky/rekuperace/jak-vybrat-rekuperaci-vzduchu",
+    "file": "clanky/jak-vybrat-rekuperaci-vzduchu.html",
+    "title": "Rekuperace vzduchu – o co jde a jak vybrat tu nejlepší z nich",
+    "meta": {
+      "keywords": "Ráno vstáváte s těžkou hlavou, okna jsou zamlžená a vzduch jak v sauně? Možná váš dům potřebuje dýchat. Mrkněte, jak může rekuperace zlepšit vzduch, pohodu i úspory – a to bez otevřených oken.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome",
+    "url": "/clanky-a-novinky/rekuperace/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome",
+    "file": "clanky/montaz-rekuperacni-jednotky-a-klimatizace-v-jednom-dome.html",
+    "title": "Montáž rekuperační jednotky a klimatizace v jednom domě",
+    "meta": {
+      "keywords": "Majitele tak budou dýchat skrze „zdravé plíce\" svého domova a užívat si tepelného komfortu v létě i v zimě.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/rekuperace/rekuperace-v-novostavbe",
+    "url": "/clanky-a-novinky/rekuperace/rekuperace-v-novostavbe",
+    "file": "clanky/rekuperace-v-novostavbe.html",
+    "title": "Rekuperace v novostavbě",
+    "meta": {
+      "keywords": "Rekuperace = zdravé a úsporné větrání. A co teprve to ticho!",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/zabezpečovací systémy/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni",
+    "url": "/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni",
+    "file": "clanky/9-duvodu-proc-si-k-alarmu-poridit-i-inteligentni-vytapeni.html",
+    "title": "9 DŮVODŮ, proč si k alarmu pořídit i inteligentní vytápění",
+    "meta": {
+      "keywords": "Spolupracujeme s firmou Jablotron, která je špičkou na trhu v bezpečnostních systémech. A nejen to",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/zabezpečovací systémy/pult-centralni-ochrany",
+    "url": "/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/pult-centralni-ochrany",
+    "file": "clanky/pult-centralni-ochrany.html",
+    "title": "PCO – neviditelný štít vašeho domova i firmy",
+    "meta": {
+      "keywords": "Pult centrální ochrany (PCO) je vaše neviditelná ochranka. Hlídá dům i firmu nonstop, reaguje na poplachy a vysílá zásahovou jednotku. Zjistěte, proč je PCO jistota, která má cenu zlata.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/zabezpečovací systémy/zabezpeceni-objektu",
+    "url": "/clanky-a-novinky/zabezpe%C4%8Dovac%C3%AD%20syst%C3%A9my/zabezpeceni-objektu",
+    "file": "clanky/zabezpeceni-objektu.html",
+    "title": "Elektronické zabezpečení objektů – nejčastější chyby",
+    "meta": {
+      "keywords": "Bezpečí nezačíná montáží alarmu. Začíná uvědoměním, že chyby – ať už při instalaci, údržbě nebo výběru systému – mohou stát víc než jen peníze. Tenhle článek vám otevře oči.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/daikin-perfera-ftxm25a-rxm25a",
+    "url": "/klimatizace-modely/daikin-perfera-ftxm25a-rxm25a",
+    "file": "modely/daikin-perfera-ftxm25a-rxm25a.html",
+    "title": "DAIKIN Perfera FTXM25A",
+    "meta": {
+      "og:title": "DAIKIN Perfera FTXM25A",
+      "og:description": "DAIKIN PERFERA FTXM25A RXM25A ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/daikin-perfera-ftxm25a-rxm25a",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "DAIKIN SENSIRA FTXF25A RXF25A",
+      "description": "DAIKIN PERFERA FTXM25A RXM25A "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/daikin-perfera-ftxm35a-rxm35a",
+    "url": "/klimatizace-modely/daikin-perfera-ftxm35a-rxm35a",
+    "file": "modely/daikin-perfera-ftxm35a-rxm35a.html",
+    "title": "DAIKIN Perfera FTXM35A",
+    "meta": {
+      "og:title": "DAIKIN Perfera FTXM35A",
+      "og:description": "DAIKIN PERFERA FTXM35A RXM35A ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/daikin-perfera-ftxm35a-rxm35a",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "DAIKIN SENSIRA FTXF25A RXF25A",
+      "description": "DAIKIN PERFERA FTXM35A RXM35A "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/daikin-sensira-ftxc25e+rxc25e",
+    "url": "/klimatizace-modely/daikin-sensira-ftxc25e%2Brxc25e",
+    "file": "modely/daikin-sensira-ftxc25e+rxc25e.html",
+    "title": "DAIKIN Sensira FTXC25E",
+    "meta": {
+      "og:title": "DAIKIN Sensira FTXC25E",
+      "og:description": "DAIKIN SENSIRA C FTXC25E RXC25E",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/daikin-sensira-ftxc25e+rxc25e",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "DAIKIN SENSIRA FTXF25A RXF25A",
+      "description": "DAIKIN SENSIRA C FTXC25E RXC25E"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/daikin-sensira-ftxc35e+rxc35e",
+    "url": "/klimatizace-modely/daikin-sensira-ftxc35e%2Brxc35e",
+    "file": "modely/daikin-sensira-ftxc35e+rxc35e.html",
+    "title": "DAIKIN Sensira FTXC35E",
+    "meta": {
+      "og:title": "DAIKIN Sensira FTXC35E",
+      "og:description": "DAIKIN SENSIRA C FTXC35E RXC35E",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/daikin-sensira-ftxc35e+rxc35e",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "DAIKIN SENSIRA FTXF25A RXF25A",
+      "description": "DAIKIN SENSIRA C FTXC35E RXC35E"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-air-master-qk25-black",
+    "url": "/klimatizace-modely/hisense-air-master-qk25-black",
+    "file": "modely/hisense-air-master-qk25-black.html",
+    "title": "Hisense Air Master 25 černá",
+    "meta": {
+      "og:title": "Hisense Air Master 25 černá",
+      "og:description": "Hisense Air Master QK25WM0AG / AS25WM0EW ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-air-master-qk25-black",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Air Master QK25WM0AG / AS25WM0EW "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-air-master-qk25-white",
+    "url": "/klimatizace-modely/hisense-air-master-qk25-white",
+    "file": "modely/hisense-air-master-qk25-white.html",
+    "title": "Hisense Air Master 25 bílá",
+    "meta": {
+      "og:title": "Hisense Air Master 25 bílá",
+      "og:description": "Hisense Air Master QK25WM0AG / AS25WM0EW ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-air-master-qk25-white",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Air Master QK25WM0AG / AS25WM0EW "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-air-master-qk35-black",
+    "url": "/klimatizace-modely/hisense-air-master-qk35-black",
+    "file": "modely/hisense-air-master-qk35-black.html",
+    "title": "Hisense Air Master 35 černá",
+    "meta": {
+      "og:title": "Hisense Air Master 35 černá",
+      "og:description": "Hisense Air Master QK35WM0AG / AS35WM0EW ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-air-master-qk35-black",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Air Master QK35WM0AG / AS35WM0EW "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-air-master-qk35-white",
+    "url": "/klimatizace-modely/hisense-air-master-qk35-white",
+    "file": "modely/hisense-air-master-qk35-white.html",
+    "title": "Hisense Air Master 35 bílá",
+    "meta": {
+      "og:title": "Hisense Air Master 35 bílá",
+      "og:description": "Hisense Air Master QK35WM0AG / AS35WM0EW ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-air-master-qk35-white",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Air Master QK35WM0AG / AS35WM0EW "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-air-master-qk50-black",
+    "url": "/klimatizace-modely/hisense-air-master-qk50-black",
+    "file": "modely/hisense-air-master-qk50-black.html",
+    "title": "Hisense Air Master 50 černá",
+    "meta": {
+      "og:title": "Hisense Air Master 50 černá",
+      "og:description": "Hisense Air Master QK50WM0AG / AS50WM0EW ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-air-master-qk50-black",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Air Master QK50WM0AG / AS50WM0EW "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-air-master-qk50-white",
+    "url": "/klimatizace-modely/hisense-air-master-qk50-white",
+    "file": "modely/hisense-air-master-qk50-white.html",
+    "title": "Hisense Air Master 50 bílá",
+    "meta": {
+      "og:title": "Hisense Air Master 50 bílá",
+      "og:description": "Hisense Air Master QK50WM0AG / AS50WM0EW ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-air-master-qk50-white",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Air Master QK50WM0AG / AS50WM0EW "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-easy-CF25",
+    "url": "/klimatizace-modely/hisense-easy-CF25",
+    "file": "modely/hisense-easy-CF25.html",
+    "title": "Hisense Easy 25",
+    "meta": {
+      "og:title": "Hisense Easy 25",
+      "og:description": "Hisense Easy CA25YR03G CA25YR03W AS25LR02W AS35LR03W ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-easy-CF25",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Easy CA25YR03G CA25YR03W AS25LR02W AS35LR03W "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-easy-CF35",
+    "url": "/klimatizace-modely/hisense-easy-CF35",
+    "file": "modely/hisense-easy-CF35.html",
+    "title": "Hisense Easy 35",
+    "meta": {
+      "og:title": "Hisense Easy 35",
+      "og:description": "Hisense Easy CA35YR03G CA35YR03W AS35LR02W AS35LR03W ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-easy-CF35",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Easy CA35YR03G CA35YR03W AS35LR02W AS35LR03W "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-konzolova-AKT26UR4RK8-AUW26U4RS8",
+    "url": "/klimatizace-modely/hisense-konzolova-AKT26UR4RK8-AUW26U4RS8",
+    "file": "modely/hisense-konzolova-AKT26UR4RK8-AUW26U4RS8.html",
+    "title": "Hisense konzolová AKT26",
+    "meta": {
+      "og:title": "Hisense konzolová AKT26",
+      "og:description": "Hisense konzolová AKT26UR4RK8 AUW26U4RS8 WiFi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-konzolova-AKT26UR4RK8-AUW26U4RS8",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Hisense konzolová AKT26UR4RK8 AUW26U4RS8 WiFi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-konzolova-AKT35UR4RK8-AUW35U4RS8",
+    "url": "/klimatizace-modely/hisense-konzolova-AKT35UR4RK8-AUW35U4RS8",
+    "file": "modely/hisense-konzolova-AKT35UR4RK8-AUW35U4RS8.html",
+    "title": "Hisense konzolová AKT35",
+    "meta": {
+      "og:title": "Hisense konzolová AKT35",
+      "og:description": "Hisense konzolová AKT36UR4RK8 AUW36U4RS8 WiFi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-konzolova-AKT35UR4RK8-AUW35U4RS8",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Hisense konzolová AKT36UR4RK8 AUW36U4RS8 WiFi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8",
+    "url": "/klimatizace-modely/hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8",
+    "file": "modely/hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8.html",
+    "title": "Hisense konzolová AKT52",
+    "meta": {
+      "og:title": "Hisense konzolová AKT52",
+      "og:description": "Hisense konzolová AKT52UR4RK8 AUW52U4RJ8 WiFi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-konzolova-AKT52UR4RK8-AUW52U4RJ8",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Hisense konzolová AKT52UR4RK8 AUW52U4RJ8 WiFi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-max-comfort-hc25",
+    "url": "/klimatizace-modely/hisense-max-comfort-hc25",
+    "file": "modely/hisense-max-comfort-hc25.html",
+    "title": "Hisense Max 25",
+    "meta": {
+      "og:title": "Hisense Max 25",
+      "og:description": "Hisense Max Comfort HC25XP00G AC25XP0EW wifi ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-max-comfort-hc25",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Max Comfort HC25XP00G AC25XP0EW wifi "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-max-comfort-hc35",
+    "url": "/klimatizace-modely/hisense-max-comfort-hc35",
+    "file": "modely/hisense-max-comfort-hc35.html",
+    "title": "Hisense Max 35",
+    "meta": {
+      "og:title": "Hisense Max 35",
+      "og:description": "Hisense Max Comfort HC35XP00G AC35XP0EW wifi ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-max-comfort-hc35",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Max Comfort HC35XP00G AC35XP0EW wifi "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-max-comfort-hc50",
+    "url": "/klimatizace-modely/hisense-max-comfort-hc50",
+    "file": "modely/hisense-max-comfort-hc50.html",
+    "title": "Hisense Max 50",
+    "meta": {
+      "og:title": "Hisense Max 50",
+      "og:description": "Hisense Max Comfort HC50XP00G AC50XP0EW wifi ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-max-comfort-hc50",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Max Comfort HC50XP00G AC50XP0EW wifi "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-multisplit-2AMW40-dj20",
+    "url": "/klimatizace-modely/hisense-multisplit-2AMW40-dj20",
+    "file": "modely/hisense-multisplit-2AMW40-dj20.html",
+    "title": "HISENSE multisplit 1x 2AMW40 2x DJ20",
+    "meta": {
+      "og:title": "HISENSE multisplit 1x 2AMW40 2x DJ20",
+      "og:description": "HISENSE  multisplit  2AMW40 DJ20VE0BG DJ20VE0BG QG25XV0EG QG25XV0EG",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-multisplit-2AMW40-dj20",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "HISENSE  multisplit  2AMW40 DJ20VE0BG DJ20VE0BG QG25XV0EG QG25XV0EG"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-multisplit-2AMW52-dj25",
+    "url": "/klimatizace-modely/hisense-multisplit-2AMW52-dj25",
+    "file": "modely/hisense-multisplit-2AMW52-dj25.html",
+    "title": "HISENSE multisplit 1x 2AMW52 2x DJ25",
+    "meta": {
+      "og:title": "HISENSE multisplit 1x 2AMW52 2x DJ25",
+      "og:description": "HISENSE  multisplit  2AMW52 DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-multisplit-2AMW52-dj25",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "HISENSE  multisplit  2AMW52 DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-multisplit-3AMW62-dj25",
+    "url": "/klimatizace-modely/hisense-multisplit-3AMW62-dj25",
+    "file": "modely/hisense-multisplit-3AMW62-dj25.html",
+    "title": "HISENSE multisplit 1x 3AMW62 3x DJ25",
+    "meta": {
+      "og:title": "HISENSE multisplit 1x 3AMW62 3x DJ25",
+      "og:description": "HISENSE  multisplit 3AMW62  4AMW81U4RJC DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-multisplit-3AMW62-dj25",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "HISENSE  multisplit 3AMW62  4AMW81U4RJC DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-multisplit-4AMW81-dj25",
+    "url": "/klimatizace-modely/hisense-multisplit-4AMW81-dj25",
+    "file": "modely/hisense-multisplit-4AMW81-dj25.html",
+    "title": "HISENSE multisplit 1x 4AMW81 4x DJ25",
+    "meta": {
+      "og:title": "HISENSE multisplit 1x 4AMW81 4x DJ25",
+      "og:description": "HISENSE  multisplit  4AMW81U4RJC DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-multisplit-4AMW81-dj25",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "HISENSE  multisplit  4AMW81U4RJC DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-multisplit-5amw125-dj25",
+    "url": "/klimatizace-modely/hisense-multisplit-5amw125-dj25",
+    "file": "modely/hisense-multisplit-5amw125-dj25.html",
+    "title": "HISENSE multisplit 1x 5AMW125 5x DJ25",
+    "meta": {
+      "og:title": "HISENSE multisplit 1x 5AMW125 5x DJ25",
+      "og:description": "HISENSE  multisplit  5AMW125U4RTA DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-multisplit-5amw125-dj25",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "HISENSE  multisplit  5AMW125U4RTA DJ25VE0BG DJ35VE0BG QG25XV0EG QG35XV0EG"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-unipure-hb25xu0ag-as25xu0ew",
+    "url": "/klimatizace-modely/hisense-unipure-hb25xu0ag-as25xu0ew",
+    "file": "modely/hisense-unipure-hb25xu0ag-as25xu0ew.html",
+    "title": "Hisense Unipure 25",
+    "meta": {
+      "og:title": "Hisense Unipure 25",
+      "og:description": "Hisense UNIPURE HB25XU0AG AS25XU0EW WiFi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-unipure-hb25xu0ag-as25xu0ew",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Hisense UNIPURE HB25XU0AG AS25XU0EW WiFi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-unipure-hb35xu0ag-as35xu0ew",
+    "url": "/klimatizace-modely/hisense-unipure-hb35xu0ag-as35xu0ew",
+    "file": "modely/hisense-unipure-hb35xu0ag-as35xu0ew.html",
+    "title": "Hisense Unipure 35",
+    "meta": {
+      "og:title": "Hisense Unipure 35",
+      "og:description": "Hisense UNIPURE HB35XU0AG AS35XU0EW WiFi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-unipure-hb35xu0ag-as35xu0ew",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Hisense UNIPURE HB35XU0AG AS35XU0EW WiFi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-unipure-hb50xu0ag-as50xu0ew",
+    "url": "/klimatizace-modely/hisense-unipure-hb50xu0ag-as50xu0ew",
+    "file": "modely/hisense-unipure-hb50xu0ag-as50xu0ew.html",
+    "title": "Hisense Unipure 50",
+    "meta": {
+      "og:title": "Hisense Unipure 50",
+      "og:description": "Hisense UNIPURE HB50XU0AG AS50XU0EW WiFi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-unipure-hb50xu0ag-as50xu0ew",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Hisense UNIPURE HB50XU0AG AS50XU0EW WiFi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-unipure-hb70xu0ag-as70xu0ew",
+    "url": "/klimatizace-modely/hisense-unipure-hb70xu0ag-as70xu0ew",
+    "file": "modely/hisense-unipure-hb70xu0ag-as70xu0ew.html",
+    "title": "Hisense Unipure 70",
+    "meta": {
+      "og:title": "Hisense Unipure 70",
+      "og:description": "Hisense UNIPURE HB70XU0AG AS70XU0EW WiFi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-unipure-hb70xu0ag-as70xu0ew",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Hisense UNIPURE HB70XU0AG AS70XU0EW WiFi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN",
+    "url": "/klimatizace-modely/samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN",
+    "file": "modely/samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN.html",
+    "title": "SAMSUNG multisplit 1x AJ0100 5x AR60F09",
+    "meta": {
+      "og:title": "SAMSUNG multisplit 1x AJ0100 5x AR60F09",
+      "og:description": "SAMSUNG multisplit AJ100TXJ5KG/EU  AR60F09C1AWNEU wifi",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-multisplit-AJ0100TXJ5KG-AR60F09C1AWN",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "SAMSUNG multisplit AJ100TXJ5KG/EU  AR60F09C1AWNEU wifi"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN",
+    "url": "/klimatizace-modely/samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN",
+    "file": "modely/samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN.html",
+    "title": "SAMSUNG multisplit 1x AJ040 2x AR60F07",
+    "meta": {
+      "og:title": "SAMSUNG multisplit 1x AJ040 2x AR60F07",
+      "og:description": "SAMSUNG multisplit AJ040TXJ2KG/EU  AR60F07C1AWNEU wifi",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-multisplit-AJ040TXJ2KG-AR60F07C1AWN",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "SAMSUNG multisplit AJ040TXJ2KG/EU  AR60F07C1AWNEU wifi"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN",
+    "url": "/klimatizace-modely/samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN",
+    "file": "modely/samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN.html",
+    "title": "SAMSUNG multisplit 1x AJ068 3x AR60F09",
+    "meta": {
+      "og:title": "SAMSUNG multisplit 1x AJ068 3x AR60F09",
+      "og:description": "SAMSUNG multisplit AJ068TXJ3KG/EU  AR60F09C1AWNEU wifi",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-multisplit-AJ068TXJ3KG-AR60F09C1AWN",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "SAMSUNG multisplit AJ068TXJ3KG/EU  AR60F09C1AWNEU wifi"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN",
+    "url": "/klimatizace-modely/samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN",
+    "file": "modely/samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN.html",
+    "title": "SAMSUNG multisplit 1x AJ080 4x AR60F09",
+    "meta": {
+      "og:title": "SAMSUNG multisplit 1x AJ080 4x AR60F09",
+      "og:description": "SAMSUNG multisplit AJ080TXJ4KG/EU  AR60F09C1AWNEU wifi",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-multisplit-AJ080TXJ4KG-AR60F09C1AWN",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG multisplit  MU4R27 PM07SP PM09SP PM12SP",
+      "description": "SAMSUNG multisplit AJ080TXJ4KG/EU  AR60F09C1AWNEU wifi"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f07c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f07c1aw",
+    "file": "modely/samsung-wind-free-avant-s2-ar70f07c1aw.html",
+    "title": "Samsung Avant S2 AR70F07C1AW",
+    "meta": {
+      "og:title": "Samsung Avant S2 AR70F07C1AW",
+      "og:description": "WindFree Avant S2 AR70F07C1AWNEU AR70F07C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-avant-s2-ar70f07c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Avant S2 AR70F07C1AWNEU AR70F07C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f09c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f09c1aw",
+    "file": "modely/samsung-wind-free-avant-s2-ar70f09c1aw.html",
+    "title": "Samsung Avant S2 AR70F09C1AW",
+    "meta": {
+      "og:title": "Samsung Avant S2 AR70F09C1AW",
+      "og:description": "WindFree Avant S2 AR70F09C1AWNEU AR70F09C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-avant-s2-ar70f09c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Avant S2 AR70F09C1AWNEU AR70F09C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f12c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f12c1aw",
+    "file": "modely/samsung-wind-free-avant-s2-ar70f12c1aw.html",
+    "title": "Samsung Avant S2 AR70F12C1AW",
+    "meta": {
+      "og:title": "Samsung Avant S2 AR70F12C1AW",
+      "og:description": "WindFree Avant S2 AR70F12C1AWNEU AR70F12C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-avant-s2-ar70f12c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Avant S2 AR70F12C1AWNEU AR70F12C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f15c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f15c1aw",
+    "file": "modely/samsung-wind-free-avant-s2-ar70f15c1aw.html",
+    "title": "Samsung Avant S2 AR70F15C1AW",
+    "meta": {
+      "og:title": "Samsung Avant S2 AR70F15C1AW",
+      "og:description": "WindFree Avant S2 AR70F15C1AWNEU AR70F15C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-avant-s2-ar70f15c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Avant S2 AR70F15C1AWNEU AR70F15C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f18c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f18c1aw",
+    "file": "modely/samsung-wind-free-avant-s2-ar70f18c1aw.html",
+    "title": "Samsung Avant S2 AR70F18C1AW",
+    "meta": {
+      "og:title": "Samsung Avant S2 AR70F18C1AW",
+      "og:description": "WindFree Avant S2 AR70F18C1AWNEU AR70F18C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-avant-s2-ar70f18c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Avant S2 AR70F18C1AWNEU AR70F18C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f24c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-avant-s2-ar70f24c1aw",
+    "file": "modely/samsung-wind-free-avant-s2-ar70f24c1aw.html",
+    "title": "Samsung Avant S2 AR70F24C1AW",
+    "meta": {
+      "og:title": "Samsung Avant S2 AR70F24C1AW",
+      "og:description": "WindFree Avant S2 AR70F24C1AWNEU AR70F24C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-avant-s2-ar70f24c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Avant S2 AR70F24C1AWNEU AR70F24C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f09c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f09c1aw",
+    "file": "modely/samsung-wind-free-comfort-s2-ar60f09c1aw.html",
+    "title": "Samsung Comfort S2 AR60F09C1AW",
+    "meta": {
+      "og:title": "Samsung Comfort S2 AR60F09C1AW",
+      "og:description": "Samsung WindFree Comfort S2 AR60F09C1AWNEU AR60F09C1AWXEU klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f09c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Samsung WindFree Comfort S2 AR60F09C1AWNEU AR60F09C1AWXEU klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f12c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f12c1aw",
+    "file": "modely/samsung-wind-free-comfort-s2-ar60f12c1aw.html",
+    "title": "Samsung Comfort S2 AR60F12C1AW",
+    "meta": {
+      "og:title": "Samsung Comfort S2 AR60F12C1AW",
+      "og:description": "Samsung WindFree Comfort S2 AR60F12C1AWNEU AR60F12C1AWXEU klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f12c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Samsung WindFree Comfort S2 AR60F12C1AWNEU AR60F12C1AWXEU klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f18c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f18c1aw",
+    "file": "modely/samsung-wind-free-comfort-s2-ar60f18c1aw.html",
+    "title": "Samsung Comfort S2 AR60F18C1AW",
+    "meta": {
+      "og:title": "Samsung Comfort S2 AR60F18C1AW",
+      "og:description": "Samsung WindFree Comfort S2 AR60F18C1AWNEU AR60F18C1AWXEU klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f18c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Samsung WindFree Comfort S2 AR60F18C1AWNEU AR60F18C1AWXEU klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f24c1aw",
+    "url": "/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f24c1aw",
+    "file": "modely/samsung-wind-free-comfort-s2-ar60f24c1aw.html",
+    "title": "Samsung Comfort S2 AR60F24C1AW",
+    "meta": {
+      "og:title": "Samsung Comfort S2 AR60F24C1AW",
+      "og:description": "Samsung WindFree Comfort S2 AR60F24C1AWNEU AR60F24C1AWXEU klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-comfort-s2-ar60f24c1aw",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Samsung WindFree Comfort S2 AR60F24C1AWNEU AR60F24C1AWXEU klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-elite-s2-AR70F09CAAW",
+    "url": "/klimatizace-modely/samsung-wind-free-elite-s2-AR70F09CAAW",
+    "file": "modely/samsung-wind-free-elite-s2-AR70F09CAAW.html",
+    "title": "Samsung Elite S2 AR70F09CAAW",
+    "meta": {
+      "og:title": "Samsung Elite S2 AR70F09CAAW",
+      "og:description": "WindFree Elite S2 AR70F09CAAWNEU AR70F09CAAWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-elite-s2-AR70F09CAAW",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Elite S2 AR70F09CAAWNEU AR70F09CAAWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-elite-s2-AR70F12CAAW",
+    "url": "/klimatizace-modely/samsung-wind-free-elite-s2-AR70F12CAAW",
+    "file": "modely/samsung-wind-free-elite-s2-AR70F12CAAW.html",
+    "title": "Samsung Elite S2 AR70F12CAAW",
+    "meta": {
+      "og:title": "Samsung Elite S2 AR70F12CAAW",
+      "og:description": "WindFree Elite S2 AR70F12CAAWNEU AR70F12CAAWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-elite-s2-AR70F12CAAW",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "WindFree Elite S2 AR70F12CAAWNEU AR70F12CAAWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-windfree-avant-s2-r70f07c1ab-black",
+    "url": "/klimatizace-modely/samsung-windfree-avant-s2-r70f07c1ab-black",
+    "file": "modely/samsung-windfree-avant-s2-r70f07c1ab-black.html",
+    "title": "Samsung Avant S2 R70F07C1AB Black",
+    "meta": {
+      "og:title": "Samsung Avant S2 R70F07C1AB Black",
+      "og:description": "Samsung WindFree Avant BLACK S2 AR70F07C1ABNEU AR70F07C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-windfree-avant-s2-r70f07c1ab-black",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Samsung WindFree Avant BLACK S2 AR70F07C1ABNEU AR70F07C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-windfree-avant-s2-r70f09c1ab-black1",
+    "url": "/klimatizace-modely/samsung-windfree-avant-s2-r70f09c1ab-black1",
+    "file": "modely/samsung-windfree-avant-s2-r70f09c1ab-black1.html",
+    "title": "Samsung Avant S2 R70F09C1AB Black",
+    "meta": {
+      "og:title": "Samsung Avant S2 R70F09C1AB Black",
+      "og:description": "Samsung WindFree Avant BLACK S2 AR70F09C1ABNEU AR70F09C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-windfree-avant-s2-r70f09c1ab-black1",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Samsung WindFree Avant BLACK S2 AR70F09C1ABNEU AR70F09C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-windfree-avant-s2-r70f12c1ab-black",
+    "url": "/klimatizace-modely/samsung-windfree-avant-s2-r70f12c1ab-black",
+    "file": "modely/samsung-windfree-avant-s2-r70f12c1ab-black.html",
+    "title": "Samsung Avant S2 R70F12C1AB Black",
+    "meta": {
+      "og:title": "Samsung Avant S2 R70F12C1AB Black",
+      "og:description": "Samsung WindFree Avant BLACK S2 AR70F12C1ABNEU AR70F12C1AWXEU wifi klimatizace",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-windfree-avant-s2-r70f12c1ab-black",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Samsung WindFree Avant BLACK S2 AR70F12C1ABNEU AR70F12C1AWXEU wifi klimatizace"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/sinclair-marvin-09bim",
+    "url": "/klimatizace-modely/sinclair-marvin-09bim",
+    "file": "modely/sinclair-marvin-09bim.html",
+    "title": "Sinclair Marvin 09BIM",
+    "meta": {
+      "og:title": "Sinclair Marvin 09BIM",
+      "og:description": "Sinclair MARVIN SIH + SOH-09BIM wifi color ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/sinclair-marvin-09bim",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Sinclair MARVIN SIH + SOH-09BIM wifi color "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/sinclair-marvin-12bim",
+    "url": "/klimatizace-modely/sinclair-marvin-12bim",
+    "file": "modely/sinclair-marvin-12bim.html",
+    "title": "Sinclair Marvin 12BIM",
+    "meta": {
+      "og:title": "Sinclair Marvin 12BIM",
+      "og:description": "Sinclair MARVIN SIH + SOH-12BIM wifi color ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/sinclair-marvin-12bim",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Sinclair MARVIN SIH + SOH-12BIM wifi color "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/sinclair-marvin-18bim",
+    "url": "/klimatizace-modely/sinclair-marvin-18bim",
+    "file": "modely/sinclair-marvin-18bim.html",
+    "title": "Sinclair Marvin 18BIM",
+    "meta": {
+      "og:title": "Sinclair Marvin 18BIM",
+      "og:description": "Sinclair MARVIN SIH + SOH-18BIM wifi color ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/sinclair-marvin-18bim",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Sinclair MARVIN SIH + SOH-18BIM wifi color "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/sinclair-marvin-24bim",
+    "url": "/klimatizace-modely/sinclair-marvin-24bim",
+    "file": "modely/sinclair-marvin-24bim.html",
+    "title": "Sinclair Marvin 24BIM",
+    "meta": {
+      "og:title": "Sinclair Marvin 24BIM",
+      "og:description": "Sinclair MARVIN SIH + SOH-24BIM wifi color ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/sinclair-marvin-24bim",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Sinclair MARVIN SIH + SOH-24BIM wifi color "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/sinclair-ray-12bir3",
+    "url": "/klimatizace-modely/sinclair-ray-12bir3",
+    "file": "modely/sinclair-ray-12bir3.html",
+    "title": "Sinclair Ray 12BIR3",
+    "meta": {
+      "og:title": "Sinclair Ray 12BIR3",
+      "og:description": "Sinclair RAY SIH + SOH-12BIR3 wifi color ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/sinclair-ray-12bir3",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Sinclair RAY SIH + SOH-12BIR3 wifi color "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/sinclair-ray-18bir",
+    "url": "/klimatizace-modely/sinclair-ray-18bir",
+    "file": "modely/sinclair-ray-18bir.html",
+    "title": "Sinclair Ray 18BIR",
+    "meta": {
+      "og:title": "Sinclair Ray 18BIR",
+      "og:description": "Sinclair RAY SIH + SOH-12BIR3 wifi color ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/sinclair-ray-18bir",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Sinclair RAY SIH + SOH-12BIR3 wifi color "
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/sinclair-ray-24bir",
+    "url": "/klimatizace-modely/sinclair-ray-24bir",
+    "file": "modely/sinclair-ray-24bir.html",
+    "title": "Sinclair Ray 24BIR",
+    "meta": {
+      "og:title": "Sinclair Ray 24BIR",
+      "og:description": "Sinclair RAY SIH + SOH-12BIR3 wifi color ",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/sinclair-ray-24bir",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Sinclair RAY SIH + SOH-12BIR3 wifi color "
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-bytoveho-domu-zlin",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-bytoveho-domu-zlin",
+    "file": "realizace/klimatizace-do-bytoveho-domu-zlin.html",
+    "title": "Klimatizace do bytového domu Zlín",
+    "meta": {
+      "keywords": "V novostavbě bytového domu nedaleko Zlína jsme realizovali montáž několika klimatizačních jednotek do různých bytových jednotek. Celkem se jednalo o 6 bytových jednotek.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-bytovky-bilovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-bytovky-bilovice",
+    "file": "realizace/klimatizace-do-bytovky-bilovice.html",
+    "title": "Klimatizace do bytovky Bílovice",
+    "meta": {
+      "keywords": "V bytovém domě v Bílovicích jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o cenové dostupné řešení typu 1+1.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-jarosov",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-jarosov",
+    "file": "realizace/klimatizace-do-bytu-jarosov.html",
+    "title": "Klimatizace do bytu Jarošov",
+    "meta": {
+      "keywords": "V bytovém domě v Jarošově jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o cenové dostupné řešení typu 1+1.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod",
+    "file": "realizace/klimatizace-do-bytu-uhersky-brod.html",
+    "title": "Klimatizace do bytu Uherský Brod",
+    "meta": {
+      "keywords": "V bytě v Uherském Brodě jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 2+1, kdy jsou dvě vnitřní jednotky napojeny na jednu venkovní jednotku.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod-1",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-uhersky-brod-1",
+    "file": "realizace/klimatizace-do-bytu-uhersky-brod-1.html",
+    "title": "Klimatizace do bytu Uherský Brod",
+    "meta": {
+      "keywords": "V bytě v Uherském Brodě jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 1+1 s montáži venkovní jednotky na balkon.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-zlin",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-bytu-zlin",
+    "file": "realizace/klimatizace-do-bytu-zlin.html",
+    "title": "Klimatizace do bytu Zlín",
+    "meta": {
+      "keywords": "V bytě ve Zlíně jsme realizovali montáž splitové nástěnné klimatizace značky Samsung. Jednalo se o řešení typu 1+1 s montáži venkovní jednotky na balkon.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-chaty-otrokovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-chaty-otrokovice",
+    "file": "realizace/klimatizace-do-chaty-otrokovice.html",
+    "title": "Klimatizace do chaty Otrokovice",
+    "meta": {
+      "keywords": "V chatě v Ostrokovicích jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 2+1 s montáži venkovní jednotky vedle objektu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-domu-sumice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-domu-sumice",
+    "file": "realizace/klimatizace-do-domu-sumice.html",
+    "title": "Klimatizace do domu Šumice",
+    "meta": {
+      "keywords": "Do rodinného domu v Šumicích jsme realizovali montáž splitových nástěnných klimatizací značky Hisense. Jednalo se o řešení typu 3+3. Jedna vnitřní jednotka, na jednu venkovní jednotku.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-domu-zahorovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-domu-zahorovice",
+    "file": "realizace/klimatizace-do-domu-zahorovice.html",
+    "title": "Klimatizace do domu Záhorovice",
+    "meta": {
+      "keywords": "V rodinném domě v Záhorovicích jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o standardní řešení typu 1+1.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-firmy-uhersky-brod",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-firmy-uhersky-brod",
+    "file": "realizace/klimatizace-do-firmy-uhersky-brod.html",
+    "title": "Klimatizace do firmy Uherský Brod",
+    "meta": {
+      "keywords": "Firmě v Uherském Brodě jsme instalovali splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 2+1 s montáži venkovních jednotek na střechu objektu a vedle něj.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-garaze-uhersky-brod",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-garaze-uhersky-brod",
+    "file": "realizace/klimatizace-do-garaze-uhersky-brod.html",
+    "title": "Klimatizace do garáže Uherský Brod",
+    "meta": {
+      "keywords": "V garáži jsme realizovali montáž splitové nástěnné klimatizace pro chlazení FVE. Jednalo se o standardní řešení typu 1+1, kdy je jedna vnitřní jednotka napojena na jednu venkovní jednotku.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-knihovny-doubravy",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-knihovny-doubravy",
+    "file": "realizace/klimatizace-do-knihovny-doubravy.html",
+    "title": "Klimatizace do knihovny Doubravy",
+    "meta": {
+      "keywords": "V podkroví knihovny Doubravy jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 1+1. Další jednotka 1+1 byla montována do klubovny.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-moravska-nova-ves",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-moravska-nova-ves",
+    "file": "realizace/klimatizace-do-novostavby-moravska-nova-ves.html",
+    "title": "Klimatizace do novostavby Moravská Nová Ves",
+    "meta": {
+      "keywords": "Do rodinného domu v Moravské Nové Vsi jsme realizovali montáž splitových nástěnných klimatizací značky Hisense. Jednalo se o řešení typu 2+1 s montáži venkovní jednotky na střechu domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-sumice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-sumice",
+    "file": "realizace/klimatizace-do-novostavby-sumice.html",
+    "title": "Klimatizace do novostavby Šumice",
+    "meta": {
+      "keywords": "V novostavbě rodinného domu v Šumicích jsme realizovali montáž multisplit klimatizací značky Samsung. Jednalo se o řešení typu 4+1 s montáži venkovní na zelenou střechu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-zelesice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-novostavby-zelesice",
+    "file": "realizace/klimatizace-do-novostavby-zelesice.html",
+    "title": "Klimatizace do novostavby Želešice",
+    "meta": {
+      "keywords": "V novostavbě rodinného domu v Želešicích jsme realizovali montáž klimatizací značky Samsung. Jednalo se o řešení typu 2+2 s montáži venkovní na plochou střechu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-hradcovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-hradcovice",
+    "file": "realizace/klimatizace-do-podkrovi-domu-hradcovice.html",
+    "title": "Klimatizace do podkroví domu Hradčovice",
+    "meta": {
+      "keywords": "V podkroví rodinného domu v Hradčovicích jsme realizovali montáž splitové nástěnné klimatizace značky HIsense. Jednalo se o základní řešení typu 1+1 s montáži venkovní jednotky vedle domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-uherske-hradiste",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-podkrovi-domu-uherske-hradiste",
+    "file": "realizace/klimatizace-do-podkrovi-domu-uherske-hradiste.html",
+    "title": "Klimatizace do podkroví domu Uherské Hradiště",
+    "meta": {
+      "keywords": "V podkroví rodinného domu v Uherském Hradišti jsme realizovali montáž splitové nástěnné klimatizace značky Samsung. Jednalo se o řešení typu 3+1 s montáži venkovní jednotky na štít domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-hulin",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-hulin",
+    "file": "realizace/klimatizace-do-rodinneho-domu-hulin.html",
+    "title": "Klimatizace do rodinného domu Hulín",
+    "meta": {
+      "keywords": "V rodinném domě v Hulíně jsme realizovali montáž multi-splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 4+1 s montáži venkovní jednotky na venkovní terasu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-nitkovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-nitkovice",
+    "file": "realizace/klimatizace-do-rodinneho-domu-nitkovice.html",
+    "title": "Klimatizace do rodinného domu Nítkovice",
+    "meta": {
+      "keywords": "V podkroví rodinného domu v Uherském Hradišti jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 1+1 s montáži venkovní jednotky na střechu domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-otrokovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-otrokovice",
+    "file": "realizace/klimatizace-do-rodinneho-domu-otrokovice.html",
+    "title": "Klimatizace do rodinného domu Otrokovice",
+    "meta": {
+      "keywords": "V rodinném domě v Otrokovicích jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 3+2 s montáži venkovní jednotky na fasádu domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-prerov",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-prerov",
+    "file": "realizace/klimatizace-do-rodinneho-domu-prerov.html",
+    "title": "Klimatizace do rodinného domu Přerov",
+    "meta": {
+      "keywords": "V rodinném domě v Přerově jsme realizovali montáž splitové nástěnné klimatizace značky Samsung. Jednalo se o řešení typu 2+1 s montáži venkovní jednotky na střechu domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-stare-mesto",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-stare-mesto",
+    "file": "realizace/klimatizace-do-rodinneho-domu-stare-mesto.html",
+    "title": "Klimatizace do rodinného domu Staré Město",
+    "meta": {
+      "keywords": "V rodinném domě ve Starém Městě u Uherského Hradiště jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 1+1 s montáži venkovní jednotky na střechu domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-sumice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-sumice",
+    "file": "realizace/klimatizace-do-rodinneho-domu-sumice.html",
+    "title": "Klimatizace do rodinného domu Šumice",
+    "meta": {
+      "keywords": "V rodinném domě v Šumicích jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 2+2 s montáži venkovní jednotky na fasádu domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-tesnovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-tesnovice",
+    "file": "realizace/klimatizace-do-rodinneho-domu-tesnovice.html",
+    "title": "Klimatizace do rodinného domu Těšnovice",
+    "meta": {
+      "keywords": "V rodinném domě v Těšnovicích jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 2+2 s montáži venkovní jednotky na fasádu domu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-ujezd-u-brna",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-rodinneho-domu-ujezd-u-brna",
+    "file": "realizace/klimatizace-do-rodinneho-domu-ujezd-u-brna.html",
+    "title": "Klimatizace do rodinného domu Újezd u Brna",
+    "meta": {
+      "keywords": "V rodinném domě v Újezdu u Brna jsme realizovali montáž multi-splitové a splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 2+1, kdy jsou dvě vnitřní jednotky napojeny na jednu venkovní jednotku a 1+1 řešení do obývacího pokoje. ",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-do-skolky-uhersky-brod",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-do-skolky-uhersky-brod",
+    "file": "realizace/klimatizace-do-skolky-uhersky-brod.html",
+    "title": "Klimatizace do školky Uherský Brod",
+    "meta": {
+      "keywords": "Do mateřské školky v Uherském Brodě jsme realizovali montáž splitových nástěnných klimatizací značky Hisense. S umístěním venkovních jednotek na fasádu a střechu objektu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-na-balkon-bytu-luhacovice",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-na-balkon-bytu-luhacovice",
+    "file": "realizace/klimatizace-na-balkon-bytu-luhacovice.html",
+    "title": "Klimatizace na balkon bytu Luhačovice",
+    "meta": {
+      "keywords": "V bytě v Luhačovicích jsme realizovali montáž splitové nástěnné klimatizace značky Hisense. Jednalo se o řešení typu 1+1 s montáži venkovní jednotky na balkon.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/klimatizace-na-strechu-rodinneho-domu-napajedla",
+    "url": "/ukazky-realizaci/klimatizace/klimatizace-na-strechu-rodinneho-domu-napajedla",
+    "file": "realizace/klimatizace-na-strechu-rodinneho-domu-napajedla.html",
+    "title": "Klimatizace na střechu rodinného domu Napajedla",
+    "meta": {
+      "keywords": "V rodinném domě v Napajedlech jsme realizovali montáž splitových nástěnných klimatizací značky Samsung. Jednalo se o specifickou montáž venkovních jednotek na střechu.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/stropni-klimatizace-do-kancelare-uherske-hradiste",
+    "url": "/ukazky-realizaci/klimatizace/stropni-klimatizace-do-kancelare-uherske-hradiste",
+    "file": "realizace/stropni-klimatizace-do-kancelare-uherske-hradiste.html",
+    "title": "Stropní klimatizace do kanceláře Uherské Hradiště",
+    "meta": {
+      "keywords": "V kancelářských prostorách jsme realizovali montáž stropní klimatizační jednotky Hisense. Jednalo se o specifické řešení, kdy je jedna vnitřní jednotka je poháněna dvěma venkovními jednotkami.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/centralni-rekuperace-brink",
+    "url": "/ukazky-realizaci/rekuperace/centralni-rekuperace-brink",
+    "file": "realizace/centralni-rekuperace-brink.html",
+    "title": "Centrální rekuperace Brink Holešov",
+    "meta": {
+      "keywords": "V rodinném domě jsme realizovali instalaci centrální rekuperační jednotky. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/centralni-rekuperace-do-domu-pozlovice",
+    "url": "/ukazky-realizaci/rekuperace/centralni-rekuperace-do-domu-pozlovice",
+    "file": "realizace/centralni-rekuperace-do-domu-pozlovice.html",
+    "title": "Centrální rekuperace do domu Pozlovice",
+    "meta": {
+      "keywords": "Centrální rekuperace do domu v Pozlovicích. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/centralni-rekuperace-do-novostavby-pozlovice",
+    "url": "/ukazky-realizaci/rekuperace/centralni-rekuperace-do-novostavby-pozlovice",
+    "file": "realizace/centralni-rekuperace-do-novostavby-pozlovice.html",
+    "title": "Centrální rekuperace do novostavby Pozlovice",
+    "meta": {
+      "keywords": "Do novostavby v Pozlovicích jsme instalovali centrální rekuperaci s rozvody v podlaze a stropu, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-brink-do-rodinneho-domu-pozlovice",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-brink-do-rodinneho-domu-pozlovice",
+    "file": "realizace/rekuperace-brink-do-rodinneho-domu-pozlovice.html",
+    "title": "Developerský projekt RD Pozlovice – výstavba",
+    "meta": {
+      "keywords": "Do novostavby v Pozlovicích jsme instalovali centrální rekuperaci s rozvody v podlaze a stropu, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-do-drevostavby-potec",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-do-drevostavby-potec",
+    "file": "realizace/rekuperace-do-drevostavby-potec.html",
+    "title": "Rekuperace do dřevostavby Poteč",
+    "meta": {
+      "keywords": "Realizovali jsme instalaci centrální rekuperace do dřevostavby. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice",
+    "file": "realizace/rekuperace-do-rodinneho-domu-biskupice.html",
+    "title": "Rekuperace do rodinného domu Biskupice",
+    "meta": {
+      "keywords": "V rodinném domě jsme realizovali instalaci centrální rekuperační jednotky. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice-tomas-konicek",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-biskupice-tomas-konicek",
+    "file": "realizace/rekuperace-do-rodinneho-domu-biskupice-tomas-konicek.html",
+    "title": "Rekuperace do rodinného domu Biskupice",
+    "meta": {
+      "keywords": "V rodinném domě jsme realizovali instalaci centrální rekuperační jednotky. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-holesov",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-holesov",
+    "file": "realizace/rekuperace-do-rodinneho-domu-holesov.html",
+    "title": "Rekuperace do rodinného domu Holešov",
+    "meta": {
+      "keywords": "V rodinném domě jsme realizovali instalaci centrální rekuperační jednotky. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-janova",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-janova",
+    "file": "realizace/rekuperace-do-rodinneho-domu-janova.html",
+    "title": "Rekuperace do rodinného domu Janová",
+    "meta": {
+      "keywords": "V rodinném domě jsme realizovali instalaci centrální rekuperační jednotky. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-brod",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-brod",
+    "file": "realizace/rekuperace-do-rodinneho-domu-uhersky-brod.html",
+    "title": "Rekuperace do rodinného domu Uherský Brod",
+    "meta": {
+      "keywords": "V rodinném domě jsme realizovali instalaci centrální rekuperační jednotky. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-ostroh",
+    "url": "/ukazky-realizaci/rekuperace/rekuperace-do-rodinneho-domu-uhersky-ostroh",
+    "file": "realizace/rekuperace-do-rodinneho-domu-uhersky-ostroh.html",
+    "title": "Rekuperace do rodinného domu Uherský Ostroh",
+    "meta": {
+      "keywords": "V rodinném domě jsme realizovali instalaci centrální rekuperační jednotky. Jednalo se o řešení s kompletním rozvodem vzduchotechniky, které zajišťuje výměnu vzduchu v celém domě při zachování tepla.",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/404",
+    "url": "/collections/all",
+    "file": "chyba/404.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/strana/2",
+    "url": "/clanky-a-novinky/klimatizace?visualPaginator-page=2",
+    "file": "vypisy/clanky-a-novinky--klimatizace--strana--2.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/strana/3",
+    "url": "/clanky-a-novinky/klimatizace?visualPaginator-page=3",
+    "file": "vypisy/clanky-a-novinky--klimatizace--strana--3.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/clanky-a-novinky/klimatizace/strana/4",
+    "url": "/clanky-a-novinky/klimatizace?visualPaginator-page=4",
+    "file": "vypisy/clanky-a-novinky--klimatizace--strana--4.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/strana/2",
+    "url": "/ukazky-realizaci/klimatizace?visualPaginator-page=2",
+    "file": "vypisy/ukazky-realizaci--klimatizace--strana--2.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/strana/3",
+    "url": "/ukazky-realizaci/klimatizace?visualPaginator-page=3",
+    "file": "vypisy/ukazky-realizaci--klimatizace--strana--3.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/strana/4",
+    "url": "/ukazky-realizaci/klimatizace?visualPaginator-page=4",
+    "file": "vypisy/ukazky-realizaci--klimatizace--strana--4.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/klimatizace/strana/5",
+    "url": "/ukazky-realizaci/klimatizace?visualPaginator-page=5",
+    "file": "vypisy/ukazky-realizaci--klimatizace--strana--5.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/rekuperace/strana/2",
+    "url": "/ukazky-realizaci/rekuperace?visualPaginator-page=2",
+    "file": "vypisy/ukazky-realizaci--rekuperace--strana--2.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/spotreba-klimatizaci",
+    "url": "/spotreba-klimatizaci",
+    "file": "clanky/spotreba-klimatizaci.html",
+    "title": "Spotřeba klimatizací - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-hisense",
+    "url": "/klimatizace-hisense",
+    "file": "clanky/klimatizace-hisense.html",
+    "title": "Klimatizace Hisense | Tomáš Koníček, s.r.o. - Tomáš Koníček, s.r.o.",
+    "meta": {
+      "keywords": "",
+      "description": ""
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-comfort-DJ25",
+    "url": "/klimatizace-modely/hisense-comfort-DJ25",
+    "file": "modely/hisense-comfort-DJ25.html",
+    "title": "Hisense Comfort DJ25",
+    "meta": {
+      "og:title": "Hisense Comfort DJ25",
+      "og:description": "Hisense Comfort DJ25VE0BG DJ25VE0BW",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-comfort-DJ25",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Comfort DJ25VE0BG DJ25VE0BW"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/kamerove-systemy",
+    "url": "/ukazky-realizaci/kamerove-systemy",
+    "file": "vypisy/ukazky-realizaci--kamerove-systemy.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/ukazky-realizaci/zabezpecovaci-systemy",
+    "url": "/ukazky-realizaci/zabezpecovaci-systemy",
+    "file": "vypisy/ukazky-realizaci--zabezpecovaci-systemy.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-energy-pro-plus-QG35",
+    "url": "/klimatizace-modely/hisense-energy-pro-plus-QG35",
+    "file": "modely/hisense-energy-pro-plus-QG35.html",
+    "title": "Hisense Energy Pro Plus QG35",
+    "meta": {
+      "og:title": "Hisense Energy Pro Plus QG35",
+      "og:description": "Hisense Energy Pro QG35XV0EG QG35XV0EW",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-energy-pro-plus-QG35",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Energy Pro QG35XV0EG QG35XV0EW"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-avant-AR12TXEAAWKNEU",
+    "url": "/klimatizace-modely/samsung-wind-free-avant-AR12TXEAAWKNEU",
+    "file": "modely/samsung-wind-free-avant-AR12TXEAAWKNEU.html",
+    "title": "SAMSUNG Avant AR12TXEA",
+    "meta": {
+      "og:title": "SAMSUNG Avant AR12TXEA",
+      "og:description": "SAMSUNG Wind-Free™ Avant AR09TXEAAWKNEU AR12TXEAAWKXEU",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-avant-AR12TXEAAWKNEU",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "SAMSUNG Wind-Free™ Avant AR09TXEAAWKNEU AR12TXEAAWKXEU",
+      "description": "SAMSUNG Wind-Free™ Avant AR09TXEAAWKNEU AR12TXEAAWKXEU"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-comfort-DJ35",
+    "url": "/klimatizace-modely/hisense-comfort-DJ35",
+    "file": "modely/hisense-comfort-DJ35.html",
+    "title": "Hisense Comfort DJ35",
+    "meta": {
+      "og:title": "Hisense Comfort DJ35",
+      "og:description": "Hisense Comfort DJ35VE0BG DJ35VE0BW",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-comfort-DJ35",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Comfort DJ35VE0BG DJ35VE0BW"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-new-energy-KA50",
+    "url": "/klimatizace-modely/hisense-new-energy-KA50",
+    "file": "modely/hisense-new-energy-KA50.html",
+    "title": "Hisense New Energy KA50",
+    "meta": {
+      "og:title": "Hisense New Energy KA50",
+      "og:description": "Hisense New Energy KA50BS0EG KA50BS0EW",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-new-energy-KA50",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense New Energy KA50BS0EG KA50BS0EW"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-standard-ar18nxwxcwk-eu-wifi",
+    "url": "/klimatizace-modely/samsung-wind-free-standard-ar18nxwxcwk-eu-wifi",
+    "file": "modely/samsung-wind-free-standard-ar18nxwxcwk-eu-wifi.html",
+    "title": "SAMSUNG Wind-Free™ Standard AR18NSWXCWK/EU WiFi R32",
+    "meta": {
+      "og:title": "SAMSUNG Wind-Free™ Standard AR18NSWXCWK/EU WiFi R32",
+      "og:description": "SAMSUNG WindFree ™ Standard AR18NSWXCWK/EU WiFi R32 Wind-Free",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-standard-ar18nxwxcwk-eu-wifi",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "SAMSUNG WindFree ™ Standard AR18NSWXCWK/EU WiFi R32 Wind-Free",
+      "description": "SAMSUNG WindFree ™ Standard AR18NSWXCWK/EU WiFi R32 Wind-Free"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/hisense-comfort-DJ50",
+    "url": "/klimatizace-modely/hisense-comfort-DJ50",
+    "file": "modely/hisense-comfort-DJ50.html",
+    "title": "Hisense Comfort DJ50",
+    "meta": {
+      "og:title": "Hisense Comfort DJ50",
+      "og:description": "Hisense Comfort DJ50VE0BG DJ50VE0BW",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/hisense-comfort-DJ50",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "LG STANDARD S09EQ R32 klimatizace ",
+      "description": "Hisense Comfort DJ50VE0BG DJ50VE0BW"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-standard-ar12nxwxcwk-eu-wifi",
+    "url": "/klimatizace-modely/samsung-wind-free-standard-ar12nxwxcwk-eu-wifi",
+    "file": "modely/samsung-wind-free-standard-ar12nxwxcwk-eu-wifi.html",
+    "title": "SAMSUNG Wind-Free™ Standard AR12NXWXCWK/EU WiFi R32",
+    "meta": {
+      "og:title": "SAMSUNG Wind-Free™ Standard AR12NXWXCWK/EU WiFi R32",
+      "og:description": "SAMSUNG WindFree ™ Standard AR12NXWXCWK/EU WiFi R32 Wind-Free",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-standard-ar12nxwxcwk-eu-wifi",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "SAMSUNG WindFree ™ Standard AR12NXWXCWK/EU WiFi R32 Wind-Free",
+      "description": "SAMSUNG WindFree ™ Standard AR12NXWXCWK/EU WiFi R32 Wind-Free"
+    },
+    "footer": true
+  },
+  {
+    "path": "/klimatizace-modely/samsung-wind-free-comfort-ar18txfcawkneu",
+    "url": "/klimatizace-modely/samsung-wind-free-comfort-ar18txfcawkneu",
+    "file": "modely/samsung-wind-free-comfort-ar18txfcawkneu.html",
+    "title": "SAMSUNG Comfort AR18TXFC",
+    "meta": {
+      "og:title": "SAMSUNG Comfort AR18TXFC",
+      "og:description": "SAMSUNG Wind-Free™ Comfort AR18TXFCAWKNEU AR18TXFCAWKXEU",
+      "og:url": " https://www.tomaskonicek.cz/klimatizace-modely/samsung-wind-free-comfort-ar18txfcawkneu",
+      "og:image": "https://www.tomaskonicek.cz/images/casto-kladene-dotazy.jpg",
+      "keywords": "SAMSUNG Wind-Free™ Comfort AR18TXFCAWKNEU AR18TXFCAWKXEU",
+      "description": "SAMSUNG Wind-Free™ Comfort AR18TXFCAWKNEU AR18TXFCAWKXEU"
+    },
+    "footer": true
+  },
+  {
+    "path": "/pruvodce-kontakt",
+    "url": "/pruvodce-kontakt?where=61&room_quantity=63&heat=68&aesthetics=70",
+    "file": "stranky/pruvodce-kontakt.html",
+    "title": "Tomáš Koníček, s.r.o. - Klimatizace, rekuperace a zabezpečovací systémy | Uherský Brod, Uherské Hradiště, Zlín",
+    "meta": {
+      "keywords": "klimatizace, rekuperace, zabezpečovací systémy, kamerové systémy, docházkové systémy, videotelefony, elektronické zabezpečení objektů, zlín, uherský brod, uherské hradiště",
+      "description": "Klimatizace, rekuperace a zabezpečovací systémy, které zvýší váš komfort. 450+ kladných recenzí, profesionální montáž a spolehlivý servis. Tomáš Koníček, s.r.o. je nejlepší firma v ČR podle žebříčku Seznam.cz"
+    },
+    "footer": false
+  }
+]

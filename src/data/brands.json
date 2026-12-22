@@ -1,0 +1,26 @@
+{
+  "hisense": {
+    "logo": "/files/logo/logo-big-hisense.png",
+    "url": "/znacky/klimatizace-hisense",
+    "name": "Klimatizace Hisense",
+    "intro": "Hisense klimatizace jsou známé svou spolehlivostí a cenovou dostupností. Nabízejí tichý provoz a široký teplotní rozsah, což z nich dělá skvělou volbu pro domácí i komerční použití. Jejich energeticky efektivní design přináší úspory na energiích​."
+  },
+  "lg": {
+    "logo": "/files/logo/logo-lg.png",
+    "url": "/znacky/klimatizace-lg",
+    "name": "LG",
+    "intro": "Inovativní klimatizace s elegantním vzhledem a vysokou energetickou účinností."
+  },
+  "samsung": {
+    "logo": "/files/logo/logo-samsung.png",
+    "url": "/znacky/klimatizace-samsung",
+    "name": "Samsung",
+    "intro": "Špičkové technologie a patentovaný Wind-Free design pro maximální komfort a tichý provoz."
+  },
+  "daikin": {
+    "logo": "/files/logo/logo-dalkin.png",
+    "url": "/znacky/klimatizace-daikin",
+    "name": "Daikin",
+    "intro": "Prémiová volba s výjimečným výkonem a dlouhou životností pro každou domácnost i firmu."
+  }
+}

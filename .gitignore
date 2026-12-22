@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+tmp/
+output/
+playwright-report/
+test-results/
+.env*
+*.log
+__pycache__/
+
