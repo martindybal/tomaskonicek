@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync,readdirSync} from 'node:fs'
 import {parse} from 'parse5'
+import sharp from 'sharp'
 import pages from '../src/data/pages.json' with {type:'json'}
 import reviews from '../src/data/reviews.json' with {type:'json'}
 import projects from '../src/data/realizace.json' with {type:'json'}
@@ -18,6 +19,19 @@ function* walk(node){
  if(node.content)yield* walk(node.content)
 }
 const html=path=>path==='/404'?'404.html':(path==='/'?'':path.slice(1)+'/')+'index.html'
+test('Úvod při sdílení používá fotografii firmy i po změně bannerů',async()=>{
+ const tags=Array.from(walk(parse(read('index.html')))).filter(([tag])=>tag==='meta').map(([,attrs])=>attrs)
+ const values=key=>tags.filter(a=>(a.property||a.name)===key).map(a=>a.content)
+ const file='images/tomas-konicek-sro-firma.jpg'
+ const url='https://www.dybal.it'+base+file
+ assert.deepEqual(values('og:image'),[url])
+ assert.deepEqual(values('twitter:image'),[url])
+ const {width,height,format}=await sharp('dist/'+file).metadata()
+ assert.deepEqual(values('og:image:type'),['image/'+format])
+ assert.deepEqual(values('og:image:width'),[String(width)])
+ assert.deepEqual(values('og:image:height'),[String(height)])
+})
+
 test('Záznamy, adresy a názvy souborů jsou jednoznačné',()=>{
  assert.equal(new Set(pages.map(p=>p.path.toLowerCase())).size,pages.length)
  assert.equal(new Set(pages.map(p=>p.file.toLowerCase())).size,pages.length)

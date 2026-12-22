@@ -10,8 +10,10 @@ const base=import.meta.env.BASE_URL.replace(/\/?$/,'/')
 const canonical='https://www.tomaskonicek.cz'+page.url
 const meta=page.meta as Record<string,string>
 const body=render(page.file)
-const image=body.match(/<img[^>]*src="([^"]*(?:files|thumb)[^"]*)"/)?.[1]
 const home=page.path==='/'
+const image=home ? base+'images/tomas-konicek-sro-firma.jpg' : body.match(/<img[^>]*src="([^"]*(?:files|thumb)[^"]*)"/)?.[1]
+const shareUrl=image && new URL(image,Astro.site).href
+const companyPhotoAlt='Sídlo firmy Tomáš Koníček v Uherském Brodě s firemními vozy'
 ---
 <!doctype html>
 <html lang="cs" transition:animate="none">
@@ -28,7 +30,16 @@ const home=page.path==='/'
 <meta property="og:type" content={page.file.startsWith('clanky/')?'article':'website'} />
 <meta property="og:url" content={canonical} />
 <meta property="og:description" content={meta['og:description']||meta.description} />
-{image && <meta property="og:image" content={new URL(image,Astro.site).href} />}
+{shareUrl && <meta property="og:image" content={shareUrl} />}
+{home && <>
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1280" />
+  <meta property="og:image:alt" content={companyPhotoAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={shareUrl} />
+  <meta name="twitter:image:alt" content={companyPhotoAlt} />
+</>}
 <link rel="icon" type="image/png" href={base+'images/favicons/favicon-32x32.png'} />
 <link rel="apple-touch-icon" href={base+'images/favicons/apple-touch-icon-152x152.png'} />
 {['ITC_Avant700.otf','open-latin.woff2','open-ext.woff2'].map(f=><link rel="preload" href={base+'bundle/assets/'+f} as="font" type={'font/'+f.split('.').pop()} crossorigin="anonymous" />)}
