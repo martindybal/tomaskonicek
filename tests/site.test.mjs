@@ -7,6 +7,8 @@ import reviews from '../src/data/reviews.json' with {type:'json'}
 import projects from '../src/data/realizace.json' with {type:'json'}
 import articles from '../src/data/clanky.json' with {type:'json'}
 
+import aliases from '../src/data/aliases.json' with {type:'json'}
+
 const base='/tomaskonicek/'
 const files=new Set(readdirSync('dist',{recursive:true}).map(s=>s.replaceAll('\\','/')))
 const read=path=>readFileSync('dist/'+path,'utf8')
@@ -59,3 +61,15 @@ test('Každá stránka má lokální soubory, platné odkazy, žádný ostrý fo
  assert.equal(errors.size,0,Array.from(errors).join('\n'))
 })
 
+
+test('Doplnění lomítka na Pages neztratí adresy s českou diakritikou',()=>{
+ const paths=[...Object.entries(aliases),...pages.map(p=>[p.path,p.path])]
+ for(const [path,target] of paths){
+  const variant=Buffer.from(path,'utf8').toString('latin1')
+  if(path===variant)continue
+  const redirect=read(html(variant))
+  const href=base+target.slice(1).split('/').map(encodeURIComponent).join('/')+'/'
+  assert.ok(redirect.includes('content="0;url='+href+'"'),path)
+  assert.ok(redirect.includes('location.search+location.hash'))
+ }
+})

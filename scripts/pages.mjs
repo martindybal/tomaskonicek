@@ -14,7 +14,16 @@ export async function finish(dir,base){
      .replace(/<body[^>]*>/, '$&<!--email_off-->').replace('</body>', '<!--/email_off--></body>'))
  }
  // Na NTFS by přesměrování přepsalo skutečný článek. V CI jsou adresy rozlišeny.
- for(const [path,destination] of Object.entries(aliases)){
+ // Při doplnění lomítka Pages občas vrátí v Location nezakódované bajty UTF-8.
+ // WebKit je může přečíst jako Latin-1. Zachytíme jen známé cesty s diakritikou.
+ const redirects=new Map(Object.entries(aliases))
+ const paths=[...redirects,...pages.map(p=>[p.path,p.path])]
+ for(const [path,destination] of paths){
+   if(!/[^\x00-\x7f]/.test(path))continue
+   const alternate=Buffer.from(path,'utf8').toString('latin1')
+   redirects.set(alternate,destination)
+ }
+ for(const [path,destination] of redirects){
    if(process.platform==='win32'&&path.endsWith(' '))continue
    const folder=join(root,path)
    try{await fs.access(join(folder,'index.html')); continue}catch{}

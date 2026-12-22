@@ -44,6 +44,7 @@ html body #galerie button{position:absolute;background:#222c;color:white;border:
 .tk-embed.allowed .tk-play{display:none}
 .tk-play{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:12px;text-align:center}
 .tk-embed .tk-direct{position:absolute;bottom:10px;right:10px;background:white;color:#951c19;padding:4px 10px;border-radius:12px;font-size:14px}
+body{--cc-btn-primary-bg:#a6201f}
 html:not(.show--consent) #cm,html:not(.show--settings) #s-cnt{visibility:hidden!important}
 html:not(.show--consent):not(.show--settings) #cc--main{display:none}
 html body .cc_div .c-tgl:checked~.c-tg{background:#a6211f}

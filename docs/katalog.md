@@ -20,7 +20,7 @@ Katalog, karty na úvodu i u značek, detail, porovnání a náhled produktové 
 - V `recommendations` jsou schválená ID doporučených produktů. Při změně doporučení nebo parametrů vymažte příslušná archivní zvýraznění nastavením `highlights` na `[]` i v ostatních záznamech, které na dotčený model odkazují. Pak se zvýraznění vypočte ze srovnatelných hodnot. Zkontrolujte pozice modelů ve výsledcích průvodce zvlášť. Automaticky se do nich nová položka nepřidává.
 - V `src/content/modely/` zkopírujte soubor příbuzného modelu pod novým jménem a v šabloně nahraďte ID v polích `@@NAME:166@@`, `@@MOBILE:166@@`, `@@PHOTO:166@@`, `@@INFO:166@@`, `@@SPEC:166@@` a `@@RECOMMEND:166@@`. Ponechte jen příslušné fotografie, vysvětlující texty a související obsah. Pro kartu v úvodu či u značky se používá `@@FEATURED:166@@`.
 - V `src/data/pages.json` doplňte záznam s cestou, titulkem, popisem, metadaty a názvem souboru. Například kódované `%2B` v `url` odpovídá znaku `+` v `path` a názvu souboru. Až budou potřeba další strany výpisu, zkopírujte poslední soubor z `src/content/vypisy/`, změňte číslo v `@@CATALOG:5@@` a založte záznam nové stránky ve stejném formátu. Na stránce je nejvýše 12 karet.
-- Před vydáním spusťte `npm run check`, `npm test`, `npm run build` a `npm run test:browser`. Při kontrole poptávky stačí otevřít dialog a ověřit správný produkt, cenu, ID a upozornění na neaktivní odesílání.
+- Před vydáním spusťte `npm run check`, `npm run build`, `npm test` a `npm run test:browser`. Při kontrole poptávky stačí otevřít dialog a ověřit správný produkt, cenu, ID a upozornění na neaktivní odesílání.
 
 ## Ověření a výjimky původního katalogu
 

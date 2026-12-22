@@ -128,12 +128,22 @@ async function load(id,version,screen,round) {
       const nav=performance.getEntriesByType('navigation')[0];
       return {
         ttfb:Math.round(nav.responseStart),
+        redirects:nav.redirectCount,
+        dns:Math.round(nav.domainLookupEnd-nav.domainLookupStart),
+        connection:Math.round(nav.connectEnd-nav.connectStart),
+        tls:nav.secureConnectionStart ? Math.round(nav.connectEnd-nav.secureConnectionStart) : 0,
+        beforeRequest:Math.round(nav.requestStart),
+        responseWait:Math.round(nav.responseStart-nav.requestStart),
+        htmlTransfer:Math.round(nav.responseEnd-nav.responseStart),
+        protocol:nav.nextHopProtocol,
         fcp:Math.round(performance.getEntriesByName('first-contentful-paint')[0]?.startTime) || null,
         lcp:window.__metrics.lcp,cls:+window.__metrics.cls.toFixed(5),
         textLength:document.body.innerText.trim().length
       };
     });
-    Object.assign(row,metrics,{initial:snapshot()});
+    const headers=response.headers();
+    const cacheStatus=(headers['cf-cache-status']||headers['x-cache']||'').match(/(?:MISS|HIT|BYPASS|DYNAMIC|EXPIRED)/g);
+    Object.assign(row,metrics,{cacheStatus,initial:snapshot()});
     if (round===1 && !strict) await page.screenshot({path:out+'/'+[version,id,screen].join('-')+'.png'});
     await page.evaluate(async ()=>{
       for(let pos=0, i=0; pos<document.documentElement.scrollHeight && i<120;pos+=innerHeight*.86, i++){
@@ -162,7 +172,7 @@ async function load(id,version,screen,round) {
   return row;
 }
 async function summarize() {
-  const values = ['ttfb','fcp','lcp','cls','clsFull',...['initial','full'].flatMap(stage=>
+  const values = ['ttfb','beforeRequest','responseWait','dns','connection','tls','htmlTransfer','redirects','fcp','lcp','cls','clsFull',...['initial','full'].flatMap(stage=>
     ['total','requests','images','fonts','scripts','other','imageCount','fontCount','scriptCount','blocked','failed'].map(k=>stage+'.'+k))];
   const csv=['id,screen,version,ok,errors,metric,minimum,median,maximum'];
   for(const id of Object.keys(pages))for(const screen of Object.keys(screens))for(const version of Object.keys(versions)){

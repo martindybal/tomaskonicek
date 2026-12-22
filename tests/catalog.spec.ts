@@ -199,3 +199,17 @@ test.describe('odkazy s vypnutým JavaScriptem',()=>{
     await expect(page.locator(more)).toHaveCount(0)
   })
 })
+
+test('sdílení detailu předá správnou adresu zařízení i schránce',async({page})=>{
+  await page.addInitScript(()=>{
+    Object.defineProperty(navigator,'share',{configurable:true,value:async({url}:ShareData)=>{document.body.dataset.shared=url}})
+    Object.defineProperty(navigator,'clipboard',{value:{writeText:async(url:string)=>{document.body.dataset.copied=url}}})
+  })
+  await page.goto(catalog+'hisense-max-comfort-hc35/')
+  const share=page.locator('.a2a_dd').first()
+  await share.click()
+  await expect(page.locator('body')).toHaveAttribute('data-shared',page.url())
+  await page.evaluate(()=>Object.defineProperty(navigator,'share',{value:undefined}))
+  await share.click()
+  await expect(page.locator('body')).toHaveAttribute('data-copied',page.url())
+})

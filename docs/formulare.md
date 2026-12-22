@@ -38,7 +38,7 @@ Soubor `src/data/guide-results.json` obsahuje 140 veřejně dostupných kombinac
 - U 137 kombinací byly uvedeny modely. U zbývajících tří původní web vrací prázdnou tabulku. Náhled místo ní výslovně uvádí, že průvodce pro danou volbu model neuvádí. Jde o restauraci či kavárnu, hotel a jiný objekt s jednou místností a oběma odpověďmi Ne.
 - Při změně sortimentu požádejte technika o přesný seznam ID a pořadí pro dotčené kombinace. Názvy, ceny a parametry se přebírají z `src/data/models.json`. Neměňte je v samotném průvodci.
 - Texty otázek a ikony upravujte v `src/content/stranky/pruvodce.html`. Pokud přibude možnost, upravte společně s ní záznamy všech souvisejících kombinací a test očekávaného počtu.
-- Po úpravě spusťte `npm test`, `npm run check`, `npm run build` a `npm run test:browser -- tests/forms.spec.ts`. Při změně schválených výsledků upravte také příslušné příklady v `tests/forms.test.mjs`.
+- Po úpravě spusťte `npm run check`, `npm run build`, `npm test` a `npm run test:browser -- tests/forms.spec.ts`. Při změně schválených výsledků upravte také příslušné příklady v `tests/forms.test.mjs`.
 
 ## Integrační závislosti
 
