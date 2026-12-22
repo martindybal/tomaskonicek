@@ -149,8 +149,12 @@ export function setupGuide(host: HTMLElement, signal: AbortSignal, previewOnly: 
       render(true)
     }
   }, { capture: true, signal })
-  window.addEventListener('popstate', () => {
-    if (location.pathname.replace(/\/?$/, '/') === guide) render()
-  }, { signal })
+  // Mezi kroky se mění jen parametry. Pokud by současně načítal stránku
+  // i router Astra, opožděná výměna HTML přepíše právě změněnou odpověď.
+  window.addEventListener('tk:guide-step', event => {
+    if (!host.isConnected || location.pathname.replace(/\/?$/, '/') !== guide) return
+    event.preventDefault()
+    render(true)
+  }, { capture: true, signal })
   render()
 }

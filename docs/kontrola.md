@@ -22,6 +22,8 @@ Základ tvoří všech 239 řádků startovního CSV. Po rozšíření o odkazy 
 - Na zdroji chybějí staré fotografie uvnitř článků. [Seznam chybějících médií](chybejici-media.csv) rozlišuje umístění a nepoužité odkazy ze stylů. Uvnitř článků je na jejich místě vysvětlení. Za jiné fotografie jsme je nezaměnili. Původní technické listy jsou místní. Záznamy o značkách, cenách a recenzích nejsou garancí jejich aktuálnosti.
 - Náhled nezapojuje GTM, reCAPTCHA ani AddToAny. Sdílení používá funkci zařízení nebo kopii adresy. Externí přehrávače mají vlastní zástupné zobrazení a odkazy, mapa se načítá po povolení. Výjimky průvodce a cen obsahují samostatné návody.
 
+- Kroky průvodce obsluhují vlastní historii. Po návratu se znovu nestahuje dokument, aby opožděná odpověď nepřepsala změněnou volbu. U videa po aktivaci povolujeme režim celé obrazovky také tam, kde chyběl v původním vložení.
+
 ## Metoda
 
 Snímky se pořizují v Chromiu při stejném měřítku z uložené odpovědi a jejích lokálních prostředků i z výsledného statického sestavení. U 247 stránek se porovnávají celé stránky při 390 × 844 a 1440 × 900. U 28 vzorků navíc při šířkách 360, 768 a 1024 px. Celkem 578 párů včetně rozdílových obrázků. Při snímání se vyčká na písma a viditelné fotografie i pod přehybem, posuvníky jsou zastavené a obsah třetích stran nepřipojený. Změněné rozložení recenzí, nedostupné obrázky, náhradní média, stav náhledu, odlišná komprese a ukončení stránkování přinášejí měřitelné rozdíly. Žádná sekce se kvůli porovnání nezakrývá.

@@ -13,6 +13,7 @@ export function initConsent(){
  }
  function enable(el:HTMLElement) {
   const frame=el.querySelector('iframe')!
+  if(el.classList.contains('tk-video'))frame.allowFullscreen=true
   frame.src=frame.dataset.external!
   frame.loading='eager'
   el.classList.add('allowed')

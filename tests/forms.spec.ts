@@ -56,9 +56,22 @@ test('Průvodce zachová volbu po návratu a sdílí veřejný výsledek bez kon
   await expect(guide.locator('input[type=radio]')).toHaveCount(7)
   await choose(62)
   await expect(guide.locator('input[type=radio]')).toHaveCount(5)
+  let reloads = 0
+  await page.route('**/pruvodce/', async route => {
+    reloads++
+    await new Promise(resolve => setTimeout(resolve, 300))
+    await route.continue()
+  })
   await guide.locator('.guider-button-back').click()
   await expect(guide.locator('#test-62')).toBeChecked()
   await choose(61)
+  await expect(page).toHaveURL(/pruvodce\/\?where=61$/)
+  await page.goBack()
+  await expect(guide.locator('#test-61')).toBeChecked()
+  await page.goForward()
+  await expect(guide.locator('input[type=radio]')).toHaveCount(5)
+  expect(reloads).toBe(0)
+  await page.unroute('**/pruvodce/')
   await choose(63)
   await choose(68)
   await choose(70)

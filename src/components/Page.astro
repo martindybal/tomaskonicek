@@ -36,6 +36,15 @@ const home=page.path==='/'
 {home && <link rel="preload" as="image" media="(min-width: 992px)" href={base+'bundle/assets/klima-leto.png.webp'} />}
 <link rel="stylesheet" href={base+'bundle/theme.css'} />
 <script is:inline data-cfasync="false">
+ // Zpět a vpřed mezi kroky musí předběhnout stránkový router i v Chromiu.
+ if (!('tkGuideHistory' in window)) {
+   Object.defineProperty(window, 'tkGuideHistory', {value:true})
+   window.addEventListener('popstate', event => {
+     if (!Object.hasOwn(event.state ?? {}, 'tkGuideChoice')) return
+     const step = new Event('tk:guide-step', {cancelable:true})
+     if (!window.dispatchEvent(step)) event.stopImmediatePropagation()
+   }, true)
+ }
  // WebKit na Windows při nativním přechodu padá. Astro má pro tuto variantu vlastní výměnu obsahu.
  if (/Win/.test(navigator.platform) && /AppleWebKit/.test(navigator.userAgent) && !/Chrom|Edg/.test(navigator.userAgent)) {
    Object.defineProperty(Document.prototype,'startViewTransition',{value:undefined,configurable:true})
