@@ -12,16 +12,46 @@ export async function initLists(signal:AbortSignal){
  const start=requested>0&&requested<=last&&Number.isInteger(requested)?requested:first
  const end=Math.min(last,Number(url.searchParams.get('docteno'))||start)
  const address=(i:number)=>base+path+(i===1?'/':'/strana/'+i+'/')
- async function load(i:number,replace=false) {
+ // Sdílená odpověď pro přednačtení i případné klepnutí během přenosu.
+ const pending=new Map<string,Promise<string>>()
+ function readPage(i:number){
   const key=address(i)
-  if(!cache.has(key)){
-   const response=await fetch(key,{signal})
+  const saved=cache.get(key)
+  if(saved!==undefined)return Promise.resolve(saved)
+  const running=pending.get(key)
+  if(running)return running
+  const request=fetch(key,{signal}).then(async response=>{
    if(!response.ok)throw Error('Stránka není dostupná')
-   cache.set(key,await response.text())
-  }
+   const text=await response.text()
+   cache.set(key,text)
+   return text
+  }).finally(()=>pending.delete(key))
+  pending.set(key,request)
+  return request
+ }
+ function prepareNext(){
+  const link=host!.querySelector('[data-next]')
+  const connection=(navigator as Navigator & {connection?:{saveData?:boolean,effectiveType?:string}}).connection
+  if(!link||current>=last||signal.aborted||!('IntersectionObserver' in window)||
+    connection?.saveData||connection?.effectiveType?.endsWith('2g'))return
+  const next=current+1
+  if(cache.has(address(next)))return
+  const disconnect=()=>observer.disconnect()
+  const observer=new IntersectionObserver(entries=>{
+   if(!entries.some(entry=>entry.isIntersecting))return
+   disconnect()
+   signal.removeEventListener('abort',disconnect)
+   // Do DOM vstoupí fotografie až po kliknutí. Při chybě lze požadavek opakovat.
+   if(!signal.aborted&&current+1===next)void readPage(next).catch(()=>{})
+  },{rootMargin:'0px 0px 480px'})
+  signal.addEventListener('abort',disconnect,{once:true})
+  observer.observe(link)
+ }
+ async function load(i:number,replace=false) {
+  const text=await readPage(i)
   if(signal.aborted)return
   const template=document.createElement('template')
-  template.innerHTML=cache.get(key)!
+  template.innerHTML=text
   const part=template.content.querySelector<HTMLElement>('[data-list]')
   if(!part||Number(part.dataset.page)!==i||part.dataset.list!==path)throw Error('Chybí další položky')
   for(const key of targets){
@@ -51,6 +81,7 @@ export async function initLists(signal:AbortSignal){
   while(!signal.aborted&&current<end)await load(current+1)
   if(end>first&&history.state?.tkY)scrollTo({top:history.state.tkY,behavior:'instant'})
  }catch{if(!signal.aborted)location.replace(address(start));return}
+ prepareNext()
  host.addEventListener('click',async e=>{
   const link=(e.target as Element).closest<HTMLAnchorElement>('[data-next]')
   if(!link||e.ctrlKey||e.metaKey||e.shiftKey)return
@@ -61,6 +92,7 @@ export async function initLists(signal:AbortSignal){
   try{
    await load(current+1)
    if(signal.aborted)return
+   prepareNext()
    const url=new URL(location.href)
    url.searchParams.set('docteno',String(current))
    history.replaceState({...history.state,tkY:scrollY},'',url)

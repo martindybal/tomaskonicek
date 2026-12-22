@@ -116,3 +116,22 @@ test('Běžné stránkování bez skriptů a cesta s plus',async({browser,baseUR
  await page.close()
 })
 
+
+test('u tlačítka se připraví pouze další HTML a dvojí klik využije stejnou odpověď',async({page})=>{
+ await page.setViewportSize({width:390,height:844})
+ const requests:string[]=[]
+ page.on('request',req=>{
+  if(req.url().includes('/recenze/strana/'))requests.push(new URL(req.url()).pathname)
+ })
+ await page.goto('recenze/')
+ await page.waitForSelector('html[data-ready]')
+ expect(requests).toEqual([])
+ const next=page.locator('[data-next]')
+ await next.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}))
+ await expect.poll(()=>requests.length).toBe(1)
+ expect(requests[0]).toMatch(/\/recenze\/strana\/2\/$/)
+ await expect(page.locator('[data-item]')).toHaveCount(12)
+ await next.evaluate((a:HTMLAnchorElement)=>{a.click();a.click()})
+ await expect(page.locator('[data-item]')).toHaveCount(24)
+ expect(requests.filter(s=>s.endsWith('/strana/2/'))).toHaveLength(1)
+})
